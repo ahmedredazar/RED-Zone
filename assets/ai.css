@@ -558,3 +558,4 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 /* a link that did not resolve reads as plain text, quietly */
 .link--dead{color:var(--muted);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--muted) 60%,transparent)}
 .turn__text a{word-break:break-word}
+.link-note{margin-top:10px;font-size:13.5px;color:var(--muted)}

@@ -103,6 +103,7 @@
     reading: 'ببص على الصورة…',
     attach: 'ارفاق',
     deadLink: 'اللينك ده مش راجع',
+    linkNote: 'اللينكات المشطوبة مش متأكد منها — اتأكد قبل ما تعتمد عليها.',
     imageFail: 'الصورة ماجاتش. جرب تاني.',
     download: 'افتح بالحجم الكامل',
     prompt: 'صورة',
@@ -541,6 +542,7 @@
                     a.parentNode.replaceChild(span, a);
                   });
                 });
+                textEl.appendChild(el('p', 'link-note', T.linkNote));
               }
               answerActs(wait, answer);
               if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
