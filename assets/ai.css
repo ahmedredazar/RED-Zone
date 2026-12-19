@@ -554,3 +554,7 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .stage:not([data-surface="night"]) .plate figcaption a{color:var(--ink-2)}
 .stage:not([data-surface="night"]) .stage__greet h1{color:var(--ink)}
 .stage:not([data-surface="night"]) .stage__fine{color:var(--muted)}
+
+/* a link that did not resolve reads as plain text, quietly */
+.link--dead{color:var(--muted);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--muted) 60%,transparent)}
+.turn__text a{word-break:break-word}

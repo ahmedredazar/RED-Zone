@@ -102,6 +102,7 @@
     imageAlt: 'صورة مولّدة على DEZN',
     reading: 'ببص على الصورة…',
     attach: 'ارفاق',
+    deadLink: 'اللينك ده مش راجع',
     imageFail: 'الصورة ماجاتش. جرب تاني.',
     download: 'افتح بالحجم الكامل',
     prompt: 'صورة',
@@ -532,6 +533,15 @@
               done = true;
               textEl.innerHTML = '';
               textEl.appendChild(markdown(answer));
+              if (payload.dead && payload.dead.length) {
+                payload.dead.forEach(function (bad) {
+                  Array.prototype.forEach.call(textEl.querySelectorAll('a[href="' + bad + '"]'), function (a) {
+                    var span = el('span', 'link--dead', a.textContent);
+                    span.title = T.deadLink;
+                    a.parentNode.replaceChild(span, a);
+                  });
+                });
+              }
               answerActs(wait, answer);
               if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
               if (payload.used && payload.caps) {
