@@ -980,6 +980,7 @@
               return;
             } else if (payload.done) {
               done = true;
+              if (payload.text) answer = payload.text;
               textEl.innerHTML = '';
               textEl.appendChild(markdown(answer));
               if (payload.dead && payload.dead.length) {
