@@ -669,3 +669,6 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 /* equations: centred, left-to-right, monospaced digits, no boxes */
 .eq{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px;line-height:1.9;text-align:center;color:var(--ink);padding:6px 0;margin:0 0 .9em;letter-spacing:.01em}
 .eq-inline{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.94em;padding:0 2px;color:var(--ink)}
+
+/* keep the last answer clear of the docked composer */
+.stage.is-chat .stage__log{padding-bottom:26px}
