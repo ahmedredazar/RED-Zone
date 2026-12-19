@@ -319,6 +319,8 @@
         if (/^[\w\s.,:;!?()\-]+$/.test(t) && !/[=<>{};]/.test(t)) return t;
         return '<code dir="ltr">' + t + '</code>';
       })
+      .replace(/\\\(([^)]+)\\\)/g, '<span class="eq-inline" dir="ltr">$1</span>')
+      .replace(/\$([^$]{1,80})\$/g, '<span class="eq-inline" dir="ltr">$1</span>')
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
       .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
@@ -354,6 +356,15 @@
         var q = el('blockquote');
         q.innerHTML = inline(block.replace(/^&gt;\s?/gm, '').replace(/\n/g, '<br>'));
         frag.appendChild(q);
+        return;
+      }
+      /* leftovers of LaTeX-style maths: show them as clean centred equations */
+      var eq = block.match(/^\s*(?:\\\[|\$\$)\s*([\s\S]*?)\s*(?:\\\]|\$\$)\s*$/);
+      if (eq) {
+        var box = el('div', 'eq');
+        box.setAttribute('dir', 'ltr');
+        box.textContent = eq[1].replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, '($1)/($2)').replace(/\\text\{([^{}]+)\}/g, '$1').replace(/\\times/g, '×').replace(/\\cdot/g, '·').replace(/[{}]/g, '').replace(/\^\{?2\}?/g, '²').replace(/\^\{?3\}?/g, '³').replace(/\\/g, '');
+        frag.appendChild(box);
         return;
       }
       var lines = block.split('\n');

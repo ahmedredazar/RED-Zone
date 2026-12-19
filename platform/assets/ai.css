@@ -665,3 +665,7 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .tools-menu__item{text-align:start;border:none;background:none;color:var(--ink-2);font:inherit;font-size:13.5px;padding:9px 10px;border-radius:6px;cursor:pointer}
 .tools-menu__item:hover{background:rgba(255,255,255,.05);color:var(--ink)}
 .stage:not([data-surface="night"]) .tools-menu__item:hover{background:rgba(21,18,14,.05)}
+
+/* equations: centred, left-to-right, monospaced digits, no boxes */
+.eq{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px;line-height:1.9;text-align:center;color:var(--ink);padding:6px 0;margin:0 0 .9em;letter-spacing:.01em}
+.eq-inline{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.94em;padding:0 2px;color:var(--ink)}
