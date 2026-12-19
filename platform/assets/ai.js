@@ -188,7 +188,7 @@
     closeDrawer();
   }
 
-  function openDrawer() { var d = document.getElementById('ai-drawer'); if (d) { d.hidden = false; renderList(); } }
+  function openDrawer() { var d = document.getElementById('ai-drawer'); if (d) { d.hidden = false; renderList(); tgRefresh(); } }
   function closeDrawer() { var d = document.getElementById('ai-drawer'); if (d) d.hidden = true; }
 
 
@@ -1086,6 +1086,72 @@
     if (payload && payload.images && payload.images.length) parent.appendChild(picsBlock(payload.images));
   }
 
+
+  /* ---- telegram link: the same thread on both channels ------------------ */
+  var TG_URL = AUTH.url + '/functions/v1/dezn-link';
+
+  function tgCall(action) {
+    var a = authLoad();
+    if (!a || !a.token) return Promise.resolve(null);
+    return fetch(TG_URL, {
+      method: 'POST',
+      headers: { apikey: AUTH.key, Authorization: 'Bearer ' + a.token, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: action })
+    }).then(function (r) { return r.json(); }).catch(function () { return null; });
+  }
+
+  function tgBox(html) {
+    var box = document.getElementById('ai-tg-box');
+    if (!box) return;
+    box.hidden = !html;
+    if (html) box.innerHTML = html;
+  }
+
+  function tgPaint(linked, name) {
+    var b = document.getElementById('ai-tg-btn');
+    if (!b) return;
+    b.textContent = linked ? 'تيليجرام: ' + (name || 'مربوط') + ' ✓' : 'اربط بتيليجرام';
+    b.classList.toggle('is-on', !!linked);
+  }
+
+  function tgRefresh() {
+    var a = authLoad();
+    if (!a || !a.token) { tgPaint(false); tgBox(''); return; }
+    tgCall('status').then(function (r) {
+      if (!r) return;
+      tgPaint(!!r.linked, r.tg_name);
+      if (r.linked) {
+        tgBox('<p>محادثاتك هنا هي نفسها على البوت. أي رسالة تبعتلها للبوت هتلاقيها في المحادثات هنا، والعكس.</p>' +
+          '<button type="button" id="ai-tg-unlink">فك الربط</button>');
+        var u = document.getElementById('ai-tg-unlink');
+        if (u) u.addEventListener('click', function () {
+          tgCall('unlink').then(function () { tgPaint(false); tgBox(''); });
+        });
+      }
+    });
+  }
+
+  function tgStart() {
+    var a = authLoad();
+    if (!a || !a.token) {
+      authPanel(true);
+      setNote('سجّل دخول الأول عشان تربط تيليجرام بحسابك.', true);
+      return;
+    }
+    tgCall('create').then(function (r) {
+      if (!r || !r.code) { tgBox('<p>مش قادر أعمل كود دلوقتي، جرب تاني.</p>'); return; }
+      tgBox('<p>ابعت للبوت <b dir="ltr">@deznai_bot</b> الكود ده:</p>' +
+        '<p class="drawer__tg-code" dir="ltr">/link ' + r.code + '</p>' +
+        '<p><a href="' + r.deep + '" target="_blank" rel="noopener">أو اضغط هنا وافتح البوت</a> — الكود صالح ١٥ دقيقة.</p>' +
+        '<button type="button" id="ai-tg-done">عملت كده</button>');
+      var d = document.getElementById('ai-tg-done');
+      if (d) d.addEventListener('click', function () {
+        tgRefresh();
+        loadServerConversations();
+      });
+    });
+  }
+
   /* ---- wiring -------------------------------------------------------- */
 
   form.addEventListener('submit', function (e) { e.preventDefault(); ask(); });
@@ -1186,6 +1252,16 @@
   if (authGo) authGo.addEventListener('click', authSubmit);
   var authCancel = document.getElementById('auth-cancel');
   if (authCancel) authCancel.addEventListener('click', function () { authPanel(false); });
+
+  var tgBtn = document.getElementById('ai-tg-btn');
+  if (tgBtn) tgBtn.addEventListener('click', function () {
+    var a = authLoad();
+    if (!a || !a.token) { tgStart(); return; }
+    tgCall('status').then(function (r) {
+      if (r && r.linked) { tgRefresh(); }
+      else tgStart();
+    });
+  });
 
   var drawerOpen = document.getElementById('ai-drawer-open');
   refreshSession().then(function () { if (authLoad() && authLoad().token) loadServerConversations(); });
