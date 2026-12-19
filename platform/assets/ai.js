@@ -344,27 +344,39 @@
         var c = currentConv();
         if (!c || !Array.isArray(rows)) return;
         c.messages = rows.map(function (m) { return { role: m.role, content: m.content }; });
+        c.synced = c.messages.length;
         replay(c);
       }).catch(function () {});
   }
 
+  /* only what the server has not seen yet: a turn calls this twice (question,
+     then answer) and a repeat would duplicate the pair in the shared thread */
   function syncRemote(conv) {
     var a = authLoad();
     if (!a || !a.token || !conv) return;
+    if (conv.syncing) { conv.dirty = true; return; }
+    var start = conv.synced || 0;
+    var pending = conv.messages.slice(start);
+    if (!pending.length) return;
+    conv.syncing = true;
     fetch(AUTH.url + '/rest/v1/dezn_conversations', {
       method: 'POST',
       headers: sbHeaders({ Prefer: 'resolution=merge-duplicates,return=representation' }),
       body: JSON.stringify([{ id: conv.id, owner: a.userId, title: conv.title || 'محادثة جديدة', project_id: conv.projectId || null, updated_at: new Date().toISOString() }])
     }).then(function () {
-      var last = conv.messages.slice(-2);
       return fetch(AUTH.url + '/rest/v1/dezn_messages', {
         method: 'POST',
         headers: sbHeaders({ Prefer: 'return=minimal' }),
-        body: JSON.stringify(last.map(function (m) {
+        body: JSON.stringify(pending.map(function (m) {
           return { conversation_id: conv.id, role: m.role, content: m.content };
         }))
       });
-    }).catch(function () {});
+    }).then(function () {
+      conv.synced = start + pending.length;
+      conv.syncing = false;
+      dbSave(db);
+      if (conv.dirty) { conv.dirty = false; syncRemote(conv); }
+    }).catch(function () { conv.syncing = false; });
   }
 
   function setImageMode(v) {
