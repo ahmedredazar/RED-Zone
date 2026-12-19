@@ -1,0 +1,8 @@
+# RED ZONE
+# The site lives at the root of this host, so this file is the one Google reads.
+User-agent: *
+Allow: /
+Disallow: /studio-9k2x7q.html
+Disallow: /supabase/
+
+Sitemap: https://ahmedredazar.github.io/RED-Zone/sitemap.xml

@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>النشر — ريد زون</title>
+<meta name="description" content="ريد زون: منصة معمارية تنشر أخبار العمارة والتراث والمشاريع، وتُظهر مصادرها لكل خبر.">
+<meta property="og:title" content="النشر — ريد زون">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/brand/favicon-32.png?v=ed520d89e7" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon-180.png?v=ed520d89e7">
+<link rel="preload" href="assets/fonts/kufi-900.woff2?v=ed520d89e7" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=ed520d89e7">
+</head>
+<body data-page="admin" data-title-key="admin.title">
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+
+
+<main id="main">
+<section class="admin">
+  <div class="wrap">
+    <header class="admin__head">
+      <img class="admin__mark" src="assets/brand/rz-mark-180.png?v=ed520d89e7" alt="" width="44" height="44" aria-hidden="true">
+      <h1 data-i18n="admin.title"></h1>
+      <p class="admin__sub" data-i18n="admin.sub"></p>
+    </header>
+
+    <div id="adminSetup" class="acard" hidden>
+      <h2 data-i18n="admin.notConnected"></h2>
+      <p class="admin__sub" data-i18n="admin.notConnectedNote"></p>
+      <ol style="margin:0;padding-inline-start:20px;color:var(--paper-2);font-size:14.5px;line-height:2">
+        <li>افتح SQL Editor في مشروع Supabase، والصق محتوى <code>supabase/schema.sql</code>، ونفّذه مرة واحدة.</li>
+        <li>اتأكد إن الدخول بالبريد مفعّل في المشروع.</li>
+        <li>ارجع لهذه الصفحة واعمل حساب نشر بالبريد المسموح له.</li>
+      </ol>
+      <p class="admin__sub" style="margin-top:14px">بعد كده تختفي الرسالة دي، وتعمل الصفحة كاملة: نشر، تعديل، حذف، ومراجعة تعليقات. الصلاحية بتتحدد بالبريد جوه قاعدة البيانات، مش من الموقع.</p>
+    </div>
+
+    <div id="adminNoEditor" class="acard" hidden>
+      <h2>الحساب مش من حسابات النشر</h2>
+      <p class="admin__sub">دخلت بحساب <b id="noEditorEmail"></b>، والبريد ده مش موجود في قايمة المحررين، فمش مسموح له ينشر على ريد زون.</p>
+      <p class="admin__sub">لو المفروض ينشر، المالك يضيف البريد ده من قسم «المحررون» في لوحة النشر، وبعدها ادخل تاني.</p>
+      <button class="mini" id="noEditorOut" type="button">خروج</button>
+    </div>
+
+    <div id="adminLogin" class="acard" hidden>
+      <h2>الدخول</h2>
+      <form id="loginForm">
+        <div class="afield"><label data-i18n="admin.email"></label><input type="email" name="email" required autocomplete="username"></div>
+        <div class="afield"><label data-i18n="admin.password"></label><input type="password" name="password" required autocomplete="current-password"></div>
+        <button class="btn" type="submit" data-i18n="admin.login"></button>
+      </form>
+      <p id="loginErr" class="notice notice--err" hidden></p>
+      <p class="admin__sub" style="margin-top:14px">معندكش حساب؟ اعمل واحد من تحت وادخل على طول، من غير تأكيد إيميل. اللي بيحدد إذا كنت تنشر هو بريدك في قايمة المحررين.</p>
+      <button class="mini" id="toSignup" type="button">أنشئ حساب نشر</button>
+    </div>
+
+    <div id="adminSignup" class="acard" hidden>
+      <h2>حساب نشر جديد</h2>
+      <form id="signupForm">
+        <div class="afield"><label>البريد</label><input type="email" name="email" required autocomplete="username"></div>
+        <div class="afield"><label>كلمة السر (٦ حروف على الأقل)</label><input type="password" name="password" required minlength="6" autocomplete="new-password"></div>
+        <button class="btn" type="submit">إنشاء الحساب</button>
+      </form>
+      <p id="signupMsg" class="notice" hidden></p>
+      <p class="admin__sub" style="margin-top:14px">الحساب بيدخل على طول بعد التسجيل، من غير تأكيد إيميل. الحساب لوحده مش بيدّي صلاحية نشر: البريد لازم يكون في قايمة المحررين.</p>
+      <button class="mini" id="toLogin" type="button">رجوع للدخول</button>
+    </div>
+
+    <div id="adminApp" hidden>
+      <div class="acard">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap">
+          <h2 style="margin:0" data-i18n="admin.posts"></h2>
+          <div style="display:flex;gap:8px">
+            <button class="mini" id="newPost" data-i18n="admin.new"></button>
+            <button class="mini" id="logout" data-i18n="admin.logout"></button>
+          </div>
+        </div>
+        <div class="alist" id="postList" style="margin-top:14px"></div>
+      </div>
+
+      <div class="acard" id="editorsCard" hidden>
+        <h2>المحررون</h2>
+        <p class="admin__sub">العناوين المسموح لها بالنشر. المالك وحده هو اللي بيضيف ويحذف من القائمة؛ المحرر ينشر الأخبار وبس. القسم ده مش بيظهر غير للمالك.</p>
+        <div class="alist" id="editorList"></div>
+        <div class="edrow">
+          <div class="afield" style="flex:1 1 180px;margin:0">
+            <label for="newEditorName">الاسم اللي يظهر تحت الأخبار</label>
+            <input id="newEditorName" type="text" placeholder="مثال: سارة منصور" autocomplete="off">
+          </div>
+          <div class="afield" style="flex:1 1 200px;margin:0">
+            <label for="newEditorEmail">إضافة محرر — البريد</label>
+            <input id="newEditorEmail" type="email" placeholder="name@example.com" dir="ltr" autocomplete="off" style="text-align:left">
+          </div>
+          <button class="btn" id="addEditor" type="button" style="flex:none">إضافة</button>
+        </div>
+        <div id="editorRights" hidden style="display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:10px"></div>
+        <p id="editorsMsg" class="notice" hidden style="margin-top:12px"></p>
+      </div>
+
+      <div class="acard" id="editor" hidden>
+        <h2 data-i18n="admin.new"></h2>
+        <form id="postForm">
+          <div class="agrid">
+            <div class="afield"><label>العنوان</label><input name="title" required></div>
+            <div class="afield"><label>الرابط (slug)</label><input name="slug" required pattern="[a-z0-9\-]+"></div>
+          </div>
+          <div class="afield"><label>الملخص</label><textarea name="deck" required style="min-height:70px"></textarea></div>
+          <div class="agrid">
+            <div class="afield"><label>القسم</label>
+              <select name="category">
+                <option value="heritage">تراث</option>
+                <option value="openings">افتتاحات</option>
+                <option value="competitions">مسابقات</option>
+              </select>
+            </div>
+            <div class="afield"><label>حالة المصادر</label>
+              <select name="verified">
+                <option value="checked">مُتحقَّق منها</option>
+                <option value="pending">بانتظار التحقق</option>
+              </select>
+            </div>
+          </div>
+          <div class="afield"><label>النص — markdown: «## » عنوان فرعي، «### » عنوان أصغر، سطر فاضي بين الفقرات، «- » قائمة، «1. » قائمة مرقمة، «&gt; » اقتباس، **عريض**، *مائل*، [نص](رابط). وصور الموضوع بتتحط بالزر تحت.</label><textarea name="body" required style="min-height:260px"></textarea></div>
+          <div class="afield">
+            <label>صور في الموضوع</label>
+            <div class="bodyimg__add">
+              <input id="bodyImgCap" type="text" placeholder="تعليق الصورة: بتبيّن إيه بالظبط">
+              <input id="bodyImgCredit" type="text" placeholder="حقوق الصورة: … — رخصة …" value="الصورة: شركة DEZN">
+              <label class="btn" for="bodyImgFile">أضف صورة في الموضوع</label>
+              <input id="bodyImgFile" type="file" accept="image/*" hidden>
+            </div>
+            <div id="bodyImgs" class="bodyimgs"></div>
+            <p class="coverbox__hint">الصورة بتتحط عند مكان المؤشر في النص، وبتتصغّر لوحدها قبل الرفع زي صورة الخبر. سطر الحقوق مطلوب قبل الحفظ.</p>
+          </div>
+          <div class="afield">
+            <label>صورة الخبر</label>
+            <div class="coverbox">
+              <div class="coverbox__preview" id="coverPreview" hidden><img id="coverPreviewImg" alt=""></div>
+              <div class="coverbox__side">
+                <p class="coverbox__empty" id="coverEmpty">مفيش صورة للخبر ده.</p>
+                <div class="coverbox__actions">
+                  <label class="btn" for="coverFile">ارفع صورة من جهازك</label>
+                  <input id="coverFile" type="file" accept="image/*" hidden>
+                  <button class="btn btn--ghost" id="coverRemove" type="button" hidden>شيل الصورة</button>
+                </div>
+                <p class="coverbox__hint">صورة واحدة، وبتتصغّر لوحدها قبل الرفع. تظهر مع الخبر على الموقع.</p>
+              </div>
+            </div>
+            <input name="cover" type="hidden">
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>تعليق الصورة</label><input name="cover_caption" placeholder="الصورة بتبيّن إيه بالظبط"></div>
+            <div class="afield"><label>حقوق الصورة</label><input name="cover_credit" placeholder="الصورة: … — رخصة …"></div>
+          </div>
+          <div class="afield"><label>المصادر — سطر لكل مصدر: الاسم | الرابط | ما يدعمه</label><textarea name="sources" style="min-height:110px"></textarea></div>
+          <div class="pubrow">
+            <p id="saveMsg" class="notice" hidden></p>
+            <button class="btn" type="submit" data-i18n="admin.save"></button>
+            <label class="pubcheck">
+              <input type="checkbox" name="featured"> رئيسي
+            </label>
+            <label class="pubcheck">
+              <input type="checkbox" name="published"> منشور
+            </label>
+          </div>
+        </form>
+      </div>
+
+      <div class="acard" id="projectsCard" hidden>
+        <h2>المشاريع</h2>
+        <p class="admin__sub">مشاريع مصرية، كل واحد بصفحته. لو المكتب أو السنة أو المدينة مش معروفين من مصدر، سيب الخانة فاضية.</p>
+        <form id="projForm">
+          <div class="agrid">
+            <div class="afield"><label>العنوان</label><input name="title" required></div>
+            <div class="afield"><label>الرابط (slug)</label><input name="slug" placeholder="يُولَّد من العنوان لو فاضي" dir="ltr"></div>
+          </div>
+          <div class="afield"><label>الملخص</label><textarea name="deck" style="min-height:64px"></textarea></div>
+          <div class="agrid">
+            <div class="afield"><label>المدينة</label><input name="city"></div>
+            <div class="afield"><label>المحافظة</label><input name="governorate"></div>
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>المكتب / المعماري</label><input name="architect"></div>
+            <div class="afield"><label>سنة الإنجاز</label><input name="year" inputmode="numeric" placeholder="2025"></div>
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>التصنيف</label><input name="category" placeholder="ثقافي / سكني / تعليمي / ديني / بنية / عام"></div>
+            <div class="afield"><label>الحالة</label>
+              <select name="status">
+                <option value="built">منفَّذ</option>
+                <option value="ongoing">قيد التنفيذ</option>
+                <option value="competition">مسابقة</option>
+              </select>
+            </div>
+          </div>
+          <div class="afield"><label>النص — markdown: «## » عنوان فرعي، «- » قائمة، «&gt; » اقتباس، **عريض**، [نص](رابط)</label><textarea name="body" style="min-height:220px"></textarea></div>
+          <div class="afield">
+            <label>صورة المشروع (اختياري)</label>
+            <div class="coverbox">
+              <div class="coverbox__preview" id="projCoverPreview" hidden><img id="projCoverImg" alt=""></div>
+              <div class="coverbox__side">
+                <p class="coverbox__empty" id="projCoverEmpty">مفيش صورة.</p>
+                <div class="coverbox__actions">
+                  <label class="btn" for="projCoverFile">ارفع صورة</label>
+                  <input id="projCoverFile" type="file" accept="image/*" hidden>
+                  <button class="btn btn--ghost" id="projCoverRemove" type="button" hidden>شيل الصورة</button>
+                </div>
+              </div>
+            </div>
+            <input name="cover" type="hidden">
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>تعليق الصورة</label><input name="cover_caption"></div>
+            <div class="afield"><label>حقوق الصورة</label><input name="cover_credit" placeholder="الصورة: … — رخصة …"></div>
+          </div>
+          <div class="afield"><label>المصادر — سطر لكل مصدر: الاسم | الرابط | ما يدعمه</label><textarea name="sources" style="min-height:110px"></textarea></div>
+          <div class="agrid">
+            <div class="afield"><label>حالة المصادر</label>
+              <select name="verified">
+                <option value="checked">مُتحقَّق منها</option>
+                <option value="pending">بانتظار التحقق</option>
+              </select>
+            </div>
+            <div class="afield"><label>الترتيب</label><input name="sort" inputmode="numeric" placeholder="اختياري"></div>
+          </div>
+          <div class="pubrow">
+            <button class="btn" type="submit" id="projSave">أضف مشروعًا</button>
+            <button class="btn btn--ghost" type="button" id="projCancel" hidden>إلغاء التعديل</button>
+            <label style="font-size:13px;color:var(--dim);display:flex;gap:8px;align-items:center">
+              <input type="checkbox" name="published" style="width:auto"> منشور
+            </label>
+          </div>
+          <p id="projMsg" class="notice" hidden></p>
+        </form>
+        <div id="projList" class="bookrows"></div>
+      </div>
+
+      <div class="acard" id="practicesCard" hidden>
+        <h2>المكاتب</h2>
+        <p class="admin__sub">دليل المكاتب والمعماريين. بيانات التواصل من موقع المكتب نفسه فقط، وكل واحدة مسجلة في المصادر.</p>
+        <form id="pracForm">
+          <div class="agrid">
+            <div class="afield"><label>الاسم</label><input name="name" required></div>
+            <div class="afield"><label>الاسم بالإنجليزية</label><input name="name_en" dir="ltr"></div>
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>الرابط (slug)</label><input name="slug" placeholder="يُولَّد من الاسم لو فاضي" dir="ltr"></div>
+            <div class="afield"><label>التخصصات</label><input name="disciplines" placeholder="عمارة، تصميم داخلي، تخطيط"></div>
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>المؤسس</label><input name="founder"></div>
+            <div class="afield"><label>سنة التأسيس</label><input name="founded_year" inputmode="numeric"></div>
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>المدينة</label><input name="city"></div>
+            <div class="afield"><label>المحافظة</label><input name="governorate"></div>
+          </div>
+          <div class="afield"><label>نبذة قصيرة</label><textarea name="about" style="min-height:70px"></textarea></div>
+          <div class="afield"><label>النص (اختياري) — markdown</label><textarea name="body" style="min-height:140px"></textarea></div>
+          <div class="agrid">
+            <div class="afield"><label>الموقع</label><input name="website" dir="ltr"></div>
+            <div class="afield"><label>البريد</label><input name="email" dir="ltr"></div>
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>الهاتف</label><input name="phone" dir="ltr"></div>
+            <div class="afield"><label>العنوان</label><input name="address"></div>
+          </div>
+          <div class="afield"><label>المصادر — سطر لكل مصدر: الاسم | الرابط | ما يدعمه</label><textarea name="sources" style="min-height:90px"></textarea></div>
+          <div class="pubrow">
+            <button class="btn" type="submit" id="pracSave">أضف مكتبًا</button>
+            <button class="btn btn--ghost" type="button" id="pracCancel" hidden>إلغاء التعديل</button>
+            <label style="font-size:13px;color:var(--dim);display:flex;gap:8px;align-items:center">
+              <input type="checkbox" name="published" style="width:auto"> منشور
+            </label>
+            <label style="font-size:13px;color:var(--dim);display:flex;gap:8px;align-items:center">
+              <input type="checkbox" name="paid" style="width:auto"> مدفوع (لاحقًا)
+            </label>
+          </div>
+          <p id="pracMsg" class="notice" hidden></p>
+        </form>
+        <div id="pracList" class="bookrows"></div>
+      </div>
+
+      <div class="acard" id="sponsorsCard" hidden>
+        <h2>الرعاة</h2>
+        <p class="admin__sub">الرعاة بيظهروا على كل صفحات الموقع في المدة المحددة. «جانب المحتوى» بيقف جنب المحتوى على الشاشات الواسعة وتحت المحتوى على الموبايل، و«أسفل المحتوى» تحت المحتوى في كل عرض. الراعي المنتهي أو اللي لسه ما بدأش مبيظهرش.</p>
+        <form id="sponsorForm">
+          <div class="agrid">
+            <div class="afield"><label>اسم الشركة</label><input name="name" required></div>
+            <div class="afield"><label>الرابط</label><input name="link" placeholder="https://…" dir="ltr"></div>
+          </div>
+          <div class="afield"><label>جملة قصيرة</label><input name="quote"></div>
+          <div class="agrid">
+            <div class="afield"><label>المكان</label>
+              <select name="placement">
+                <option value="below">أسفل المحتوى</option>
+                <option value="side_right">جانب المحتوى يمين</option>
+                <option value="side_left">جانب المحتوى شمال</option>
+              </select>
+            </div>
+            <div class="afield"><label>الترتيب</label><input name="sort" inputmode="numeric" placeholder="اختياري"></div>
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>يبدأ في</label><input name="starts_at" type="date"></div>
+            <div class="afield"><label>ينتهي في</label><input name="ends_at" type="date"></div>
+          </div>
+          <div class="afield">
+            <label>الشعار (اختياري)</label>
+            <div class="coverbox">
+              <div class="coverbox__preview" id="sponsorLogoPreview" hidden><img id="sponsorLogoImg" alt=""></div>
+              <div class="coverbox__side">
+                <p class="coverbox__empty" id="sponsorLogoEmpty">مفيش شعار.</p>
+                <div class="coverbox__actions">
+                  <label class="btn" for="sponsorLogoFile">ارفع شعار</label>
+                  <input id="sponsorLogoFile" type="file" accept="image/*" hidden>
+                  <button class="btn btn--ghost" id="sponsorLogoRemove" type="button" hidden>شيل الشعار</button>
+                </div>
+              </div>
+            </div>
+            <input name="logo" type="hidden">
+          </div>
+          <div class="pubrow">
+            <button class="btn" type="submit" id="sponsorSave">أضف راعياً</button>
+            <button class="btn btn--ghost" type="button" id="sponsorCancel" hidden>إلغاء التعديل</button>
+          </div>
+          <p id="sponsorMsg" class="notice" hidden></p>
+        </form>
+        <div id="sponsorList" class="sponsorrows"></div>
+      </div>
+
+      <div class="acard" id="booksCard" hidden>
+        <h2>الكتب</h2>
+        <p class="admin__sub">كتب المكتبة. العنوان والرابط مطلوبين، والباقي اختياري. لو الرابط من Google Drive الغلاف بييجي منه لوحده، وتقدر ترفع غلاف من جهازك وهو اللي يغلب.</p>
+        <form id="bookForm">
+          <div class="afield"><label>العنوان</label><input name="title" required></div>
+          <div class="afield"><label>الرابط — لينك الدرايف أو أي لينك مباشر</label><input name="link" required placeholder="https://drive.google.com/file/d/…/view" dir="ltr"></div>
+          <div class="agrid">
+            <div class="afield"><label>جملة قصيرة عن الكتاب</label><input name="quote"></div>
+            <div class="afield"><label>المؤلف</label><input name="author"></div>
+          </div>
+          <div class="agrid">
+            <div class="afield"><label>السنة</label><input name="year" inputmode="numeric" placeholder="1998"></div>
+            <div class="afield"><label>الترتيب في المكتبة</label><input name="sort" inputmode="numeric" placeholder="اختياري"></div>
+          </div>
+          <div class="afield">
+            <label>الغلاف (اختياري)</label>
+            <div class="coverbox">
+              <div class="coverbox__preview" id="bookCoverPreview" hidden><img id="bookCoverImg" alt=""></div>
+              <div class="coverbox__side">
+                <p class="coverbox__empty" id="bookCoverEmpty">مفيش غلاف. لو الرابط درايف الغلاف بييجي منه، أو ارفع صورة.</p>
+                <div class="coverbox__actions">
+                  <label class="btn" for="bookCoverFile">ارفع غلاف</label>
+                  <input id="bookCoverFile" type="file" accept="image/*" hidden>
+                  <button class="btn btn--ghost" id="bookCoverRemove" type="button" hidden>شيل الغلاف</button>
+                </div>
+              </div>
+            </div>
+            <input name="cover" type="hidden">
+          </div>
+          <div class="pubrow">
+            <button class="btn" type="submit" id="bookSave">أضف الكتاب</button>
+            <button class="btn btn--ghost" type="button" id="bookCancel" hidden>إلغاء التعديل</button>
+          </div>
+          <p id="bookMsg" class="notice" hidden></p>
+        </form>
+        <div id="bookList" class="bookrows"></div>
+      </div>
+
+      <div class="acard" id="analyticsCard" hidden>
+        <h2>تحليل البيانات</h2>
+        <p class="admin__sub">زيارات الموقع في آخر ٧ أيام. الأرقام من غير أي حاجة تعرّف الزائر شخصيًا.</p>
+        <div id="analyticsBody"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+
+
+<script src="assets/config.js?v=ed520d89e7"></script>
+<script src="assets/i18n.js?v=ed520d89e7"></script>
+<script src="assets/data.js?v=ed520d89e7"></script>
+<script src="assets/app.js?v=ed520d89e7"></script>
+<link rel="manifest" href="manifest.webmanifest?v=ed520d89e7"><meta name="theme-color" content="#9C1F17"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon-180.png?v=ed520d89e7"><script src="assets/admin.js?v=ed520d89e7"></script><script>if ("serviceWorker" in navigator) { window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(function () {}); }); }</script>
+</body>
+</html>

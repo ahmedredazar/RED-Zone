@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "dar-arafa-architecture",
+    "name": "دار عرفة للعمارة",
+    "name_en": "Dar Arafa Architecture",
+    "founder": "وليد عرفة",
+    "founded_year": 2006,
+    "city": "القاهرة الجديدة",
+    "governorate": "القاهرة",
+    "disciplines": "عمارة وتصميم داخلي",
+    "about": "استوديو تصميم وبناء مقره القاهرة، أُسس في 2006 على يد المعماري وليد عرفة، وانضم إليه لاحقًا نسرين مصطفى للتصميم الداخلي ودانيال كلداس للتصميم المعماري.",
+    "body": "",
+    "website": "https://dararafa.com/",
+    "email": "info@dararafa.com",
+    "phone": "",
+    "address": "القاهرة الجديدة، محافظة القاهرة",
+    "logo": "",
+    "cover": "",
+    "sources": [
+      {
+        "name": "Dar Arafa Architecture — About Us",
+        "url": "https://dararafa.com/about-us/",
+        "what": "تأسيس المكتب في 2006 بالقاهرة على يد وليد عرفة، وأسماء الشركاء، ونطاق العمل."
+      },
+      {
+        "name": "Dar Arafa Architecture — Contact",
+        "url": "https://dararafa.com/contact-us/",
+        "what": "البريد المنشور على الموقع والعنوان (القاهرة الجديدة)."
+      }
+    ],
+    "published": true,
+    "paid": false,
+    "sort": 1
+  },
+  {
+    "slug": "masar-architects",
+    "name": "مسار للعمارة",
+    "name_en": "MASAR Architects",
+    "founder": "",
+    "founded_year": 2017,
+    "city": "القاهرة",
+    "governorate": "القاهرة",
+    "disciplines": "عمارة وتصميم داخلي",
+    "about": "مكتب عمارة وتصميم داخلي أُسس في 2017 ومقره القاهرة.",
+    "body": "",
+    "website": "https://www.masar-architects.com/",
+    "email": "contact@masar-architects.com",
+    "phone": "+201103024044",
+    "address": "القاهرة",
+    "logo": "",
+    "cover": "",
+    "sources": [
+      {
+        "name": "MASAR Architects — Studio",
+        "url": "https://www.masar-architects.com/en/studio/",
+        "what": "التأسيس في 2017، ومقر المكتب في القاهرة، والبريد والهاتف المنشوران على الموقع."
+      }
+    ],
+    "published": true,
+    "paid": false,
+    "sort": 2
+  },
+  {
+    "slug": "centroid-arch",
+    "name": "سنتويد آرك",
+    "name_en": "Centroid Arch",
+    "founder": "",
+    "founded_year": null,
+    "city": "القاهرة",
+    "governorate": "القاهرة",
+    "disciplines": "تخطيط عمراني، سكني، فنادق، تجاري، مكاتب، تصميم داخلي",
+    "about": "مكتب يعمل في التخطيط الرئيسي والمشاريع السكنية والفندقية والتجارية والمكاتب والتصميم الداخلي، ومقره مصر الجديدة بالقاهرة.",
+    "body": "",
+    "website": "https://centroid-arch.com/",
+    "email": "info@centroid-arch.com",
+    "phone": "+202 24178281",
+    "address": "١٢٠ شارع السيد المرغني، مصر الجديدة، الدور السادس، وحدة ٢٤، القاهرة",
+    "logo": "",
+    "cover": "",
+    "sources": [
+      {
+        "name": "Centroid Arch — Contact",
+        "url": "https://centroid-arch.com/contact-2/",
+        "what": "العنوان والبريد والهاتف المنشورة على الموقع."
+      },
+      {
+        "name": "Centroid Arch — Projects",
+        "url": "https://centroid-arch.com/",
+        "what": "مجالات العمل المعلنة: تخطيط رئيسي، سكني، فنادق، تجاري، مكاتب، تصميم داخلي."
+      }
+    ],
+    "published": true,
+    "paid": false,
+    "sort": 3
+  },
+  {
+    "slug": "m-t-architects",
+    "name": "إم تي للعمارة",
+    "name_en": "M.T Architects (M. Talaat)",
+    "founder": "محمد طلعت",
+    "founded_year": 1996,
+    "city": "القاهرة",
+    "governorate": "القاهرة",
+    "disciplines": "تصميم معماري، تصميم داخلي، تنسيق مواقع، تصميم عمراني",
+    "about": "مكتب تصميم أُسس في 1996 على يد المعماري محمد طلعت، ويعمل في التصميم المعماري والداخلي وتنسيق المواقع والتصميم العمراني.",
+    "body": "",
+    "website": "https://m-talaat.com/",
+    "email": "info@m-talaat.com",
+    "phone": "",
+    "address": "القاهرة",
+    "logo": "",
+    "cover": "",
+    "sources": [
+      {
+        "name": "M.T Architects — About our studio",
+        "url": "https://m-talaat.com/about-our-studio/",
+        "what": "التأسيس في 1996 بالقاهرة على يد محمد طلعت، ومجالات العمل، والبريد المنشور على الموقع."
+      }
+    ],
+    "published": true,
+    "paid": false,
+    "sort": 4
+  },
+  {
+    "slug": "fumes-architects",
+    "name": "فيومز للعمارة",
+    "name_en": "FUMES Architects",
+    "founder": "",
+    "founded_year": null,
+    "city": "القاهرة الجديدة",
+    "governorate": "القاهرة",
+    "disciplines": "عمارة وتصميم داخلي",
+    "about": "مكتب معماري مقره القاهرة الجديدة، ويعمل في التصميم المعماري والتصميم الداخلي.",
+    "body": "",
+    "website": "https://fumesarchitects.com/",
+    "email": "info@fumesarchitects.com",
+    "phone": "",
+    "address": "القاهرة الجديدة",
+    "logo": "",
+    "cover": "",
+    "sources": [
+      {
+        "name": "FUMES Architects — Contact",
+        "url": "https://fumesarchitects.com/contact-architectural-design",
+        "what": "البريد المنشور على الموقع، ومقر المكتب في القاهرة الجديدة."
+      }
+    ],
+    "published": true,
+    "paid": false,
+    "sort": 5
+  }
+]
