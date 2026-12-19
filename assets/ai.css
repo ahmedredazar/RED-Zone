@@ -35,7 +35,7 @@
   margin: 0;
   font-family: "Kufi", sans-serif;
   font-weight: 900;
-  font-size: clamp(30px, 4.4vw, 52px);
+  font-size: clamp(27px, 3.2vw, 40px);
   line-height: 1.1;
   letter-spacing: -.01em;
 }
@@ -95,7 +95,16 @@
 
 .ai__desk { min-width: 0; }
 
-.ai__log { border-top: 2px solid var(--rule); }
+.ai__log { border-top: 2px solid var(--rule); min-height: min(46vh, 380px); }
+
+.empty {
+  padding: 22px 0;
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--muted-2);
+}
+
+.empty b { display: block; margin-bottom: 4px; font-family: "Kufi", sans-serif; font-size: 12px; letter-spacing: .14em; color: var(--muted); }
 
 .turn { padding: 18px 0 20px; border-bottom: 1px solid var(--hair); }
 

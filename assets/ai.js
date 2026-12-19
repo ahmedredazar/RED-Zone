@@ -80,6 +80,14 @@
     return frag;
   }
 
+  function emptyState() {
+    var e = el('div', 'empty');
+    var b = el('b', null, 'من هنا');
+    e.appendChild(b);
+    e.appendChild(document.createTextNode('اكتب سؤالك تحت، أو اختار واحد من الأسئلة اللي على اليمين. الرد بيجي هنا زي مقابلة مطبوعة.'));
+    log.appendChild(e);
+  }
+
   function scrollDown() {
     var last = log.lastElementChild;
     if (last && last.scrollIntoView) last.scrollIntoView({ block: 'end', behavior: 'smooth' });
@@ -167,6 +175,9 @@
     if (!q) { input.focus(); return; }
     if (!imageMode && history.length > 11) history = history.slice(-10);
 
+    var empty = log.querySelector('.empty');
+    if (empty) empty.remove();
+
     askTurn(q);
     input.value = '';
     grow();
@@ -249,4 +260,5 @@
   }
 
   grow();
+  emptyState();
 })();
