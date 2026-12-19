@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DEZN AI — ريد زون</title>
+<meta name="description" content="مساعد ريد زون: اسأل عن العمارة والتراث والمشاريع، واطلب صورة.">
+<meta name="theme-color" content="#12110F">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="assets/brand/favicon-32.png?v=ed520d89e7" type="image/png" sizes="32x32">
+<link rel="stylesheet" href="assets/ai.css?v=359f987746">
+</head>
+<body class="app">
+<aside class="drawer" id="ai-drawer" hidden>
+  <div class="drawer__top">
+    <input id="ai-search" type="search" placeholder="ابحث في المحادثات…" aria-label="بحث">
+    <button id="ai-drawer-close" type="button" aria-label="إغلاق">×</button>
+  </div>
+  <div class="drawer__actions">
+    <button id="ai-new" type="button">محادثة جديدة</button>
+    <button id="ai-new-project" type="button">مشروع جديد</button>
+  </div>
+  <div class="drawer__list" id="ai-list"></div>
+</aside>
+
+<main class="stage" data-surface="night" id="stage">
+  <div class="stage__top">
+    <span class="stage__kicker">DEZN<span class="stage__dot" aria-hidden="true"></span>AI</span>
+    <button class="stage__theme" id="ai-theme" type="button" aria-pressed="true" title="الوضع النهاري" aria-label="الوضع النهاري">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4 8.6 8.6 0 1 0 20 14.6Z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6" stroke-linecap="round"/></svg>
+      <span class="stage__theme-label" id="ai-theme-label">نهاري</span>
+    </button>
+    <button class="stage__drawer-btn" id="ai-drawer-open" type="button" title="المحادثات" aria-label="المحادثات">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"/></svg>
+      <span>المحادثات</span>
+    </button>
+  </div>
+
+  <div class="stage__greet" id="ai-greet">
+    <h1>إيه اللي تحب تعرفه؟</h1>
+    <p>اسأل عن العمارة والتراث والمشاريع، أو اطلب صورة. الرد بيوصلك وهو بيتكتب.</p>
+  </div>
+
+  <div class="stage__log" id="ai-log" aria-live="polite"></div>
+
+  <div class="stage__dock">
+    <form class="composer" id="ai-form">
+      <label class="sr-only" for="ai-input">رسالتك</label>
+      <textarea id="ai-input" rows="1" maxlength="2000" placeholder="اكتب أي حاجة…"></textarea>
+      <div class="composer__attached" id="ai-attached" hidden></div>
+      <div class="composer__row">
+        <div class="composer__tools">
+          <button class="tool" type="button" id="ai-attach" title="ارفق صورة" aria-label="ارفق صورة">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+            <span>ارفاق</span>
+          </button>
+          <input type="file" id="ai-file" accept="image/*" multiple hidden>
+          <button class="tool" type="button" id="ai-mode" aria-pressed="false" title="اعمل صورة" aria-label="اعمل صورة">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="8.6" cy="10" r="1.5"/><path d="M4 17.2 9.6 12l4 3.7 2.7-2.4L20 17.2"/></svg>
+            <span>صورة</span>
+          </button>
+          <button class="tool" type="button" id="ai-reset" title="محادثة جديدة" aria-label="محادثة جديدة">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4.5h4.5" stroke-linecap="round"/></svg>
+            <span>جديدة</span>
+          </button>
+        </div>
+        <button class="composer__send" type="submit" id="ai-send" aria-label="ابعت">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5.6M12 5.6 6.2 11.4M12 5.6l5.8 5.8"/></svg>
+        </button>
+      </div>
+    </form>
+
+    <div class="suggest" id="ai-prompts">
+      <button type="button" data-q="إيه الفرق بين الريفيـت والأوتوكاد؟"><span class="dot"></span>الريفيـت ولا الأوتوكاد؟</button>
+      <button type="button" data-q="إزاي أبدأ أول مشروع سكني؟"><span class="dot"></span>أول مشروع سكني</button>
+      <button type="button" data-q="اعمل صورة مبنى حديث على كورنيش النيل وقت الغروب" data-image="1"><span class="dot"></span>صورة مبنى على النيل</button>
+      <button type="button" data-q="اشرحلي الفرق بين التراث والمعاصرة في العمارة المصرية"><span class="dot"></span>تراث ومعاصرة</button>
+    </div>
+
+    <p class="stage__fine"><span class="count" id="ai-note"></span> <span>الرسايل بتتبعت للموديل وخلاص، مش بتتخزن عندنا.</span></p>
+  </div>
+</main>
+<script src="assets/ai.js?v=519b382a94"></script>
+</body>
+</html>
