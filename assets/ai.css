@@ -479,3 +479,45 @@ body.app:has(.stage[data-surface="paper"]) { background: #F6F2EA; }
 /* the free picture service stamps its own name in the bottom corner: crop that strip */
 .plate__frame img{clip-path:inset(0 0 7.5% 0)}
 [data-surface="day"] .confirm button{border-color:rgba(0,0,0,.12);background:#fff}
+
+/* ---- design pass: rhythm, motion, answer craft ------------------------- */
+
+.stage__greet h1{font-size:clamp(28px,4.2vw,40px);font-weight:500;letter-spacing:-.015em;line-height:1.25;margin:0 0 12px}
+.stage__greet p{font-size:15.5px;line-height:1.75;max-width:38ch;margin:0 auto}
+.stage__greet{animation:rise .6s cubic-bezier(.22,.61,.36,1) both}
+.stage__top{opacity:.9}
+.stage__dock{animation:rise .5s .08s cubic-bezier(.22,.61,.36,1) both}
+
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes settle{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+.turn{animation:settle .42s cubic-bezier(.22,.61,.36,1) both}
+.turn__text{font-size:16.5px;line-height:1.95;letter-spacing:0}
+.turn__text p{margin:0 0 .85em}
+.turn__text strong{font-weight:600}
+.turn__text li{margin-bottom:.5em;line-height:1.9}
+.turn__text h3,.turn__text h4{margin:1.1em 0 .5em;line-height:1.4}
+
+/* the small row under an answer */
+.turn__acts{display:flex;gap:8px;margin-top:14px;opacity:0;transform:translateY(2px);transition:opacity .25s ease,transform .25s ease}
+.turn:hover .turn__acts,.turn:focus-within .turn__acts,.turn__acts:focus-within{opacity:1;transform:none}
+.act{font:inherit;font-size:13px;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+.act:hover,.act:focus-visible{color:var(--ink);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));background:rgba(255,255,255,.03);outline:none}
+[data-surface="paper"] .act:hover{background:rgba(0,0,0,.03)}
+@media (hover:none){.turn__acts{opacity:1;transform:none}}
+
+/* composer: quieter shape, a soft accent focus */
+.composer{border-radius:22px;transition:border-color .25s ease,box-shadow .25s ease,background .25s ease}
+.composer:focus-within{border-color:color-mix(in srgb,var(--accent) 50%,var(--line));box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 10%,transparent),0 18px 50px rgba(0,0,0,.28)}
+.suggest button{transition:transform .2s ease,border-color .2s,color .2s}
+.suggest button:hover{transform:translateY(-1px)}
+
+/* picture: staged working state with a soft shimmer, then a calm fade in */
+.plate--working .plate__frame{min-height:280px;position:relative;overflow:hidden;background:rgba(255,255,255,.03)}
+.plate__shimmer{position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.06) 38%,rgba(255,255,255,.10) 50%,rgba(255,255,255,.06) 62%,transparent 80%);background-size:220% 100%;animation:shimmer 1.9s linear infinite}
+@keyframes shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
+.plate__steps figcaption,.plate--working figcaption{display:flex;align-items:center;gap:8px}
+.plate__steps span{transition:opacity .3s ease,transform .3s ease}
+.plate__steps span.is-in{animation:stepIn .35s ease both}
+@keyframes stepIn{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+.plate__frame img{transition:opacity .55s ease}

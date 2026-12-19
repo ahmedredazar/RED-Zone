@@ -47,6 +47,12 @@
     askPicture: 'أعملك صورة لده؟',
     yes: 'أيوه، اعملها',
     no: 'لأ، خليها كلام',
+    copy: 'انسخ الرد',
+    copied: 'اتنسخ',
+    more: 'كمّل',
+    morePrompt: 'كمّل على اللي قلته',
+    step2: 'برسم الفكرة',
+    step3: 'بظبط التفاصيل والنور',
     imageAlt: 'صورة مولّدة على DEZN',
     imageFail: 'الصورة ماجاتش. جرب تاني.',
     download: 'افتح بالحجم الكامل',
@@ -179,10 +185,24 @@
     var text = t.querySelector('.turn__text');
     var fig = el('figure', 'plate plate--working');
     var frame = el('div', 'plate__frame');
-    frame.appendChild(el('span', 'plate__spinner'));
+    frame.appendChild(el('span', 'plate__shimmer'));
     fig.appendChild(frame);
-    fig.appendChild(el('figcaption', null, label));
+    var cap = el('figcaption', 'plate__steps');
+    var step = el('span', null, label);
+    cap.appendChild(step);
+    fig.appendChild(cap);
     text.appendChild(fig);
+    var steps = [label, T.step2, T.step3];
+    var i = 0;
+    var timer = setInterval(function () {
+      i = Math.min(i + 1, steps.length - 1);
+      step.classList.remove('is-in');
+      void step.offsetWidth;
+      step.textContent = steps[i];
+      step.classList.add('is-in');
+      if (i >= steps.length - 1) clearInterval(timer);
+    }, 2600);
+    t.__stopSteps = function () { clearInterval(timer); };
     scrollDown();
     return t;
   }
@@ -228,6 +248,26 @@
       ask(q, true);
     });
     scrollDown();
+  }
+
+  function answerActs(t, text) {
+    var row = el('div', 'turn__acts');
+    var copy = el('button', 'act', T.copy);
+    copy.type = 'button';
+    copy.addEventListener('click', function () {
+      var done = function () {
+        copy.textContent = T.copied;
+        setTimeout(function () { copy.textContent = T.copy; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () {});
+    });
+    var more = el('button', 'act', T.more);
+    more.type = 'button';
+    more.addEventListener('click', function () { ask(T.morePrompt); });
+    row.appendChild(copy);
+    row.appendChild(more);
+    t.appendChild(row);
+    return row;
   }
 
   function noteTurn(text) {
@@ -350,6 +390,7 @@
             probe.addEventListener('load', function () {
               if (settled) return;
               settled = true;
+              if (wait.__stopSteps) wait.__stopSteps();
               plate(src, !!d.image, wait);
               if (d.fallback) setNote(T.keyless, false);
               unlock();
@@ -415,6 +456,7 @@
               done = true;
               textEl.innerHTML = '';
               textEl.appendChild(markdown(answer));
+              answerActs(wait, answer);
               if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
               if (payload.used && payload.caps) {
                 setNote(T.left(Math.max(0, payload.caps.visitor - payload.used.visitor), payload.caps.visitor), false);
