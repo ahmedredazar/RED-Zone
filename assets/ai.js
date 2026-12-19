@@ -66,6 +66,128 @@
     });
   }
 
+
+  /* ---- conversations, projects, search -------------------------------- */
+
+  var DB_KEY = 'rz-eng-db';
+
+  function dbLoad() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(DB_KEY) || '{}');
+      return { projects: raw.projects || [], convs: raw.convs || [], current: raw.current || null };
+    } catch (e) { return { projects: [], convs: [], current: null }; }
+  }
+  function dbSave(db) {
+    try { localStorage.setItem(DB_KEY, JSON.stringify(db)); } catch (e) {}
+  }
+  function uid() { return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+
+  var db = dbLoad();
+  if (!db.current && db.convs.length) db.current = db.convs[0].id;
+
+  function currentConv() {
+    for (var i = 0; i < db.convs.length; i++) if (db.convs[i].id === db.current) return db.convs[i];
+    return null;
+  }
+
+  function ensureConv() {
+    var c = currentConv();
+    if (c) return c;
+    c = { id: uid(), projectId: null, title: '', updatedAt: Date.now(), messages: [] };
+    db.convs.unshift(c);
+    db.current = c.id;
+    dbSave(db);
+    renderList();
+    return c;
+  }
+
+  function remember(role, content, images) {
+    var c = ensureConv();
+    c.messages.push({ role: role, content: content, images: images || [] });
+    c.updatedAt = Date.now();
+    if (!c.title && role === 'user') c.title = content.slice(0, 60);
+    dbSave(db);
+    renderList();
+  }
+
+  function projectName(id) {
+    for (var i = 0; i < db.projects.length; i++) if (db.projects[i].id === id) return db.projects[i].name;
+    return 'بدون مشروع';
+  }
+
+  function renderList() {
+    var list = document.getElementById('ai-list');
+    if (!list) return;
+    var q = (document.getElementById('ai-search') || {}).value || '';
+    q = q.trim().toLowerCase();
+    list.innerHTML = '';
+    var groups = [{ id: null, name: 'بدون مشروع' }].concat(db.projects);
+    groups.forEach(function (g) {
+      var items = db.convs.filter(function (c) {
+        if ((c.projectId || null) !== g.id) return false;
+        if (!q) return true;
+        if ((c.title || '').toLowerCase().indexOf(q) >= 0) return true;
+        return c.messages.some(function (m) { return (m.content || '').toLowerCase().indexOf(q) >= 0; });
+      });
+      if (!items.length) return;
+      var head = el('div', 'drawer__group', g.name);
+      list.appendChild(head);
+      items.sort(function (a, b) { return b.updatedAt - a.updatedAt; }).forEach(function (c) {
+        var row = el('button', 'drawer__item' + (c.id === db.current ? ' is-on' : ''), c.title || 'محادثة جديدة');
+        row.type = 'button';
+        row.addEventListener('click', function () { openConv(c.id); });
+        var move = el('span', 'drawer__move', '↗');
+        move.title = 'انقل لمشروع';
+        move.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          var name = prompt('اسم المشروع (فاضي = بدون مشروع)');
+          if (name === null) return;
+          name = name.trim();
+          if (!name) { c.projectId = null; }
+          else {
+            var pj = db.projects.filter(function (x) { return x.name === name; })[0];
+            if (!pj) { pj = { id: uid(), name: name }; db.projects.push(pj); }
+            c.projectId = pj.id;
+          }
+          dbSave(db); renderList();
+        });
+        row.appendChild(move);
+        list.appendChild(row);
+      });
+    });
+    if (!list.children.length) list.appendChild(el('p', 'drawer__empty', q ? 'مفيش نتايج' : 'لسه مفيش محادثات'));
+  }
+
+  function replay(conv) {
+    log.innerHTML = '';
+    if (!conv || !conv.messages.length) {
+      stage.classList.remove('is-chat');
+      return;
+    }
+    stage.classList.add('is-chat');
+    conv.messages.forEach(function (m) {
+      if (m.role === 'user') askTurn(m.content, m.images);
+      else {
+        var t = turn('answer', T.bot);
+        var text = t.querySelector('.turn__text');
+        text.appendChild(markdown(m.content));
+        answerActs(t, m.content);
+      }
+    });
+    scrollDown();
+  }
+
+  function openConv(id) {
+    db.current = id;
+    dbSave(db);
+    replay(currentConv());
+    renderList();
+    closeDrawer();
+  }
+
+  function openDrawer() { var d = document.getElementById('ai-drawer'); if (d) { d.hidden = false; renderList(); } }
+  function closeDrawer() { var d = document.getElementById('ai-drawer'); if (d) d.hidden = true; }
+
   function setImageMode(v) {
     imageMode = !!v;
     if (modeBtn) modeBtn.setAttribute('aria-pressed', imageMode ? 'true' : 'false');
@@ -577,6 +699,7 @@
               }
               answerActs(wait, answer);
               if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
+              if (!wantsImage) { remember('user', q, shots); remember('assistant', answer); }
               if (payload.used && payload.caps) {
                 setNote(T.left(Math.max(0, payload.caps.visitor - payload.used.visitor), payload.caps.visitor), false);
               }
@@ -615,6 +738,33 @@
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(); }
   });
+
+  var drawerOpen = document.getElementById('ai-drawer-open');
+  if (drawerOpen) drawerOpen.addEventListener('click', openDrawer);
+  var drawerClose = document.getElementById('ai-drawer-close');
+  if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+  var newBtn = document.getElementById('ai-new');
+  if (newBtn) newBtn.addEventListener('click', function () {
+    db.current = null;
+    var c = ensureConv();
+    dbSave(db);
+    log.innerHTML = '';
+    stage.classList.remove('is-chat');
+    history = [];
+    saveHistory();
+    renderList();
+    closeDrawer();
+    input.focus();
+  });
+  var newProject = document.getElementById('ai-new-project');
+  if (newProject) newProject.addEventListener('click', function () {
+    var name = prompt('اسم المشروع');
+    if (!name || !name.trim()) return;
+    db.projects.push({ id: uid(), name: name.trim() });
+    dbSave(db); renderList();
+  });
+  var search = document.getElementById('ai-search');
+  if (search) search.addEventListener('input', renderList);
 
   if (attachBtn && fileInput) {
     attachBtn.addEventListener('click', function () { fileInput.click(); });

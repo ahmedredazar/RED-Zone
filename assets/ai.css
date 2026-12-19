@@ -600,3 +600,31 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 
 /* the ask turn carries a red index tick, like a margin annotation */
 .turn--ask .turn__who::before{content:"";display:inline-block;width:6px;height:6px;background:var(--accent);margin-inline-end:8px;vertical-align:middle;border-radius:1px}
+
+/* ---- the conversation drawer: sheets filed by project ------------------ */
+
+.stage__drawer-btn{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink-2);font:inherit;font-size:13px;cursor:pointer;transition:color .2s,border-color .2s}
+.stage__drawer-btn:hover{color:var(--accent);border-color:var(--accent)}
+.stage__drawer-btn svg{width:14px;height:14px}
+.stage__top{gap:10px}
+
+.drawer{position:fixed;inset-block:0;inset-inline-end:0;width:min(360px,86vw);background:var(--surface);border-inline-start:1px solid var(--line);z-index:60;display:flex;flex-direction:column;padding:16px 14px;box-shadow:-30px 0 60px -40px rgba(0,0,0,.6);animation:drawerIn .28s cubic-bezier(.22,.61,.36,1) both}
+@keyframes drawerIn{from{transform:translateX(12px);opacity:0}to{transform:none;opacity:1}}
+.drawer[hidden]{display:none}
+.drawer__top{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.drawer__top input{flex:1;height:38px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:14px;padding:0 12px}
+.drawer__top input:focus{outline:none;border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+.drawer__top button{width:34px;height:34px;border-radius:6px;border:1px solid var(--line);background:none;color:var(--ink-2);font-size:18px;line-height:1;cursor:pointer}
+.drawer__actions{display:flex;gap:8px;margin-bottom:14px}
+.drawer__actions button{flex:1;height:36px;border-radius:6px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+.drawer__actions button:first-child{border-color:var(--accent);color:var(--accent)}
+.drawer__list{overflow:auto;flex:1;display:flex;flex-direction:column;gap:2px}
+.drawer__group{font-size:11.5px;letter-spacing:.06em;color:var(--muted);margin:12px 4px 6px}
+.drawer__item{position:relative;text-align:start;border:none;background:none;color:var(--ink-2);font:inherit;font-size:14px;padding:9px 10px;border-radius:6px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.drawer__item:hover{background:rgba(255,255,255,.04);color:var(--ink)}
+.drawer__item.is-on{color:var(--accent)}
+.drawer__move{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--muted);opacity:0}
+.drawer__item:hover .drawer__move{opacity:1}
+.drawer__empty{color:var(--muted);font-size:13px;padding:10px 4px}
+.stage:not([data-surface="night"]) .drawer{box-shadow:-30px 0 60px -40px rgba(21,18,14,.35)}
+.stage:not([data-surface="night"]) .drawer__item:hover{background:rgba(21,18,14,.05)}
