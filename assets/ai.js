@@ -66,9 +66,19 @@
      few forms it actually uses are turned into elements. Code always runs
      left to right, even inside an RTL page. */
 
+  /* a token the model wrapped in backticks is only kept as code when it
+     really is code; a file name, a path or a link inside Arabic prose is
+     unwrapped and reads as ordinary words */
   function inline(text) {
     return text
-      .replace(/`([^`]+)`/g, '<code dir="ltr">$1</code>')
+      .replace(/`([^`]+)`/g, function (m, body) {
+        var t = body.trim();
+        if (/^https?:\/\//i.test(t) || /\.[a-z]{2,5}(\?|#|$)/i.test(t) || /^[\w-]+\.[a-z]{2,5}$/i.test(t)) {
+          return t.replace(/^https?:\/\//i, '');
+        }
+        if (/^[\w\s.,:;!?()\-]+$/.test(t) && !/[=<>{};]/.test(t)) return t;
+        return '<code dir="ltr">' + t + '</code>';
+      })
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
       .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');

@@ -218,11 +218,17 @@ body.app:has(.stage[data-surface="paper"]) { background: #F6F2EA; }
 }
 
 .turn__text code {
+  font-family: inherit;
+  font-size: 1em;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+}
+
+.turn__text pre code {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: .85em;
-  background: var(--surface-2);
-  border-radius: 4px;
-  padding: .1em .35em;
+  font-size: .82em;
   direction: ltr;
   unicode-bidi: isolate;
 }
