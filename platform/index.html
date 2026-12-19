@@ -8,7 +8,15 @@
 <meta name="theme-color" content="#12110F">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="assets/brand/favicon-32.png?v=ed520d89e7" type="image/png" sizes="32x32">
-<link rel="stylesheet" href="assets/ai.css?v=80630a232e">
+<script>
+/* the chosen surface is applied before the first paint, so there is no flash */
+(function () {
+  var v = 'night';
+  try { v = localStorage.getItem('rz-eng-surface') || localStorage.getItem('rz-ai-surface') || 'night'; } catch (e) {}
+  document.documentElement.setAttribute('data-surface', v === 'paper' ? 'paper' : 'night');
+})();
+</script>
+<link rel="stylesheet" href="assets/ai.css?v=992d46bbf0">
 </head>
 <body class="app">
 <aside class="drawer" id="ai-drawer" hidden>
@@ -108,6 +116,6 @@
     <p class="stage__fine"><span class="count" id="ai-note"></span> <span>الرسايل بتتبعت للموديل وخلاص، مش بتتخزن عندنا.</span></p>
   </div>
 </main>
-<script src="assets/ai.js?v=cd4fc2ae15"></script>
+<script src="assets/ai.js?v=f3ea03763d"></script>
 </body>
 </html>

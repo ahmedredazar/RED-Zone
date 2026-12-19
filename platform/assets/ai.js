@@ -1007,7 +1007,11 @@
 
   /* the surface: paper first (the site's own ground), night one tap away */
   try {
-    if (localStorage.getItem('rz-ai-surface') === 'night') stage.setAttribute('data-surface', 'night');
+    var saved = null;
+    try { saved = localStorage.getItem('rz-eng-surface') || localStorage.getItem('rz-ai-surface'); } catch (e) {}
+    if (saved === 'night') stage.setAttribute('data-surface', 'night');
+    else if (saved === 'paper') stage.removeAttribute('data-surface');
+    document.documentElement.setAttribute('data-surface', saved === 'paper' ? 'paper' : 'night');
   } catch (e) {}
 
   function syncTheme() {
@@ -1027,7 +1031,8 @@
       var night = stage.getAttribute('data-surface') === 'night';
       if (night) stage.removeAttribute('data-surface');
       else stage.setAttribute('data-surface', 'night');
-      try { localStorage.setItem('rz-ai-surface', night ? 'paper' : 'night'); } catch (e) {}
+      try { localStorage.setItem('rz-eng-surface', night ? 'paper' : 'night'); } catch (e) {}
+      document.documentElement.setAttribute('data-surface', night ? 'paper' : 'night');
       syncTheme();
     });
   }
