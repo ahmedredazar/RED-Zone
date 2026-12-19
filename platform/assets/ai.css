@@ -721,3 +721,7 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .turn--ask{position:relative}
 .turn--ask:hover .turn__edit{opacity:1}
 .stop-btn{position:absolute;bottom:calc(100% + 8px);inset-inline-end:14px;background:var(--surface);border-color:var(--line);color:var(--ink)}
+
+/* formulas stay left-to-right inside an RTL answer */
+.katex,.katex-display{direction:ltr;unicode-bidi:isolate}
+.eq-block{direction:ltr;text-align:center}
