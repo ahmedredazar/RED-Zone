@@ -44,6 +44,9 @@
     net: 'النت قطع. جرب تاني.',
     drawing: 'بجهز الصورة…',
     imageCap: 'صورة مولّدة',
+    askPicture: 'أعملك صورة لده؟',
+    yes: 'أيوه، اعملها',
+    no: 'لأ، خليها كلام',
     imageAlt: 'صورة مولّدة على DEZN',
     imageFail: 'الصورة ماجاتش. جرب تاني.',
     download: 'افتح بالحجم الكامل',
@@ -204,6 +207,30 @@
     document.body.appendChild(box);
   }
 
+  function confirmTurn(q) {
+    var t = turn('answer', T.bot);
+    var text = t.querySelector('.turn__text');
+    text.appendChild(el('p', null, T.askPicture));
+    var row = el('div', 'confirm');
+    var yes = el('button', 'confirm__yes', T.yes);
+    var no = el('button', 'confirm__no', T.no);
+    row.appendChild(yes);
+    row.appendChild(no);
+    text.appendChild(row);
+    yes.addEventListener('click', function () {
+      row.parentNode.removeChild(row);
+      text.appendChild(el('p', 'confirm__said', T.drawing));
+      busy = false;
+      ask(q, true);
+    });
+    no.addEventListener('click', function () {
+      row.parentNode.removeChild(row);
+      busy = false;
+      ask(q, true);
+    });
+    scrollDown();
+  }
+
   function noteTurn(text) {
     turn('note', '').querySelector('.turn__text').textContent = text;
   }
@@ -271,10 +298,22 @@
 
   /* ---- the ask ------------------------------------------------------- */
 
-  function ask(text) {
+  function looksLikePicture(q) {
+    return /(اعمل|إعمل|ارسم|إرسم|صمم|صورة|صوره|رسمة|بوستر|لوجو|draw|image|picture|poster|render)/i.test(q);
+  }
+
+  function ask(text, confirmed) {
     if (busy) return;
     var q = (text != null ? text : input.value).trim();
     if (!q) { input.focus(); return; }
+    if (!confirmed && (imageMode || looksLikePicture(q))) {
+      stage.classList.add('is-chat');
+      askTurn(q);
+      input.value = '';
+      grow();
+      confirmTurn(q);
+      return;
+    }
     if (!imageMode && history.length > 11) history = history.slice(-10);
 
     stage.classList.add('is-chat');
@@ -282,7 +321,7 @@
     input.value = '';
     grow();
 
-    var wantsImage = imageMode;
+    var wantsImage = !!confirmed && (imageMode || looksLikePicture(q));
     setImageMode(false);
     var wait = wantsImage ? pictureTurn(T.drawing) : waitTurn();
     busy = true;

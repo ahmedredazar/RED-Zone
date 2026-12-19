@@ -469,3 +469,13 @@ body.app:has(.stage[data-surface="paper"]) { background: #F6F2EA; }
 .lightbox__close{position:fixed;top:18px;inset-inline-end:20px;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
 [data-surface="day"] .lightbox{background:rgba(250,247,242,.96)}
 [data-surface="day"] .lightbox__close{background:#fff;color:#141416;border-color:rgba(0,0,0,.12)}
+
+/* confirm row in the thread */
+.confirm{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.confirm button{font:inherit;font-size:14px;border-radius:999px;padding:9px 18px;cursor:pointer;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:inherit}
+.confirm__yes{background:var(--accent);border-color:var(--accent);color:#fff}
+.confirm__no{opacity:.75}
+.confirm__said{opacity:.6;font-size:14px;margin-top:12px}
+/* the free picture service stamps its own name in the bottom corner: crop that strip */
+.plate__frame img{clip-path:inset(0 0 7.5% 0)}
+[data-surface="day"] .confirm button{border-color:rgba(0,0,0,.12);background:#fff}
