@@ -559,3 +559,44 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .link--dead{color:var(--muted);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--muted) 60%,transparent)}
 .turn__text a{word-break:break-word}
 .link-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+
+/* ==========================================================================
+   Identity pass: DEZN reads like a drawing sheet, not a chat clone.
+   One datum line, numbered sections, corner ticks, quiet motion.
+   ========================================================================== */
+
+/* the greeting: an eyebrow, a big quiet line, a short red datum */
+.stage__greet h1{font-weight:600;letter-spacing:-.02em}
+.stage__greet h1::after{content:"";display:block;width:64px;height:2px;margin:18px auto 0;background:var(--accent);opacity:.9}
+
+/* chips read like sheet labels */
+.suggest button{border-radius:8px;height:36px;font-size:13.5px;letter-spacing:.01em}
+.suggest button::before{content:"";width:5px;height:5px;background:var(--accent);border-radius:1px;display:inline-block;margin-inline-end:2px;opacity:.85}
+
+/* the composer is a title block: square, ruled, with a corner tick */
+.composer{border-radius:6px;position:relative}
+.composer::before{content:"";position:absolute;top:-1px;inset-inline-start:-1px;width:14px;height:14px;border-top:2px solid var(--accent);border-inline-start:2px solid var(--accent);border-start-start-radius:6px;opacity:.9}
+.composer::after{content:"";position:absolute;bottom:-1px;inset-inline-end:-1px;width:14px;height:14px;border-bottom:2px solid var(--accent);border-inline-end:2px solid var(--accent);border-end-end-radius:6px;opacity:.45}
+
+/* every answer is a numbered sheet: sections carry a small red index */
+.turn__text{counter-reset:dz-section}
+.turn__text h3,.turn__text h4{counter-increment:dz-section;position:relative;padding-inline-start:2.2em}
+.turn__text h3::before,.turn__text h4::before{
+  content:counter(dz-section,decimal-leading-zero);
+  position:absolute;inset-inline-start:0;top:.15em;
+  font-size:11px;font-weight:500;letter-spacing:.08em;color:var(--accent);opacity:.9;
+}
+.turn__text ul > li::before{content:"";width:6px;height:1.5px;top:.85em;background:var(--accent)}
+
+/* quiet separation between turns: a hairline that fades at the ends */
+.turn + .turn{border-top:none;position:relative}
+.turn + .turn::before{content:"";position:absolute;top:0;inset-inline:0;height:1px;background:linear-gradient(90deg,transparent,var(--line) 18%,var(--line) 82%,transparent)}
+
+/* the picture plate reads like a print with corner ticks */
+.plate__frame{border-radius:4px}
+.plate__frame::after{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.14);pointer-events:none}
+.stage:not([data-surface="night"]) .plate__frame::after{border-color:rgba(21,18,14,.16)}
+.plate--working .plate__frame::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line-2) 1px,transparent 1px),linear-gradient(90deg,var(--line-2) 1px,transparent 1px);background-size:28px 28px;opacity:.5}
+
+/* the ask turn carries a red index tick, like a margin annotation */
+.turn--ask .turn__who::before{content:"";display:inline-block;width:6px;height:6px;background:var(--accent);margin-inline-end:8px;vertical-align:middle;border-radius:1px}
