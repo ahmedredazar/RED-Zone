@@ -680,6 +680,7 @@
 
     var body = {
       mode: wantsImage ? 'image' : 'chat',
+      depth: (document.getElementById('ai-depth') || {}).value || 'fast',
       lang: 'ar',
       visitor: visitor(),
       prompt: q,
@@ -846,6 +847,54 @@
       else if (k === 'research') { panelNote('البحث التقني هيتفتح هنا: بحث في المصادر والمراجع وملخص بالمصادر.'); }
     });
   });
+
+  var voiceBtn = document.getElementById('ai-voice');
+  if (voiceBtn) {
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    voiceBtn.addEventListener('click', function () {
+      if (!SR) { panelNote('الإدخال بالصوت مش مدعوم في المتصفح ده.'); return; }
+      var rec = new SR();
+      rec.lang = 'ar-EG';
+      rec.interimResults = true;
+      voiceBtn.classList.add('is-on');
+      rec.onresult = function (e) {
+        var txt = '';
+        for (var i = 0; i < e.results.length; i++) txt += e.results[i][0].transcript;
+        input.value = txt;
+        grow();
+      };
+      rec.onend = function () { voiceBtn.classList.remove('is-on'); input.focus(); };
+      rec.onerror = function () { voiceBtn.classList.remove('is-on'); };
+      rec.start();
+    });
+  }
+
+  var toolsBtn = document.getElementById('ai-tools');
+  if (toolsBtn) {
+    toolsBtn.addEventListener('click', function () {
+      var menu = document.querySelector('.tools-menu');
+      if (menu) { menu.remove(); return; }
+      menu = el('div', 'tools-menu');
+      [
+        ['حل مسألة خطوة بخطوة', 'حل المسألة دي خطوة بخطوة مع المعادلات والوحدات: '],
+        ['حوّل وحدات', 'حوّل الوحدات دي ووريني الخطوات: '],
+        ['احسب حمل/عزم', 'احسب الأحمال والعزوم للمعطيات دي: '],
+        ['راجع لوحة', 'راجع اللوحة دي من ناحية الإنشاء والملاءمة للمواصفات: '],
+        ['لخّص مستند', 'لخّص المستند ده في نقاط وأرقام واشتراطات: ']
+      ].forEach(function (it) {
+        var b = el('button', 'tools-menu__item', it[0]);
+        b.type = 'button';
+        b.addEventListener('click', function () {
+          input.value = it[1];
+          menu.remove();
+          input.focus();
+          grow();
+        });
+        menu.appendChild(b);
+      });
+      document.querySelector('.composer').appendChild(menu);
+    });
+  }
 
   var accountBtn = document.getElementById('ai-account');
   if (accountBtn) {

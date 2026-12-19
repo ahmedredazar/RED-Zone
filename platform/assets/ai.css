@@ -657,3 +657,11 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .stage:not([data-surface="night"]) .md-table th{background:rgba(21,18,14,.04)}
 .act--icon{padding:6px 10px;font-size:13px}
 .act--icon.is-on{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+
+/* composer: voice, tools menu, depth select */
+.tool--select{appearance:none;padding-inline:12px 10px;background-image:none;cursor:pointer;color:var(--ink-2)}
+.tool.is-on{color:var(--accent);border-color:var(--accent)}
+.tools-menu{position:absolute;bottom:calc(100% + 8px);inset-inline-start:12px;min-width:220px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px;display:flex;flex-direction:column;gap:2px;box-shadow:0 24px 50px -30px rgba(0,0,0,.7);z-index:20}
+.tools-menu__item{text-align:start;border:none;background:none;color:var(--ink-2);font:inherit;font-size:13.5px;padding:9px 10px;border-radius:6px;cursor:pointer}
+.tools-menu__item:hover{background:rgba(255,255,255,.05);color:var(--ink)}
+.stage:not([data-surface="night"]) .tools-menu__item:hover{background:rgba(21,18,14,.05)}
