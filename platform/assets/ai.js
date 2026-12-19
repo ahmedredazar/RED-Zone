@@ -194,8 +194,8 @@
   /* ---- account: the site's own Supabase auth, quietly ------------------- */
 
   var AUTH = {
-    url: 'https://cezxlxajztkqvpsagsax.supabase.co',
-    key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNlenhseGFqenRrcXZwc2Fnc2F4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczNjgwODAsImV4cCI6MjExMjk0NDA4MH0.IeQtmY0rQNz82aDL0NEn_8KaFF0GQMs432aP5PyvoHs'
+    url: 'https://bbvfqbecfpmhcjbazjar.supabase.co',
+    key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJidmZxYmVjZnBtaGNqYmF6amFyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MTExNTgsImV4cCI6MjExMzE4NzE1OH0.ZegzETyOzx6CRB48KWmnFplQpY2GD83RW_4uDufUaHg'
   };
 
   function authLoad() {
