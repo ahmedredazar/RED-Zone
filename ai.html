@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DEZN AI — ريد زون</title>
-<meta name="description" content="مساعد ريد زون: يسأل ويجاوب عن العمارة والتراث والمشاريع، ويعمل صور. مجاني ومن غير تسجيل.">
+<meta name="description" content="مساعد ريد زون: اسأل عن العمارة والتراث والمشاريع، واطلب صورة. مجاني ومن غير تسجيل.">
 <meta property="og:title" content="ريد زون — منصة معمارية">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/brand/favicon-32.png?v=ed520d89e7" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon-180.png?v=ed520d89e7">
 <link rel="preload" href="assets/fonts/kufi-900.woff2?v=ed520d89e7" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css?v=ed520d89e7">
-<link rel="stylesheet" href="assets/ai.css?v=7b1c67cf8f">
+<link rel="stylesheet" href="assets/ai.css?v=6a118266fb">
 </head>
 <body data-page="ai" data-title-key="site.tagline">
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
@@ -38,7 +38,8 @@
         <a href="library.html" data-nav="library" data-i18n="nav.library"></a>
         <a href="founder.html" data-nav="founder" data-i18n="nav.founder"></a>
         <a href="contact.html" data-nav="contact" data-i18n="nav.contact"></a>
-        <a href="ai.html" data-nav="ai" aria-current="page">DEZN AI</a>
+        <a href="https://ahmedredazar.github.io/RED-Zone/ai.html" data-nav="ai" aria-current="page">DEZN AI</a>
+        <a href="https://ahmedredazar.github.io/RED-Zone/ai.html" data-nav="ai">DEZN AI</a>
       </div>
       <form class="nav__search" data-search-form role="search">
         <input type="search" name="q" data-i18n-ph="search.placeholder" aria-label="Search">
@@ -50,47 +51,52 @@
   </nav>
 </header>
 
-<main id="main" class="ai">
-  <div class="wrap ai__grid">
+<main id="main" class="stage" data-surface="paper">
+  <div class="stage__top">
+    <span class="stage__kicker">DEZN AI</span>
+    <span class="stage__tag">مساعد ريد زون</span>
+    <button class="stage__theme" id="ai-theme" type="button" aria-pressed="false" title="الوضع الليلي" aria-label="الوضع الليلي">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4 8.6 8.6 0 1 0 20 14.6Z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
 
-    <section class="ai__intro" aria-labelledby="ai-title">
-      <p class="ai__kicker">DEZN AI · مساعد ريد زون</p>
-      <h1 class="ai__title" id="ai-title">اسأل، أو اطلب صورة</h1>
-      <p class="ai__lede">مساعد المنصة: يجاوب عن العمارة والتراث والمشاريع، ويقدر يرسم الصورة اللي توصفها. مجاني، ومن غير تسجيل.</p>
+  <div class="stage__greet" id="ai-greet">
+    <h1>إيه اللي تحب تعرفه؟</h1>
+    <p>اسأل عن العمارة والتراث والمشاريع، أو اطلب صورة. الرد بيوصلك وهو بيتكتب.</p>
+  </div>
 
-      <hr class="ai__rule">
+  <div class="stage__log" id="ai-log" aria-live="polite"></div>
 
-      <ol class="ai__prompts" id="ai-prompts">
-        <li><button type="button" data-q="إيه الفرق بين الريفيـت والأوتوكاد؟">إيه الفرق بين الريفيـت والأوتوكاد؟</button></li>
-        <li><button type="button" data-q="إزاي أبدأ أول مشروع سكني؟">إزاي أبدأ أول مشروع سكني؟</button></li>
-        <li><button type="button" data-q="اعمل صورة مبنى حديث على كورنيش النيل وقت الغروب" data-image="1">اعمل صورة مبنى على النيل</button></li>
-      </ol>
-
-      <p class="ai__fine">الرسايل بتتبعت للموديل وخلاص، مش بتتخزن عندنا. الحد اليومي: ٢٠ رسالة و٤ صور للزائر.</p>
-    </section>
-
-    <section class="ai__desk" aria-label="المحادثة">
-      <div class="ai__log" id="ai-log" aria-live="polite"></div>
-
-      <form class="ai__composer" id="ai-form">
-        <button class="ai__mode" type="button" id="ai-mode" aria-pressed="false" title="اعمل صورة" aria-label="اعمل صورة">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4.5" width="18" height="15"/><circle cx="8.6" cy="10" r="1.5"/><path d="M4 17.2 9.6 12l4 3.7 2.7-2.4L20 17.2"/></svg>
-          <span>صورة</span>
+  <div class="stage__dock">
+    <form class="composer" id="ai-form">
+      <label class="sr-only" for="ai-input">رسالتك</label>
+      <textarea id="ai-input" rows="1" maxlength="2000" placeholder="اكتب أي حاجة…"></textarea>
+      <div class="composer__row">
+        <div class="composer__tools">
+          <button class="tool" type="button" id="ai-mode" aria-pressed="false" title="اعمل صورة" aria-label="اعمل صورة">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4.5" width="18" height="15"/><circle cx="8.6" cy="10" r="1.5"/><path d="M4 17.2 9.6 12l4 3.7 2.7-2.4L20 17.2"/></svg>
+            <span>صورة</span>
+          </button>
+          <button class="tool" type="button" id="ai-reset" title="محادثة جديدة" aria-label="محادثة جديدة">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4.5h4.5" stroke-linecap="round"/></svg>
+            <span>جديدة</span>
+          </button>
+        </div>
+        <button class="composer__send" type="submit" id="ai-send" aria-label="ابعت">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5.6M12 5.6 6.2 11.4M12 5.6l5.8 5.8"/></svg>
         </button>
-        <label class="sr-only" for="ai-input">رسالتك</label>
-        <textarea id="ai-input" rows="1" maxlength="2000" placeholder="اكتب سؤالك هنا…"></textarea>
-        <button class="ai__send" type="submit" id="ai-send" aria-label="ابعت">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5.6M12 5.6 6.2 11.4M12 5.6l5.8 5.8"/></svg>
-          <span>ابعت</span>
-        </button>
-      </form>
+      </div>
+    </form>
 
-      <p class="ai__foot">
-        <span class="ai__count" id="ai-note"></span>
-        <span>DEZN AI · نسخة تجريبية على مساحة ريد زون</span>
-      </p>
-    </section>
+    <div class="suggest" id="ai-prompts">
+      <button type="button" data-q="إيه الفرق بين الريفيـت والأوتوكاد؟"><span class="dot"></span>الريفيـت ولا الأوتوكاد؟</button>
+      <button type="button" data-q="إزاي أبدأ أول مشروع سكني؟"><span class="dot"></span>أول مشروع سكني</button>
+      <button type="button" data-q="اعمل صورة مبنى حديث على كورنيش النيل وقت الغروب" data-image="1"><span class="dot"></span>صورة مبنى على النيل</button>
+      <button type="button" data-q="اشرحلي الفرق بين التراث والمعاصرة في العمارة المصرية"><span class="dot"></span>تراث ومعاصرة</button>
+    </div>
 
+    <p class="stage__fine"><span class="count" id="ai-note"></span> <span>الرسايل بتتبعت للموديل وخلاص، مش بتتخزن عندنا.</span></p>
   </div>
 </main>
 
@@ -139,7 +145,7 @@
 <script src="assets/i18n.js?v=ed520d89e7"></script>
 <script src="assets/data.js?v=ed520d89e7"></script>
 <script src="assets/app.js?v=ed520d89e7"></script>
-<script src="assets/ai.js?v=bb3bf4622b"></script>
+<script src="assets/ai.js?v=445b5157b2"></script>
 
 </body>
 </html>

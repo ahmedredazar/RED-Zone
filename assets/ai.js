@@ -1,5 +1,6 @@
-/* DEZN AI on Red Zone — the reader asks, the desk answers.
-   The model key lives in the function, never here: this page only posts to it. */
+/* DEZN AI on Red Zone.
+   One composer, one conversation. The model key lives in the Supabase
+   function, never here: this page only posts to it and reads the stream. */
 (function () {
   var form = document.getElementById('ai-form');
   if (!form) return;
@@ -7,8 +8,11 @@
   var FN = 'https://bbvfqbecfpmhcjbazjar.supabase.co/functions/v1/dezn-ai';
   var FN_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJidmZxYmVjZnBtaGNqYmF6amFyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MTExNTgsImV4cCI6MjExMzE4NzE1OH0.ZegzETyOzx6CRB48KWmnFplQpY2GD83RW_4uDufUaHg';
 
+  var stage = document.querySelector('.stage');
   var log = document.getElementById('ai-log');
   var prompts = document.getElementById('ai-prompts');
+  var themeBtn = document.getElementById('ai-theme');
+  var resetBtn = document.getElementById('ai-reset');
   var input = document.getElementById('ai-input');
   var send = document.getElementById('ai-send');
   var modeBtn = document.getElementById('ai-mode');
@@ -19,8 +23,9 @@
   var history = [];
 
   var T = {
-    you: 'سؤالك', bot: 'DEZN',
-    placeholder: 'اكتب سؤالك هنا…',
+    you: 'سؤالك',
+    bot: 'DEZN',
+    placeholder: 'اكتب أي حاجة…',
     placeholderImage: 'اوصف الصورة اللي عايزها…',
     left: function (n, cap) { return 'فاضل لك ' + n + ' من ' + cap + ' النهارده'; },
     usedUp: 'وصلت لحد الاستخدام بتاعك النهارده. بكره يرجع تاني.',
@@ -32,6 +37,15 @@
     keyless: 'الصورة دي من خدمة مجانية بدون مفتاح، عشان كده عليها علامة صغيرة.'
   };
 
+  /* ---- small helpers ------------------------------------------------- */
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
   function visitor() {
     var k = 'rz-ai-id', v = null;
     try { v = localStorage.getItem(k); } catch (e) {}
@@ -42,18 +56,16 @@
     return v.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
   }
 
-  function el(tag, cls, text) {
-    var n = document.createElement(tag);
-    if (cls) n.className = cls;
-    if (text != null) n.textContent = text;
-    return n;
+  function scrollDown() {
+    var last = log.lastElementChild;
+    if (last && last.scrollIntoView) last.scrollIntoView({ block: 'end', behavior: 'smooth' });
   }
 
-  /* ---- a small, safe markdown renderer -------------------------------
-     Everything is escaped first, so nothing the model writes can become
-     markup; then the few block and inline forms it actually uses are
-     turned into elements. Code blocks always run left to right, even
-     inside an RTL page. */
+  /* ---- markdown -------------------------------------------------------
+     Escaped first, so nothing the model writes can become markup, then the
+     few forms it actually uses are turned into elements. Code always runs
+     left to right, even inside an RTL page. */
+
   function inline(text) {
     return text
       .replace(/`([^`]+)`/g, '<code dir="ltr">$1</code>')
@@ -65,13 +77,11 @@
   function markdown(src) {
     var esc = src.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     var frag = document.createDocumentFragment();
-    var blocks = esc.split(/\n{2,}/);
-    blocks.forEach(function (block) {
-      var lines = block.split('\n');
+    esc.split(/\n{2,}/).forEach(function (block) {
       var fence = block.match(/^```([a-z]*)\n([\s\S]*?)\n?```$/);
       if (fence) {
-        var pre = document.createElement('pre');
-        var code = document.createElement('code');
+        var pre = el('pre');
+        var code = el('code');
         if (fence[1]) code.className = 'lang-' + fence[1];
         code.setAttribute('dir', 'ltr');
         code.textContent = fence[2].replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
@@ -81,45 +91,43 @@
       }
       var h = block.match(/^(#{2,4})\s+(.*)$/);
       if (h) {
-        var el = document.createElement(h[1].length === 2 ? 'h3' : 'h4');
-        el.innerHTML = inline(h[2]);
-        frag.appendChild(el);
+        var head = el(h[1].length === 2 ? 'h3' : 'h4');
+        head.innerHTML = inline(h[2]);
+        frag.appendChild(head);
         return;
       }
       if (/^&gt;\s?/.test(block)) {
-        var q = document.createElement('blockquote');
+        var q = el('blockquote');
         q.innerHTML = inline(block.replace(/^&gt;\s?/gm, '').replace(/\n/g, '<br>'));
         frag.appendChild(q);
         return;
       }
+      var lines = block.split('\n');
       var ordered = lines.every(function (l) { return /^\s*\d+[.)]\s+/.test(l); });
       var bulleted = lines.every(function (l) { return /^\s*[-*•]\s+/.test(l); });
       if (ordered || bulleted) {
-        var list = document.createElement(ordered ? 'ol' : 'ul');
+        var list = el(ordered ? 'ol' : 'ul');
         lines.forEach(function (l) {
           if (!l.trim()) return;
-          var li = document.createElement('li');
+          var li = el('li');
           li.innerHTML = inline(l.replace(/^\s*(?:[-*•]|\d+[.)])\s+/, ''));
           list.appendChild(li);
         });
         frag.appendChild(list);
         return;
       }
-      var p = document.createElement('p');
+      var p = el('p');
       p.innerHTML = inline(block).replace(/\n/g, '<br>');
       frag.appendChild(p);
     });
     return frag;
   }
 
-  function scrollDown() {
-    var last = log.lastElementChild;
-    if (last && last.scrollIntoView) last.scrollIntoView({ block: 'end', behavior: 'smooth' });
-  }
+  /* ---- turns --------------------------------------------------------- */
 
   function turn(kind, who) {
     var t = el('div', 'turn turn--' + kind);
-    t.appendChild(el('span', 'turn__who', who));
+    t.appendChild(el('span', 'turn__who', who || ''));
     var text = el('div', 'turn__text');
     t.appendChild(text);
     log.appendChild(t);
@@ -128,11 +136,10 @@
   }
 
   function askTurn(q) {
-    var t = turn('ask', T.you);
-    t.querySelector('.turn__text').textContent = q;
+    turn('ask', T.you).querySelector('.turn__text').textContent = q;
   }
 
-  function botTurn() {
+  function waitTurn() {
     var t = turn('answer', T.bot);
     var dots = el('span', 'dots');
     dots.appendChild(el('i')); dots.appendChild(el('i')); dots.appendChild(el('i'));
@@ -141,8 +148,7 @@
   }
 
   function noteTurn(text) {
-    var t = turn('note', '');
-    t.querySelector('.turn__text').textContent = text;
+    turn('note', '').querySelector('.turn__text').textContent = text;
   }
 
   function plate(src, prompt, isData) {
@@ -169,10 +175,12 @@
     scrollDown();
   }
 
+  /* ---- state --------------------------------------------------------- */
+
   function setNote(text, warn) {
     if (!note) return;
     note.textContent = text || '';
-    note.className = 'ai__count' + (warn ? ' ai__count--warn' : '');
+    note.className = 'count' + (warn ? ' count--warn' : '');
   }
 
   function lock(text) {
@@ -190,8 +198,17 @@
 
   function grow() {
     input.style.height = 'auto';
-    input.style.height = Math.min(input.scrollHeight, 150) + 'px';
+    input.style.height = Math.min(input.scrollHeight, 180) + 'px';
   }
+
+  function handleError(d) {
+    noteTurn((d && d.message) || T.net);
+    if (d && d.error === 'visitor-cap') lock(T.usedUp);
+    else if (d && d.error === 'site-cap') lock(T.siteUp);
+    else unlock();
+  }
+
+  /* ---- the ask ------------------------------------------------------- */
 
   function ask(text) {
     if (busy) return;
@@ -199,13 +216,12 @@
     if (!q) { input.focus(); return; }
     if (!imageMode && history.length > 11) history = history.slice(-10);
 
-    var empty = log.querySelector('.empty');
-    if (empty) empty.remove();
-
+    stage.classList.add('is-chat');
     askTurn(q);
     input.value = '';
     grow();
-    var wait = botTurn();
+
+    var wait = waitTurn();
     busy = true;
     send.disabled = true;
 
@@ -223,6 +239,7 @@
       body: JSON.stringify(body)
     }).then(function (r) {
       var ct = r.headers.get('content-type') || '';
+
       if (!r.ok || ct.indexOf('text/event-stream') === -1) {
         return r.json().catch(function () { return {}; }).then(function (d) {
           if (wait.parentNode) wait.parentNode.removeChild(wait);
@@ -233,13 +250,13 @@
             unlock();
             return;
           }
-          return handleError(d);
+          handleError(d);
         });
       }
 
       var textEl = wait.querySelector('.turn__text');
       textEl.innerHTML = '';
-      var live = el('span', 'live');
+      var live = el('span');
       var caret = el('span', 'caret');
       textEl.appendChild(live);
       textEl.appendChild(caret);
@@ -248,7 +265,7 @@
       var dec = new TextDecoder();
       var buf = '';
       var answer = '';
-      var finished = false;
+      var done = false;
 
       function pump() {
         return reader.read().then(function (res) {
@@ -261,16 +278,18 @@
             if (chunk.indexOf('data:') !== 0) continue;
             var payload;
             try { payload = JSON.parse(chunk.slice(5).trim()); } catch (e) { continue; }
+
             if (payload.delta) {
               answer += payload.delta;
               live.textContent = answer;
               scrollDown();
             } else if (payload.error) {
-              finished = true;
+              done = true;
               if (wait.parentNode) wait.parentNode.removeChild(wait);
-              return handleError(payload);
+              handleError(payload);
+              return;
             } else if (payload.done) {
-              finished = true;
+              done = true;
               textEl.innerHTML = '';
               textEl.appendChild(markdown(answer));
               if (!imageMode) history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]);
@@ -282,21 +301,20 @@
               return;
             }
           }
-          if (!finished) return pump();
+          if (!done) return pump();
         });
       }
 
       return pump().then(function () {
-        if (!finished) {
-          textEl.innerHTML = '';
-          if (answer) {
-            textEl.appendChild(markdown(answer));
-            if (!imageMode) history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]);
-          } else {
-            noteTurn(T.net);
-          }
-          unlock();
+        if (done) return;
+        textEl.innerHTML = '';
+        if (answer) {
+          textEl.appendChild(markdown(answer));
+          if (!imageMode) history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]);
+        } else {
+          noteTurn(T.net);
         }
+        unlock();
       });
     }).catch(function () {
       if (wait.parentNode) wait.parentNode.removeChild(wait);
@@ -305,16 +323,10 @@
     });
   }
 
-  function handleError(d) {
-    if (wait) {}
-    var msg = (d && d.message) || T.net;
-    noteTurn(msg);
-    if (d && d.error === 'visitor-cap') lock(T.usedUp);
-    else if (d && d.error === 'site-cap') lock(T.siteUp);
-    else unlock();
-  }
+  /* ---- wiring -------------------------------------------------------- */
 
   form.addEventListener('submit', function (e) { e.preventDefault(); ask(); });
+
   input.addEventListener('input', grow);
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(); }
@@ -342,6 +354,40 @@
     });
   }
 
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      log.innerHTML = '';
+      history = [];
+      stage.classList.remove('is-chat');
+      setNote('', false);
+      input.value = '';
+      grow();
+      input.focus();
+    });
+  }
+
+  /* the surface: paper first (the site's own ground), night one tap away */
+  try {
+    if (localStorage.getItem('rz-ai-surface') === 'night') stage.setAttribute('data-surface', 'night');
+  } catch (e) {}
+
+  function syncTheme() {
+    var night = stage.getAttribute('data-surface') === 'night';
+    themeBtn.setAttribute('aria-pressed', night ? 'true' : 'false');
+    themeBtn.setAttribute('aria-label', night ? 'الوضع النهاري' : 'الوضع الليلي');
+    themeBtn.setAttribute('title', night ? 'الوضع النهاري' : 'الوضع الليلي');
+  }
+
+  if (themeBtn) {
+    syncTheme();
+    themeBtn.addEventListener('click', function () {
+      var night = stage.getAttribute('data-surface') === 'night';
+      if (night) stage.removeAttribute('data-surface');
+      else stage.setAttribute('data-surface', 'night');
+      try { localStorage.setItem('rz-ai-surface', night ? 'paper' : 'night'); } catch (e) {}
+      syncTheme();
+    });
+  }
+
   grow();
-  emptyState();
 })();
