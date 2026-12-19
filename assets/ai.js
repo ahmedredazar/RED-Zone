@@ -215,6 +215,14 @@
         if (run.kind === 'p') {
           var body = run.lines.join('\n').trim();
           if (!body) return;
+          /* a line that is only bold type is a section head, not a paragraph */
+          var only = body.match(/^\*\*([^*]{2,60})\*\*\s*:?$/);
+          if (only) {
+            var hd = el('h3');
+            hd.innerHTML = inline(only[1]);
+            frag.appendChild(hd);
+            return;
+          }
           var p = el('p');
           p.innerHTML = inline(body).replace(/\n/g, '<br>');
           frag.appendChild(p);
