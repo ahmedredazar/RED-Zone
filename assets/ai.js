@@ -152,7 +152,11 @@
       })
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
-      .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/(^|[\s(])(https?:\/\/([^\s<)]+))/g, function (m, pre, url, host) {
+        var label = host.replace(/^www\./, '').split('/')[0];
+        return pre + '<a href="' + url + '" target="_blank" rel="noopener">' + label + '</a>';
+      });
   }
 
   function markdown(src) {
