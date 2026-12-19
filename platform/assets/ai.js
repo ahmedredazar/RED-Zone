@@ -381,6 +381,10 @@
   }
 
   var T = {
+    sourcesHead: 'المصادر اللي اتقرت',
+    picsHead: 'صور من ويكيميديا كومنز',
+    picsNote: 'صور بحقوق حرة من ويكيميديا كومنز، مش من عملي.',
+    picFallback: 'صورة',
     you: 'سؤالك',
     bot: 'DEZN',
     placeholder: 'اكتب أي حاجة…',
@@ -992,6 +996,7 @@
                 });
                 textEl.appendChild(el('p', 'link-note', T.linkNote));
               }
+              extras(wait, payload);
               answerActs(wait, answer);
               if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
               if (!wantsImage) { remember('user', q, shots); remember('assistant', answer); }
@@ -1021,6 +1026,64 @@
       noteTurn(T.net);
       unlock();
     });
+  }
+
+
+  /* ---- real sources and real pictures ---------------------------------- */
+  function hostOf(u) {
+    try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; }
+  }
+
+  function sourcesBlock(list) {
+    var box = el('div', 'srcs');
+    box.appendChild(el('div', 'srcs__head', T.sourcesHead));
+    var ol = el('ol', 'srcs__list');
+    list.forEach(function (src) {
+      var li = el('li');
+      var a = el('a');
+      a.href = src.url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = src.title || hostOf(src.url);
+      li.appendChild(a);
+      li.appendChild(el('span', 'srcs__host', hostOf(src.url)));
+      ol.appendChild(li);
+    });
+    box.appendChild(ol);
+    return box;
+  }
+
+  function picsBlock(list) {
+    var box = el('div', 'pics');
+    box.appendChild(el('div', 'srcs__head', T.picsHead));
+    var grid = el('div', 'pics__grid');
+    list.forEach(function (p) {
+      var fig = el('figure', 'pics__item');
+      var img = el('img');
+      img.src = p.thumb;
+      img.alt = p.title || '';
+      img.loading = 'lazy';
+      fig.appendChild(img);
+      var cap = el('figcaption');
+      var a = el('a');
+      a.href = p.page;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = p.title || T.picFallback;
+      cap.appendChild(a);
+      var line = [p.license, p.artist].filter(Boolean).join(' · ');
+      if (line) cap.appendChild(el('span', 'pics__lic', line));
+      fig.appendChild(cap);
+      grid.appendChild(fig);
+    });
+    box.appendChild(grid);
+    box.appendChild(el('p', 'pics__note', T.picsNote));
+    return box;
+  }
+
+  function extras(parent, payload) {
+    if (payload && payload.sources && payload.sources.length) parent.appendChild(sourcesBlock(payload.sources));
+    if (payload && payload.images && payload.images.length) parent.appendChild(picsBlock(payload.images));
   }
 
   /* ---- wiring -------------------------------------------------------- */
