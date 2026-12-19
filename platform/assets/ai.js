@@ -19,6 +19,7 @@
   var note = document.getElementById('ai-note');
 
   var imageMode = false;
+  var currentStop = null;
 
   var pending = [];
   var attachBtn = document.getElementById('ai-attach');
@@ -396,6 +397,8 @@
     copy: 'انسخ الرد',
     copied: 'اتنسخ',
     again: 'أعد الصياغة',
+    edit: 'تعديل',
+    export: 'نزّل الرد',
     good: 'رد مفيد',
     bad: 'رد مش مفيد',
     morePrompt: 'كمّل على اللي قلته',
@@ -403,6 +406,7 @@
     step3: 'بظبط التفاصيل والنور',
     imageAlt: 'صورة مولّدة على DEZN',
     reading: 'ببص على الصورة…',
+    stop: 'إيقاف',
     attach: 'ارفاق',
     deadLink: 'اللينك ده مش راجع',
     linkNote: 'اللينكات المشطوبة مش متأكد منها — اتأكد قبل ما تعتمد عليها.',
@@ -444,6 +448,13 @@
   /* a token the model wrapped in backticks is only kept as code when it
      really is code; a file name, a path or a link inside Arabic prose is
      unwrapped and reads as ordinary words */
+  function mathHtml(tex, display) {
+    if (window.katex) {
+      try { return window.katex.renderToString(tex, { displayMode: !!display, throwOnError: false, output: 'html' }); } catch (e) {}
+    }
+    return '<span class="eq-inline" dir="ltr">' + tex + '</span>';
+  }
+
   function inline(text) {
     return text
       .replace(/`([^`]+)`/g, function (m, body) {
@@ -454,11 +465,13 @@
         if (/^[\w\s.,:;!?()\-]+$/.test(t) && !/[=<>{};]/.test(t)) return t;
         return '<code dir="ltr">' + t + '</code>';
       })
-      .replace(/\\\(([^)]+)\\\)/g, function (m, body) {
-        var clean = body.replace(/\\text\{([^{}]+)\}/g, '$1').replace(/\\[a-zA-Z]+/g, ' ').replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
-        return '<span class="eq-inline" dir="ltr">' + clean + '</span>';
+      .replace(/\\\(([\s\S]+?)\\\)/g, function (m, body) { return mathHtml(body, false); })
+      /* a bare dollar in Arabic prose is a dollar: only pairs with no space inside and
+         something maths-looking between them become formulas */
+      .replace(/\$(?!\s)([^$\n]{1,120}?)(?<!\s)\$/g, function (m, body) {
+        if (!/[\\^_=+\/0-9a-zA-Z]/.test(body)) return m;
+        return mathHtml(body, false);
       })
-      .replace(/\$([^$]{1,80})\$/g, '<span class="eq-inline" dir="ltr">$1</span>')
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
       .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
@@ -496,6 +509,14 @@
         frag.appendChild(q);
         return;
       }
+      var disp = block.match(/^\s*\$\$([\s\S]*?)\$\$\s*$/) || block.match(/^\s*\\\[([\s\S]*?)\\\]\s*$/);
+      if (disp) {
+        var eqBox = el('div', 'eq-block');
+        eqBox.innerHTML = mathHtml(disp[1].trim(), true);
+        frag.appendChild(eqBox);
+        return;
+      }
+
       /* leftovers of LaTeX-style maths: show them as clean centred equations */
       var eq = block.match(/^\s*(?:\\\[|\$\$)\s*([\s\S]*?)\s*(?:\\\]|\$\$)\s*$/);
       if (eq) {
@@ -590,8 +611,25 @@
     return t;
   }
 
+  function editPrompt(turnEl) {
+    var body = turnEl.querySelector('.turn__text');
+    var q = body ? body.innerText.trim() : '';
+    if (!q) return;
+    var node = turnEl.nextElementSibling;
+    while (node) { var next = node.nextElementSibling; node.remove(); node = next; }
+    turnEl.remove();
+    input.value = q;
+    grow();
+    input.focus();
+  }
+
   function askTurn(q, shots) {
-    var text = turn('ask', T.you).querySelector('.turn__text');
+    var t0 = turn('ask', T.you);
+    var text = t0.querySelector('.turn__text');
+    var ed = el('button', 'turn__edit', T.edit);
+    ed.type = 'button';
+    ed.addEventListener('click', function () { editPrompt(t0); });
+    t0.appendChild(ed);
     if (q) text.appendChild(el('p', null, q));
     if (shots && shots.length) {
       var strip = el('div', 'turn__shots');
@@ -706,6 +744,17 @@
       }
       if (q) ask(q);
     });
+    var exp = el('button', 'act', T.export);
+    exp.type = 'button';
+    exp.addEventListener('click', function () {
+      var blob = new Blob([text], { type: 'text/markdown;charset=utf-8' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'dezn-answer.md';
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    });
+    row.appendChild(exp);
     var up = el('button', 'act act--icon', '👍');
     var down = el('button', 'act act--icon', '👎');
     up.type = 'button'; down.type = 'button';
@@ -768,6 +817,9 @@
   }
 
   function unlock() {
+    var sb = document.querySelector('.stop-btn');
+    if (sb) sb.remove();
+    currentStop = null;
     busy = false;
     send.disabled = false;
     input.disabled = false;
@@ -815,6 +867,12 @@
 
     var wantsImage = !!confirmed && (imageMode || looksLikePicture(q));
     setImageMode(false);
+    var ctrl = new AbortController();
+    var stop = el('button', 'act stop-btn', T.stop);
+    stop.type = 'button';
+    stop.addEventListener('click', function () { ctrl.abort(); });
+    document.querySelector('.composer').appendChild(stop);
+    currentStop = function () { ctrl.abort(); };
     var wait = wantsImage ? pictureTurn(T.drawing) : waitTurn();
     if (!wantsImage && shots.length) {
       var wt = wait.querySelector('.turn__text');
@@ -838,6 +896,7 @@
     };
 
     fetch(FN, {
+      signal: ctrl.signal,
       method: 'POST',
       headers: (function () {
         var a = authLoad();
