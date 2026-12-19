@@ -218,13 +218,12 @@
     row.appendChild(no);
     text.appendChild(row);
     yes.addEventListener('click', function () {
-      row.parentNode.removeChild(row);
-      text.appendChild(el('p', 'confirm__said', T.drawing));
+      if (t.parentNode) t.parentNode.removeChild(t);
       busy = false;
       ask(q, true);
     });
     no.addEventListener('click', function () {
-      row.parentNode.removeChild(row);
+      if (t.parentNode) t.parentNode.removeChild(t);
       busy = false;
       ask(q, true);
     });
