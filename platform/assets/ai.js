@@ -929,7 +929,6 @@
               ask(q);
             });
             probe.src = src;
-            if (d.used && d.caps) setNote(T.left(Math.max(0, d.caps.visitor - d.used.visitor), d.caps.visitor), false);
             return;
           }
           if (wantsImage) {
@@ -996,9 +995,7 @@
               answerActs(wait, answer);
               if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
               if (!wantsImage) { remember('user', q, shots); remember('assistant', answer); }
-              if (payload.used && payload.caps) {
-                setNote(T.left(Math.max(0, payload.caps.visitor - payload.used.visitor), payload.caps.visitor), false);
-              }
+              setNote('', false);
               unlock();
               scrollDown();
               return;
