@@ -193,7 +193,7 @@
 
   var AUTH = {
     url: 'https://cezxlxajztkqvpsagsax.supabase.co',
-    key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNlenhseGFqenRrcXZwc2FncmF4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczNjgwODAsImV4cCI6MjExMjk0NDA4MH0.IeQtmY0rQNz82aDL0NEn_8KaFF0GQMs432aP5PyvoHs'
+    key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNlenhseGFqenRrcXZwc2Fnc2F4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczNjgwODAsImV4cCI6MjExMjk0NDA4MH0.IeQtmY0rQNz82aDL0NEn_8KaFF0GQMs432aP5PyvoHs'
   };
 
   function authLoad() {
