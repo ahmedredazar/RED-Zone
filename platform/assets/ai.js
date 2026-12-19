@@ -319,7 +319,10 @@
         if (/^[\w\s.,:;!?()\-]+$/.test(t) && !/[=<>{};]/.test(t)) return t;
         return '<code dir="ltr">' + t + '</code>';
       })
-      .replace(/\\\(([^)]+)\\\)/g, '<span class="eq-inline" dir="ltr">$1</span>')
+      .replace(/\\\(([^)]+)\\\)/g, function (m, body) {
+        var clean = body.replace(/\\text\{([^{}]+)\}/g, '$1').replace(/\\[a-zA-Z]+/g, ' ').replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
+        return '<span class="eq-inline" dir="ltr">' + clean + '</span>';
+      })
       .replace(/\$([^$]{1,80})\$/g, '<span class="eq-inline" dir="ltr">$1</span>')
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
