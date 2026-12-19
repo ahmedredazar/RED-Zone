@@ -628,3 +628,8 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .drawer__empty{color:var(--muted);font-size:13px;padding:10px 4px}
 .stage:not([data-surface="night"]) .drawer{box-shadow:-30px 0 60px -40px rgba(21,18,14,.35)}
 .stage:not([data-surface="night"]) .drawer__item:hover{background:rgba(21,18,14,.05)}
+
+/* account: a quiet line, never a prompt to upgrade */
+.stage__account{height:34px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink-2);font:inherit;font-size:13px;cursor:pointer;transition:color .2s,border-color .2s;max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stage__account:hover{color:var(--accent);border-color:var(--accent)}
+.stage__account.is-in{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}

@@ -188,6 +188,49 @@
   function openDrawer() { var d = document.getElementById('ai-drawer'); if (d) { d.hidden = false; renderList(); } }
   function closeDrawer() { var d = document.getElementById('ai-drawer'); if (d) d.hidden = true; }
 
+
+  /* ---- account: the site's own Supabase auth, quietly ------------------- */
+
+  var AUTH = {
+    url: 'https://cezxlxajztkqvpsagsax.supabase.co',
+    key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNlenhseGFqenRrcXZwc2FncmF4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczNjgwODAsImV4cCI6MjExMjk0NDA4MH0.IeQtmY0rQNz82aDL0NEn_8KaFF0GQMs432aP5PyvoHs'
+  };
+
+  function authLoad() {
+    try { return JSON.parse(localStorage.getItem('rz-eng-auth') || 'null'); } catch (e) { return null; }
+  }
+  function authSave(v) {
+    try { v ? localStorage.setItem('rz-eng-auth', JSON.stringify(v)) : localStorage.removeItem('rz-eng-auth'); } catch (e) {}
+    paintAccount();
+  }
+  function paintAccount() {
+    var b = document.getElementById('ai-account');
+    if (!b) return;
+    var a = authLoad();
+    b.textContent = a && a.email ? a.email.split('@')[0] : 'دخول';
+    b.classList.toggle('is-in', !!(a && a.token));
+    b.title = a && a.email ? a.email + ' — اضغط للخروج' : 'دخول بإيميلك';
+  }
+
+  /* the magic link comes back as #access_token=…; pick it up and tidy the URL */
+  (function catchSession() {
+    var h = location.hash || '';
+    if (h.indexOf('access_token=') < 0) return;
+    var q = {};
+    h.replace(/^#/, '').split('&').forEach(function (pair) {
+      var kv = pair.split('=');
+      q[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || '');
+    });
+    if (q.access_token) {
+      authSave({ token: q.access_token, refresh: q.refresh_token || '', email: '' });
+      fetch(AUTH.url + '/auth/v1/user', { headers: { apikey: AUTH.key, Authorization: 'Bearer ' + q.access_token } })
+        .then(function (r) { return r.json(); })
+        .then(function (u) { if (u && u.email) authSave({ token: q.access_token, refresh: q.refresh_token || '', email: u.email }); })
+        .catch(function () {});
+      history.replaceState(null, '', location.pathname);
+    }
+  })();
+
   function setImageMode(v) {
     imageMode = !!v;
     if (modeBtn) modeBtn.setAttribute('aria-pressed', imageMode ? 'true' : 'false');
@@ -607,7 +650,10 @@
 
     fetch(FN, {
       method: 'POST',
-      headers: { apikey: FN_KEY, Authorization: 'Bearer ' + FN_KEY, 'Content-Type': 'application/json' },
+      headers: (function () {
+        var a = authLoad();
+        return { apikey: FN_KEY, Authorization: 'Bearer ' + ((a && a.token) || FN_KEY), 'Content-Type': 'application/json' };
+      })(),
       body: JSON.stringify(body)
     }).then(function (r) {
       var ct = r.headers.get('content-type') || '';
@@ -738,6 +784,29 @@
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(); }
   });
+
+  var accountBtn = document.getElementById('ai-account');
+  if (accountBtn) {
+    paintAccount();
+    accountBtn.addEventListener('click', function () {
+      var a = authLoad();
+      if (a && a.token) {
+        if (confirm('تخرج من الحساب؟')) authSave(null);
+        return;
+      }
+      var email = prompt('إيميلك، وهبعتلك لينك دخول من غير باسورد');
+      if (!email || email.indexOf('@') < 0) return;
+      accountBtn.textContent = '…';
+      fetch(AUTH.url + '/auth/v1/otp', {
+        method: 'POST',
+        headers: { apikey: AUTH.key, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email.trim(), create_user: true, options: { email_redirect_to: location.href.split('#')[0] } })
+      }).then(function (r) {
+        accountBtn.textContent = r.ok ? 'شوف إيميلك' : 'جرب تاني';
+        setTimeout(paintAccount, 6000);
+      }).catch(function () { accountBtn.textContent = 'جرب تاني'; setTimeout(paintAccount, 4000); });
+    });
+  }
 
   var drawerOpen = document.getElementById('ai-drawer-open');
   if (drawerOpen) drawerOpen.addEventListener('click', openDrawer);
