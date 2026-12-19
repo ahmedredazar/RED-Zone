@@ -93,7 +93,8 @@
   function ensureConv() {
     var c = currentConv();
     if (c) return c;
-    c = { id: uid(), projectId: null, title: '', updatedAt: Date.now(), messages: [] };
+    var aid = authLoad();
+    c = { id: (aid && aid.token && window.crypto && crypto.randomUUID) ? crypto.randomUUID() : uid(), projectId: null, title: '', updatedAt: Date.now(), messages: [] };
     db.convs.unshift(c);
     db.current = c.id;
     dbSave(db);
@@ -108,6 +109,7 @@
     if (!c.title && role === 'user') c.title = content.slice(0, 60);
     dbSave(db);
     renderList();
+    if (authLoad() && authLoad().token) syncRemote(c);
   }
 
   function projectName(id) {
@@ -230,6 +232,139 @@
       history.replaceState(null, '', location.pathname);
     }
   })();
+
+
+  /* ---- real accounts: Supabase auth, server-side conversations -------- */
+
+  function sbHeaders(extra) {
+    var a = authLoad();
+    return Object.assign({
+      apikey: AUTH.key,
+      Authorization: 'Bearer ' + ((a && a.token) || AUTH.key),
+      'Content-Type': 'application/json'
+    }, extra || {});
+  }
+
+  function authStore(session, email, userId) {
+    var rec = session ? {
+      token: session.access_token,
+      refresh: session.refresh_token,
+      email: email || '',
+      userId: userId || (session.user && session.user.id) || '',
+      exp: Date.now() + (session.expires_in ? session.expires_in * 1000 : 3600000)
+    } : null;
+    authSave(rec);
+  }
+
+  function refreshSession() {
+    var a = authLoad();
+    if (!a || !a.refresh || !a.exp) return Promise.resolve(a);
+    if (Date.now() < a.exp - 60000) return Promise.resolve(a);
+    return fetch(AUTH.url + '/auth/v1/token?grant_type=refresh_token', {
+      method: 'POST', headers: { apikey: AUTH.key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ refresh_token: a.refresh })
+    }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || !j.access_token) { authSave(null); return null; }
+      authStore(j, a.email, a.userId);
+      return authLoad();
+    }).catch(function () { return a; });
+  }
+
+  function authPanel(open) {
+    var box = document.getElementById('ai-auth');
+    if (!box) return;
+    box.hidden = !open;
+    if (open) document.getElementById('auth-email').focus();
+  }
+
+  function authMode(mode) {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-auth]'), function (b) {
+      b.classList.toggle('is-on', b.getAttribute('data-auth') === mode);
+    });
+    document.getElementById('auth-pass-row').style.display = mode === 'reset' ? 'none' : '';
+    document.getElementById('auth-go').textContent = mode === 'signup' ? 'أنشئ الحساب' : mode === 'reset' ? 'ابعت لينك' : 'دخول';
+    document.getElementById('ai-auth').setAttribute('data-mode', mode);
+    document.getElementById('auth-note').textContent = '';
+  }
+
+  function authSubmit() {
+    var mode = document.getElementById('ai-auth').getAttribute('data-mode') || 'login';
+    var email = (document.getElementById('auth-email').value || '').trim();
+    var pass = document.getElementById('auth-pass').value || '';
+    var note = document.getElementById('auth-note');
+    if (!email || email.indexOf('@') < 0) { note.textContent = 'اكتب إيميل صح'; return; }
+    if (mode !== 'reset' && pass.length < 8) { note.textContent = 'الباسورد لازم 8 حروف على الأقل'; return; }
+    note.textContent = '…';
+    var url = AUTH.url + (mode === 'signup' ? '/auth/v1/signup'
+      : mode === 'reset' ? '/auth/v1/recover'
+      : '/auth/v1/token?grant_type=password');
+    fetch(url, {
+      method: 'POST', headers: { apikey: AUTH.key, 'Content-Type': 'application/json' },
+      body: JSON.stringify(mode === 'reset' ? { email: email } : { email: email, password: pass })
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (!res.ok) {
+          note.textContent = (res.j && (res.j.msg || res.j.error_description || res.j.message)) || 'حصلت مشكلة، جرب تاني';
+          return;
+        }
+        if (mode === 'reset') { note.textContent = 'بعتنالك لينك تغيير الباسورد على إيميلك'; return; }
+        if (res.j && res.j.access_token) {
+          authStore(res.j, email, res.j.user && res.j.user.id);
+          authPanel(false);
+          loadServerConversations();
+        } else {
+          note.textContent = 'تمام، افتح إيميلك وأكد الحساب بعدين ادخل.';
+        }
+      }).catch(function () { note.textContent = 'النت قطع، جرب تاني'; });
+  }
+
+  /* conversations that live on the server, for a signed-in visitor */
+  function loadServerConversations() {
+    var a = authLoad();
+    if (!a || !a.token) return;
+    fetch(AUTH.url + '/rest/v1/dezn_conversations?select=id,title,project_id,updated_at&order=updated_at.desc&limit=50', { headers: sbHeaders() })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (rows) {
+        if (!Array.isArray(rows) || !rows.length) return;
+        db.convs = rows.map(function (r) {
+          return { id: r.id, projectId: r.project_id, title: r.title, updatedAt: new Date(r.updated_at).getTime(), messages: [], remote: true };
+        });
+        db.current = db.convs[0].id;
+        dbSave(db);
+        renderList();
+        loadServerMessages(db.current);
+      }).catch(function () {});
+  }
+
+  function loadServerMessages(id) {
+    fetch(AUTH.url + '/rest/v1/dezn_messages?conversation_id=eq.' + id + '&select=role,content,created_at&order=id.asc&limit=200', { headers: sbHeaders() })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (rows) {
+        var c = currentConv();
+        if (!c || !Array.isArray(rows)) return;
+        c.messages = rows.map(function (m) { return { role: m.role, content: m.content }; });
+        replay(c);
+      }).catch(function () {});
+  }
+
+  function syncRemote(conv) {
+    var a = authLoad();
+    if (!a || !a.token || !conv) return;
+    fetch(AUTH.url + '/rest/v1/dezn_conversations', {
+      method: 'POST',
+      headers: sbHeaders({ Prefer: 'resolution=merge-duplicates,return=representation' }),
+      body: JSON.stringify([{ id: conv.id, owner: a.userId, title: conv.title || 'محادثة جديدة', project_id: conv.projectId || null, updated_at: new Date().toISOString() }])
+    }).then(function () {
+      var last = conv.messages.slice(-2);
+      return fetch(AUTH.url + '/rest/v1/dezn_messages', {
+        method: 'POST',
+        headers: sbHeaders({ Prefer: 'return=minimal' }),
+        body: JSON.stringify(last.map(function (m) {
+          return { conversation_id: conv.id, role: m.role, content: m.content };
+        }))
+      });
+    }).catch(function () {});
+  }
 
   function setImageMode(v) {
     imageMode = !!v;
@@ -916,24 +1051,24 @@
     accountBtn.addEventListener('click', function () {
       var a = authLoad();
       if (a && a.token) {
-        if (confirm('تخرج من الحساب؟')) authSave(null);
+        if (confirm('تخرج من الحساب؟')) { authSave(null); db.convs = []; db.current = null; dbSave(db); log.innerHTML = ''; stage.classList.remove('is-chat'); renderList(); }
         return;
       }
-      var email = prompt('إيميلك، وهبعتلك لينك دخول من غير باسورد');
-      if (!email || email.indexOf('@') < 0) return;
-      accountBtn.textContent = '…';
-      fetch(AUTH.url + '/auth/v1/otp', {
-        method: 'POST',
-        headers: { apikey: AUTH.key, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email.trim(), create_user: true, options: { email_redirect_to: location.href.split('#')[0] } })
-      }).then(function (r) {
-        accountBtn.textContent = r.ok ? 'شوف إيميلك' : 'جرب تاني';
-        setTimeout(paintAccount, 6000);
-      }).catch(function () { accountBtn.textContent = 'جرب تاني'; setTimeout(paintAccount, 4000); });
+      authPanel(true);
     });
   }
 
+  Array.prototype.forEach.call(document.querySelectorAll('[data-auth]'), function (b) {
+    b.addEventListener('click', function () { authMode(b.getAttribute('data-auth')); });
+  });
+  var authGo = document.getElementById('auth-go');
+  if (authGo) authGo.addEventListener('click', authSubmit);
+  var authCancel = document.getElementById('auth-cancel');
+  if (authCancel) authCancel.addEventListener('click', function () { authPanel(false); });
+
   var drawerOpen = document.getElementById('ai-drawer-open');
+  refreshSession().then(function () { if (authLoad() && authLoad().token) loadServerConversations(); });
+
   if (drawerOpen) drawerOpen.addEventListener('click', openDrawer);
   var drawerClose = document.getElementById('ai-drawer-close');
   if (drawerClose) drawerClose.addEventListener('click', closeDrawer);

@@ -676,3 +676,20 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 /* paper applied from the document element, before the page paints */
 :root[data-surface="paper"] body.app{background:#F6F2EA;color:#15120E}
 :root[data-surface="paper"] .stage{--bg:#F6F2EA;--surface:#FFFCF6;--surface-2:#EFEAE0;--ink:#15120E;--ink-2:#2B2621;--muted:#6B6357;--line:rgba(21,18,14,.12);--line-2:rgba(21,18,14,.07);--accent:#9C1F17;--shadow:0 20px 50px -36px rgba(21,18,14,.5)}
+
+/* auth panel: a small, plain sheet, no marketing */
+.auth{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(8,8,9,.72);backdrop-filter:blur(3px);padding:20px}
+.auth[hidden]{display:none}
+.auth__box{width:min(380px,92vw);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;box-shadow:0 40px 80px -50px rgba(0,0,0,.8)}
+.auth__tabs{display:flex;gap:6px;margin-bottom:16px}
+.auth__tabs button{flex:1;height:34px;border:1px solid var(--line);background:none;color:var(--muted);border-radius:5px;font:inherit;font-size:13px;cursor:pointer}
+.auth__tabs button.is-on{color:var(--accent);border-color:var(--accent)}
+.auth__field{display:block;margin-bottom:12px}
+.auth__field span{display:block;font-size:12.5px;color:var(--muted);margin-bottom:6px}
+.auth__field input{width:100%;height:40px;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--ink);font:inherit;font-size:14.5px;padding:0 12px}
+.auth__field input:focus{outline:none;border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+.auth__note{min-height:18px;font-size:13px;color:var(--accent);margin:0 0 12px}
+.auth__actions{display:flex;gap:8px}
+.auth__actions button{flex:1;height:38px;border-radius:5px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.auth__actions #auth-go{background:var(--accent);border-color:var(--accent);color:#fff}
+.auth__fine{margin:14px 0 0;font-size:12px;line-height:1.7;color:var(--muted)}

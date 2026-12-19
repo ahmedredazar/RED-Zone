@@ -16,9 +16,27 @@
   document.documentElement.setAttribute('data-surface', v === 'paper' ? 'paper' : 'night');
 })();
 </script>
-<link rel="stylesheet" href="assets/ai.css?v=992d46bbf0">
+<link rel="stylesheet" href="assets/ai.css?v=861b05af74">
 </head>
 <body class="app">
+<div class="auth" id="ai-auth" hidden>
+  <div class="auth__box">
+    <div class="auth__tabs">
+      <button type="button" data-auth="login" class="is-on">دخول</button>
+      <button type="button" data-auth="signup">حساب جديد</button>
+      <button type="button" data-auth="reset">نسيت الباسورد</button>
+    </div>
+    <label class="auth__field"><span>الإيميل</span><input id="auth-email" type="email" autocomplete="email" dir="ltr"></label>
+    <label class="auth__field" id="auth-pass-row"><span>الباسورد</span><input id="auth-pass" type="password" autocomplete="current-password" dir="ltr"></label>
+    <p class="auth__note" id="auth-note"></p>
+    <div class="auth__actions">
+      <button type="button" id="auth-go">تمام</button>
+      <button type="button" id="auth-cancel">إلغاء</button>
+    </div>
+    <p class="auth__fine">بحساب، محادثاتك بتتخزن على السيرفر وتفتحها من أي جهاز. من غير حساب، بتفضل على المتصفح ده بس.</p>
+  </div>
+</div>
+
 <aside class="drawer" id="ai-drawer" hidden>
   <div class="drawer__top">
     <input id="ai-search" type="search" placeholder="ابحث في المحادثات…" aria-label="بحث">
@@ -116,6 +134,6 @@
     <p class="stage__fine"><span class="count" id="ai-note"></span> <span>الرسايل بتتبعت للموديل وخلاص، مش بتتخزن عندنا.</span></p>
   </div>
 </main>
-<script src="assets/ai.js?v=559aab5d55"></script>
+<script src="assets/ai.js?v=e7c5e67641"></script>
 </body>
 </html>
