@@ -398,14 +398,14 @@
   /* ---- the ask ------------------------------------------------------- */
 
   function looksLikePicture(q) {
-    return /(اعمل|إعمل|ارسم|إرسم|صمم|صورة|صوره|رسمة|بوستر|لوجو|draw|image|picture|poster|render)/i.test(q);
+    return /((اعمل|إعمل|ارسم|إرسم|صمم|ولّد|ولد|هات)\s+(لي|لى|ليا)?\s*(صورة|صوره|رسمة|بوستر|لوجو|تصميم))|(draw me|make (me )?(an? )?(image|picture)|generate (an? )?(image|picture))/i.test(q);
   }
 
   function ask(text, confirmed) {
     if (busy) return;
     var q = (text != null ? text : input.value).trim();
     if (!q) { input.focus(); return; }
-    if (!confirmed && (imageMode || looksLikePicture(q))) {
+    if (!confirmed && !pending.length && (imageMode || looksLikePicture(q))) {
       stage.classList.add('is-chat');
       askTurn(q);
       input.value = '';
