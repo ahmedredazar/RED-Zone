@@ -49,43 +49,67 @@
     return n;
   }
 
-  /* the model writes plain text with the odd **bold** and "- " line; this turns
-     exactly that into markup and nothing else */
-  function rich(text) {
-    var esc = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    var out = [], list = null;
-    esc.split('\n').forEach(function (line) {
-      var bullet = /^\s*[-*•]\s+/.test(line);
-      var body = bullet ? line.replace(/^\s*[-*•]\s+/, '') : line;
-      body = body
-        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-        .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
-        .replace(/`([^`]+)`/g, '<code>$1</code>');
-      if (bullet) {
-        if (!list) { list = document.createElement('ul'); out.push(list); }
-        var li = document.createElement('li');
-        li.innerHTML = body;
-        list.appendChild(li);
-      } else {
-        list = null;
-        if (body.trim()) {
-          var p = document.createElement('p');
-          p.innerHTML = body;
-          out.push(p);
-        }
-      }
-    });
-    var frag = document.createDocumentFragment();
-    out.forEach(function (n) { frag.appendChild(n); });
-    return frag;
+  /* ---- a small, safe markdown renderer -------------------------------
+     Everything is escaped first, so nothing the model writes can become
+     markup; then the few block and inline forms it actually uses are
+     turned into elements. Code blocks always run left to right, even
+     inside an RTL page. */
+  function inline(text) {
+    return text
+      .replace(/`([^`]+)`/g, '<code dir="ltr">$1</code>')
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   }
 
-  function emptyState() {
-    var e = el('div', 'empty');
-    var b = el('b', null, 'من هنا');
-    e.appendChild(b);
-    e.appendChild(document.createTextNode('اكتب سؤالك تحت، أو اختار واحد من الأسئلة اللي على اليمين. الرد بيجي هنا زي مقابلة مطبوعة.'));
-    log.appendChild(e);
+  function markdown(src) {
+    var esc = src.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    var frag = document.createDocumentFragment();
+    var blocks = esc.split(/\n{2,}/);
+    blocks.forEach(function (block) {
+      var lines = block.split('\n');
+      var fence = block.match(/^```([a-z]*)\n([\s\S]*?)\n?```$/);
+      if (fence) {
+        var pre = document.createElement('pre');
+        var code = document.createElement('code');
+        if (fence[1]) code.className = 'lang-' + fence[1];
+        code.setAttribute('dir', 'ltr');
+        code.textContent = fence[2].replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+        pre.appendChild(code);
+        frag.appendChild(pre);
+        return;
+      }
+      var h = block.match(/^(#{2,4})\s+(.*)$/);
+      if (h) {
+        var el = document.createElement(h[1].length === 2 ? 'h3' : 'h4');
+        el.innerHTML = inline(h[2]);
+        frag.appendChild(el);
+        return;
+      }
+      if (/^&gt;\s?/.test(block)) {
+        var q = document.createElement('blockquote');
+        q.innerHTML = inline(block.replace(/^&gt;\s?/gm, '').replace(/\n/g, '<br>'));
+        frag.appendChild(q);
+        return;
+      }
+      var ordered = lines.every(function (l) { return /^\s*\d+[.)]\s+/.test(l); });
+      var bulleted = lines.every(function (l) { return /^\s*[-*•]\s+/.test(l); });
+      if (ordered || bulleted) {
+        var list = document.createElement(ordered ? 'ol' : 'ul');
+        lines.forEach(function (l) {
+          if (!l.trim()) return;
+          var li = document.createElement('li');
+          li.innerHTML = inline(l.replace(/^\s*(?:[-*•]|\d+[.)])\s+/, ''));
+          list.appendChild(li);
+        });
+        frag.appendChild(list);
+        return;
+      }
+      var p = document.createElement('p');
+      p.innerHTML = inline(block).replace(/\n/g, '<br>');
+      frag.appendChild(p);
+    });
+    return frag;
   }
 
   function scrollDown() {
@@ -198,37 +222,96 @@
       headers: { apikey: FN_KEY, Authorization: 'Bearer ' + FN_KEY, 'Content-Type': 'application/json' },
       body: JSON.stringify(body)
     }).then(function (r) {
-      return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, data: d }; });
-    }).then(function (res) {
-      if (wait.parentNode) wait.parentNode.removeChild(wait);
-      var d = res.data || {};
-
-      if (res.ok && d.kind === 'chat' && d.text) {
-        var t = turn('answer', T.bot);
-        t.querySelector('.turn__text').appendChild(rich(d.text));
-        if (!imageMode) history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: d.text }]);
-        if (d.used && d.caps) setNote(T.left(Math.max(0, d.caps.visitor - d.used.visitor), d.caps.visitor), false);
-        unlock();
-        return;
+      var ct = r.headers.get('content-type') || '';
+      if (!r.ok || ct.indexOf('text/event-stream') === -1) {
+        return r.json().catch(function () { return {}; }).then(function (d) {
+          if (wait.parentNode) wait.parentNode.removeChild(wait);
+          if (d && d.kind === 'image' && (d.image || d.imageUrl)) {
+            plate(d.image || d.imageUrl, d.prompt || q, !!d.image);
+            if (d.used && d.caps) setNote(T.left(Math.max(0, d.caps.visitor - d.used.visitor), d.caps.visitor), false);
+            if (d.fallback) setNote(T.keyless, false);
+            unlock();
+            return;
+          }
+          return handleError(d);
+        });
       }
 
-      if (res.ok && d.kind === 'image' && (d.image || d.imageUrl)) {
-        plate(d.image || d.imageUrl, d.prompt || q, !!d.image);
-        if (d.used && d.caps) setNote(T.left(Math.max(0, d.caps.visitor - d.used.visitor), d.caps.visitor), false);
-        if (d.fallback) setNote(T.keyless, false);
-        unlock();
-        return;
+      var textEl = wait.querySelector('.turn__text');
+      textEl.innerHTML = '';
+      var live = el('span', 'live');
+      var caret = el('span', 'caret');
+      textEl.appendChild(live);
+      textEl.appendChild(caret);
+
+      var reader = r.body.getReader();
+      var dec = new TextDecoder();
+      var buf = '';
+      var answer = '';
+      var finished = false;
+
+      function pump() {
+        return reader.read().then(function (res) {
+          if (res.done) return;
+          buf += dec.decode(res.value, { stream: true });
+          var i;
+          while ((i = buf.indexOf('\n\n')) >= 0) {
+            var chunk = buf.slice(0, i).trim();
+            buf = buf.slice(i + 2);
+            if (chunk.indexOf('data:') !== 0) continue;
+            var payload;
+            try { payload = JSON.parse(chunk.slice(5).trim()); } catch (e) { continue; }
+            if (payload.delta) {
+              answer += payload.delta;
+              live.textContent = answer;
+              scrollDown();
+            } else if (payload.error) {
+              finished = true;
+              if (wait.parentNode) wait.parentNode.removeChild(wait);
+              return handleError(payload);
+            } else if (payload.done) {
+              finished = true;
+              textEl.innerHTML = '';
+              textEl.appendChild(markdown(answer));
+              if (!imageMode) history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]);
+              if (payload.used && payload.caps) {
+                setNote(T.left(Math.max(0, payload.caps.visitor - payload.used.visitor), payload.caps.visitor), false);
+              }
+              unlock();
+              scrollDown();
+              return;
+            }
+          }
+          if (!finished) return pump();
+        });
       }
 
-      noteTurn(d.message || T.net);
-      if (d.error === 'visitor-cap') lock(T.usedUp);
-      else if (d.error === 'site-cap') lock(T.siteUp);
-      else unlock();
+      return pump().then(function () {
+        if (!finished) {
+          textEl.innerHTML = '';
+          if (answer) {
+            textEl.appendChild(markdown(answer));
+            if (!imageMode) history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]);
+          } else {
+            noteTurn(T.net);
+          }
+          unlock();
+        }
+      });
     }).catch(function () {
       if (wait.parentNode) wait.parentNode.removeChild(wait);
       noteTurn(T.net);
       unlock();
     });
+  }
+
+  function handleError(d) {
+    if (wait) {}
+    var msg = (d && d.message) || T.net;
+    noteTurn(msg);
+    if (d && d.error === 'visitor-cap') lock(T.usedUp);
+    else if (d && d.error === 'site-cap') lock(T.siteUp);
+    else unlock();
   }
 
   form.addEventListener('submit', function (e) { e.preventDefault(); ask(); });
