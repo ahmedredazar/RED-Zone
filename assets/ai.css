@@ -521,3 +521,12 @@ body.app:has(.stage[data-surface="paper"]) { background: #F6F2EA; }
 .plate__steps span.is-in{animation:stepIn .35s ease both}
 @keyframes stepIn{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
 .plate__frame img{transition:opacity .55s ease}
+
+/* attached pictures: strip above the composer, thumbnails in the question */
+.composer__attached{display:flex;gap:10px;padding:0 4px 10px;flex-wrap:wrap}
+.thumb{position:relative;width:64px;height:64px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb__x{position:absolute;top:3px;inset-inline-end:3px;width:20px;height:20px;border-radius:50%;border:none;background:rgba(0,0,0,.62);color:#fff;font-size:14px;line-height:18px;cursor:pointer;padding:0}
+.turn__shots{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.turn__shots img{width:92px;height:92px;object-fit:cover;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}
+.reading{color:var(--muted);font-size:15px;margin-inline-end:8px}

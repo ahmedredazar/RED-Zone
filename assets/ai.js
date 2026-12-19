@@ -20,6 +20,52 @@
 
   var imageMode = false;
 
+  var pending = [];
+  var attachBtn = document.getElementById('ai-attach');
+  var fileInput = document.getElementById('ai-file');
+  var attached = document.getElementById('ai-attached');
+
+  function shrink(file) {
+    return new Promise(function (resolve) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        var max = 1280;
+        var scale = Math.min(1, max / Math.max(img.width, img.height));
+        var c = document.createElement('canvas');
+        c.width = Math.round(img.width * scale);
+        c.height = Math.round(img.height * scale);
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        resolve({ data: c.toDataURL('image/jpeg', 0.72), name: file.name });
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); resolve(null); };
+      img.src = url;
+    });
+  }
+
+  function renderAttached() {
+    attached.innerHTML = '';
+    if (!pending.length) { attached.hidden = true; return; }
+    attached.hidden = false;
+    pending.forEach(function (item, idx) {
+      var wrap = el('div', 'thumb');
+      var img = new Image();
+      img.src = item.data;
+      img.alt = item.name || '';
+      var x = el('button', 'thumb__x', '×');
+      x.type = 'button';
+      x.setAttribute('aria-label', 'شيل الصورة');
+      x.addEventListener('click', function () {
+        pending.splice(idx, 1);
+        renderAttached();
+      });
+      wrap.appendChild(img);
+      wrap.appendChild(x);
+      attached.appendChild(wrap);
+    });
+  }
+
   function setImageMode(v) {
     imageMode = !!v;
     if (modeBtn) modeBtn.setAttribute('aria-pressed', imageMode ? 'true' : 'false');
@@ -54,6 +100,8 @@
     step2: 'برسم الفكرة',
     step3: 'بظبط التفاصيل والنور',
     imageAlt: 'صورة مولّدة على DEZN',
+    reading: 'ببص على الصورة…',
+    attach: 'ارفاق',
     imageFail: 'الصورة ماجاتش. جرب تاني.',
     download: 'افتح بالحجم الكامل',
     prompt: 'صورة',
@@ -168,8 +216,20 @@
     return t;
   }
 
-  function askTurn(q) {
-    turn('ask', T.you).querySelector('.turn__text').textContent = q;
+  function askTurn(q, shots) {
+    var text = turn('ask', T.you).querySelector('.turn__text');
+    if (q) text.appendChild(el('p', null, q));
+    if (shots && shots.length) {
+      var strip = el('div', 'turn__shots');
+      shots.forEach(function (src) {
+        var img = new Image();
+        img.src = src;
+        img.alt = '';
+        img.addEventListener('click', function () { lightbox(src); });
+        strip.appendChild(img);
+      });
+      text.appendChild(strip);
+    }
   }
 
   function waitTurn() {
@@ -355,14 +415,25 @@
     }
     if (!imageMode && history.length > 11) history = history.slice(-10);
 
+    var shots = pending.map(function (p) { return p.data; });
+    pending = [];
+    renderAttached();
     stage.classList.add('is-chat');
-    askTurn(q);
+    askTurn(q, shots);
     input.value = '';
     grow();
 
     var wantsImage = !!confirmed && (imageMode || looksLikePicture(q));
     setImageMode(false);
     var wait = wantsImage ? pictureTurn(T.drawing) : waitTurn();
+    if (!wantsImage && shots.length) {
+      var wt = wait.querySelector('.turn__text');
+      wt.innerHTML = '';
+      wt.appendChild(el('span', 'reading', T.reading));
+      var rd = el('span', 'dots');
+      rd.appendChild(el('i')); rd.appendChild(el('i')); rd.appendChild(el('i'));
+      wt.appendChild(rd);
+    }
     busy = true;
     send.disabled = true;
 
@@ -371,6 +442,7 @@
       lang: 'ar',
       visitor: visitor(),
       prompt: q,
+      images: wantsImage ? [] : shots,
       messages: wantsImage ? [] : history.concat([{ role: 'user', content: q }])
     };
 
@@ -496,6 +568,19 @@
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(); }
   });
+
+  if (attachBtn && fileInput) {
+    attachBtn.addEventListener('click', function () { fileInput.click(); });
+    fileInput.addEventListener('change', function () {
+      var files = Array.prototype.slice.call(fileInput.files || []).slice(0, 3 - pending.length);
+      fileInput.value = '';
+      Promise.all(files.map(shrink)).then(function (items) {
+        items.forEach(function (it) { if (it) pending.push(it); });
+        renderAttached();
+        input.focus();
+      });
+    });
+  }
 
   if (modeBtn) {
     modeBtn.addEventListener('click', function () {
