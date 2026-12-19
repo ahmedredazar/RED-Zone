@@ -725,3 +725,8 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 /* formulas stay left-to-right inside an RTL answer */
 .katex,.katex-display{direction:ltr;unicode-bidi:isolate}
 .eq-block{direction:ltr;text-align:center}
+
+/* inline maths never pushes the column sideways */
+.turn__text .katex{max-width:100%}
+.turn__text li .katex, .turn__text p .katex{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
+.turn__text li, .turn__text p{overflow-wrap:anywhere}

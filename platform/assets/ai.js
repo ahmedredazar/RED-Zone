@@ -449,6 +449,7 @@
      really is code; a file name, a path or a link inside Arabic prose is
      unwrapped and reads as ordinary words */
   function mathHtml(tex, display) {
+    tex = tex.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
     if (window.katex) {
       try { return window.katex.renderToString(tex, { displayMode: !!display, throwOnError: false, output: 'html' }); } catch (e) {}
     }
