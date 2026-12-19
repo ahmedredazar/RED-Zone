@@ -260,7 +260,9 @@
     no: 'لأ، خليها كلام',
     copy: 'انسخ الرد',
     copied: 'اتنسخ',
-    more: 'كمّل',
+    again: 'أعد الصياغة',
+    good: 'رد مفيد',
+    bad: 'رد مش مفيد',
     morePrompt: 'كمّل على اللي قلته',
     step2: 'برسم الفكرة',
     step3: 'بظبط التفاصيل والنور',
@@ -368,6 +370,27 @@
         frag.appendChild(list);
         return;
       }
+      /* a pipe table becomes a real table */
+      if (/^\s*\|.*\|\s*$/.test(lines[0]) && lines.length > 1) {
+        var rows = lines.filter(function (l) { return /\s*\|/.test(l) && !/^\s*\|?[\s:-]+\|/.test(l); });
+        if (rows.length > 1) {
+          var table = el('table', 'md-table');
+          rows.forEach(function (row, ri) {
+            var tr = el('tr');
+            row.replace(/^\s*\||\|\s*$/g, '').split('|').forEach(function (cell) {
+              var c = el(ri === 0 ? 'th' : 'td');
+              c.innerHTML = inline(cell.trim());
+              tr.appendChild(c);
+            });
+            table.appendChild(tr);
+          });
+          var wrap = el('div', 'md-table-wrap');
+          wrap.appendChild(table);
+          frag.appendChild(wrap);
+          return;
+        }
+      }
+
       /* a block that mixes a lead line with list lines: split it into runs */
       var runs = [];
       lines.forEach(function (l) {
@@ -523,11 +546,27 @@
       };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () {});
     });
-    var more = el('button', 'act', T.more);
-    more.type = 'button';
-    more.addEventListener('click', function () { ask(T.morePrompt); });
+    var again = el('button', 'act', T.again);
+    again.type = 'button';
+    again.addEventListener('click', function () {
+      var q = '';
+      var prev = t.previousElementSibling;
+      while (prev && !q) {
+        if (prev.classList.contains('turn--ask')) q = prev.querySelector('.turn__text').innerText;
+        prev = prev.previousElementSibling;
+      }
+      if (q) ask(q);
+    });
+    var up = el('button', 'act act--icon', '👍');
+    var down = el('button', 'act act--icon', '👎');
+    up.type = 'button'; down.type = 'button';
+    up.title = T.good; down.title = T.bad;
+    up.addEventListener('click', function () { up.classList.toggle('is-on'); down.classList.remove('is-on'); });
+    down.addEventListener('click', function () { down.classList.toggle('is-on'); up.classList.remove('is-on'); });
     row.appendChild(copy);
-    row.appendChild(more);
+    row.appendChild(again);
+    row.appendChild(up);
+    row.appendChild(down);
     t.appendChild(row);
     return row;
   }
@@ -783,6 +822,29 @@
   input.addEventListener('input', grow);
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(); }
+  });
+
+  function panelNote(text) {
+    stage.classList.add('is-chat');
+    var t = turn('note', '');
+    t.querySelector('.turn__text').textContent = text;
+    scrollDown();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rail]'), function (b) {
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-rail');
+      Array.prototype.forEach.call(document.querySelectorAll('[data-rail]'), function (x) { x.classList.remove('is-on'); });
+      b.classList.add('is-on');
+      if (k === 'home') { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      else if (k === 'new') { document.getElementById('ai-new').click(); }
+      else if (k === 'history' || k === 'projects') { openDrawer(); }
+      else if (k === 'settings') { document.getElementById('ai-theme').click(); }
+      else if (k === 'profile') { document.getElementById('ai-account').click(); }
+      else if (k === 'tools') { panelNote('الأدوات الهندسية (حاسبة الوحدات، جداول القطاعات، تحويل الأحمال) هتتفتح هنا. دلوقتي اطلبها في الشات وهي بتتحل معاك.'); }
+      else if (k === 'library') { panelNote('مكتبة الملفات هتتفتح هنا: الملفات اللي ترفعها هتتخزن وتتقري في أي محادثة.'); }
+      else if (k === 'research') { panelNote('البحث التقني هيتفتح هنا: بحث في المصادر والمراجع وملخص بالمصادر.'); }
+    });
   });
 
   var accountBtn = document.getElementById('ai-account');

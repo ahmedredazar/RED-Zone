@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#12110F">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="assets/brand/favicon-32.png?v=ed520d89e7" type="image/png" sizes="32x32">
-<link rel="stylesheet" href="assets/ai.css?v=99c5f8e755">
+<link rel="stylesheet" href="assets/ai.css?v=596b07ee81">
 </head>
 <body class="app">
 <aside class="drawer" id="ai-drawer" hidden>
@@ -22,6 +22,18 @@
   </div>
   <div class="drawer__list" id="ai-list"></div>
 </aside>
+
+<nav class="rail" aria-label="التنقل">
+<button type="button" class="rail__btn" data-rail="home" title="الرئيسية" aria-label="الرئيسية"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20H4z" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">الرئيسية</span></button>
+<button type="button" class="rail__btn" data-rail="new" title="محادثة جديدة" aria-label="محادثة جديدة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">محادثة جديدة</span></button>
+<button type="button" class="rail__btn" data-rail="history" title="المحادثات" aria-label="المحادثات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">المحادثات</span></button>
+<button type="button" class="rail__btn" data-rail="projects" title="المشاريع" aria-label="المشاريع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h7l2 2h9v10H3z" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">المشاريع</span></button>
+<button type="button" class="rail__btn" data-rail="tools" title="أدوات هندسية" aria-label="أدوات هندسية"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 4l6 6-9 9H5v-6z" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">أدوات هندسية</span></button>
+<button type="button" class="rail__btn" data-rail="library" title="مكتبة الملفات" aria-label="مكتبة الملفات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h10l4 4v12H5z" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">مكتبة الملفات</span></button>
+<button type="button" class="rail__btn" data-rail="research" title="بحث" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">بحث</span></button>
+<button type="button" class="rail__btn" data-rail="settings" title="الإعدادات" aria-label="الإعدادات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM4 12h2M18 12h2M12 4v2M12 18v2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">الإعدادات</span></button>
+<button type="button" class="rail__btn" data-rail="profile" title="حسابي" aria-label="حسابي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21c0-4 4-6 8-6s8 2 8 6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="rail__tip">حسابي</span></button>
+</nav>
 
 <main class="stage" data-surface="night" id="stage">
   <div class="stage__top">
@@ -40,7 +52,7 @@
 
   <div class="stage__greet" id="ai-greet">
     <h1>إيه اللي تحب تعرفه؟</h1>
-    <p>اسأل عن العمارة والتراث والمشاريع، أو اطلب صورة. الرد بيوصلك وهو بيتكتب.</p>
+    <p>مساعد هندسي مجاني لكل التخصصات: مسائل وحسابات، رسم ولوحات، أبحاث ومستندات. الرد بيوصلك وهو بيتكتب.</p>
   </div>
 
   <div class="stage__log" id="ai-log" aria-live="polite"></div>
@@ -72,16 +84,18 @@
       </div>
     </form>
 
-    <div class="suggest" id="ai-prompts">
-      <button type="button" data-q="إيه الفرق بين الريفيـت والأوتوكاد؟"><span class="dot"></span>الريفيـت ولا الأوتوكاد؟</button>
-      <button type="button" data-q="إزاي أبدأ أول مشروع سكني؟"><span class="dot"></span>أول مشروع سكني</button>
-      <button type="button" data-q="اعمل صورة مبنى حديث على كورنيش النيل وقت الغروب" data-image="1"><span class="dot"></span>صورة مبنى على النيل</button>
-      <button type="button" data-q="اشرحلي الفرق بين التراث والمعاصرة في العمارة المصرية"><span class="dot"></span>تراث ومعاصرة</button>
-    </div>
+    <div class="suggest" id="ai-suggest">
+        <button type="button" data-q="حل مسألة هندسية: اكتب المعطيات والمطلوب خطوة بخطوة"><span class="dot"></span>حل مسألة هندسية</button>
+        <button type="button" data-image="1" data-q="حلل اللوحة الهندسية المرفقة"><span class="dot"></span>حلّل لوحة هندسية</button>
+        <button type="button" data-q="احسب وحوّل الوحدات: اكتب القيم والوحدات"><span class="dot"></span>احسب وحوّل وحدات</button>
+        <button type="button" data-q="اشرح مفهوم هندسي ببساطة مع مثال"><span class="dot"></span>اشرح مفهوم هندسي</button>
+        <button type="button" data-q="ابحث في موضوع هندسي واديني المراجع"><span class="dot"></span>ابحث في موضوع تقني</button>
+        <button type="button" data-q="راجع مشروع: اكتب التفاصيل وهقولك الملاحظات"><span class="dot"></span>راجع مشروع</button>
+      </div>
 
     <p class="stage__fine"><span class="count" id="ai-note"></span> <span>الرسايل بتتبعت للموديل وخلاص، مش بتتخزن عندنا.</span></p>
   </div>
 </main>
-<script src="assets/ai.js?v=7184e00b9c"></script>
+<script src="assets/ai.js?v=d0feeb0d72"></script>
 </body>
 </html>

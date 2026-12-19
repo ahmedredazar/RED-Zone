@@ -633,3 +633,27 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .stage__account{height:34px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink-2);font:inherit;font-size:13px;cursor:pointer;transition:color .2s,border-color .2s;max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .stage__account:hover{color:var(--accent);border-color:var(--accent)}
 .stage__account.is-in{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+
+/* ---- the rail: slim, icon-first, tooltips on hover -------------------- */
+
+.rail{position:fixed;inset-block:0;inset-inline-start:0;width:58px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 0;border-inline-end:1px solid var(--line);background:color-mix(in srgb,var(--surface) 70%,transparent);backdrop-filter:blur(6px);z-index:50}
+.rail__btn{position:relative;width:38px;height:38px;display:grid;place-items:center;border:none;background:none;color:var(--muted);border-radius:9px;cursor:pointer;transition:color .18s ease,background .18s ease,transform .18s ease}
+.rail__btn svg{width:19px;height:19px}
+.rail__btn:hover{color:var(--ink);background:rgba(255,255,255,.05);transform:translateY(-1px)}
+.rail__btn.is-on{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.rail__btn.is-on::before{content:"";position:absolute;inset-inline-start:-14px;top:50%;transform:translateY(-50%);width:2px;height:18px;background:var(--accent)}
+.rail__tip{position:absolute;inset-inline-start:calc(100% + 10px);top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-size:12.5px;padding:5px 10px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;box-shadow:0 10px 24px -18px rgba(0,0,0,.8)}
+.rail__btn:hover .rail__tip,.rail__btn:focus-visible .rail__tip{opacity:1;transform:translateY(-50%) translateX(2px)}
+.stage{max-width:880px;margin-inline:auto}
+@media (min-width:721px){body.app{padding-inline-start:58px}}
+@media (max-width:720px){.rail{display:none}}
+
+/* tables and equations in an answer */
+.md-table-wrap{overflow-x:auto;margin:0 0 1em;border:1px solid var(--line);border-radius:4px}
+.md-table{border-collapse:collapse;width:100%;font-size:14.5px}
+.md-table th,.md-table td{padding:8px 12px;text-align:start;border-bottom:1px solid var(--line-2)}
+.md-table th{font-weight:600;color:var(--ink);background:rgba(255,255,255,.03)}
+.md-table tr:last-child td{border-bottom:none}
+.stage:not([data-surface="night"]) .md-table th{background:rgba(21,18,14,.04)}
+.act--icon{padding:6px 10px;font-size:13px}
+.act--icon.is-on{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
