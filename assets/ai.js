@@ -456,7 +456,7 @@
     pending = [];
     renderAttached();
     stage.classList.add('is-chat');
-    askTurn(q, shots);
+    if (!confirmed) askTurn(q, shots);
     input.value = '';
     grow();
 
