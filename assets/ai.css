@@ -452,3 +452,6 @@ body.app:has(.stage[data-surface="paper"]) { background: #F6F2EA; }
   .turn { grid-template-columns: 40px minmax(0, 1fr); gap: 9px; }
   .stage__fine { justify-content: flex-start; text-align: start; }
 }
+
+/* once the conversation starts, the suggestions step aside */
+.stage.is-chat .suggest { display: none; }
