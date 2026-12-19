@@ -203,9 +203,32 @@
         frag.appendChild(list);
         return;
       }
-      var p = el('p');
-      p.innerHTML = inline(block).replace(/\n/g, '<br>');
-      frag.appendChild(p);
+      /* a block that mixes a lead line with list lines: split it into runs */
+      var runs = [];
+      lines.forEach(function (l) {
+        var kind = /^\s*[-*•]\s+/.test(l) ? 'ul' : /^\s*\d+[.)]\s+/.test(l) ? 'ol' : 'p';
+        var last = runs[runs.length - 1];
+        if (last && last.kind === kind) last.lines.push(l);
+        else runs.push({ kind: kind, lines: [l] });
+      });
+      runs.forEach(function (run) {
+        if (run.kind === 'p') {
+          var body = run.lines.join('\n').trim();
+          if (!body) return;
+          var p = el('p');
+          p.innerHTML = inline(body).replace(/\n/g, '<br>');
+          frag.appendChild(p);
+          return;
+        }
+        var list = el(run.kind);
+        run.lines.forEach(function (l) {
+          if (!l.trim()) return;
+          var li = el('li');
+          li.innerHTML = inline(l.replace(/^\s*(?:[-*•]|\d+[.)])\s+/, ''));
+          list.appendChild(li);
+        });
+        frag.appendChild(list);
+      });
     });
     return frag;
   }
