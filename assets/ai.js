@@ -19,8 +19,19 @@
   var note = document.getElementById('ai-note');
 
   var imageMode = false;
+
+  function setImageMode(v) {
+    imageMode = !!v;
+    if (modeBtn) modeBtn.setAttribute('aria-pressed', imageMode ? 'true' : 'false');
+    if (input) input.placeholder = imageMode ? T.placeholderImage : T.placeholder;
+  }
   var busy = false;
   var history = [];
+  try { history = JSON.parse(sessionStorage.getItem('rz-ai-history') || '[]'); } catch (e) { history = []; }
+
+  function saveHistory() {
+    try { sessionStorage.setItem('rz-ai-history', JSON.stringify(history.slice(-12))); } catch (e) {}
+  }
 
   var T = {
     you: 'سؤالك',
@@ -31,6 +42,9 @@
     usedUp: 'وصلت لحد الاستخدام بتاعك النهارده. بكره يرجع تاني.',
     siteUp: 'خلص رصيد النهارده على الموقع كله، بيتجدد بكره.',
     net: 'النت قطع. جرب تاني.',
+    drawing: 'بجهز الصورة…',
+    imageCap: 'صورة مولّدة',
+    imageAlt: 'صورة مولّدة على DEZN',
     imageFail: 'الصورة ماجاتش. جرب تاني.',
     download: 'افتح بالحجم الكامل',
     prompt: 'صورة',
@@ -157,31 +171,68 @@
     return t;
   }
 
+  function pictureTurn(label) {
+    var t = turn('answer', T.bot);
+    var text = t.querySelector('.turn__text');
+    var fig = el('figure', 'plate plate--working');
+    var frame = el('div', 'plate__frame');
+    frame.appendChild(el('span', 'plate__spinner'));
+    fig.appendChild(frame);
+    fig.appendChild(el('figcaption', null, label));
+    text.appendChild(fig);
+    scrollDown();
+    return t;
+  }
+
+  function lightbox(src, prompt) {
+    var box = el('div', 'lightbox');
+    var img = new Image();
+    img.src = src;
+    img.alt = prompt || '';
+    var close = el('button', 'lightbox__close', 'إغلاق');
+    box.appendChild(img);
+    box.appendChild(close);
+    function shut() {
+      if (box.parentNode) box.parentNode.removeChild(box);
+      document.removeEventListener('keydown', onKey);
+      document.body.style.overflow = '';
+    }
+    function onKey(e) { if (e.key === 'Escape') shut(); }
+    box.addEventListener('click', function (e) { if (e.target === box || e.target === close) shut(); });
+    document.addEventListener('keydown', onKey);
+    document.body.style.overflow = 'hidden';
+    document.body.appendChild(box);
+  }
+
   function noteTurn(text) {
     turn('note', '').querySelector('.turn__text').textContent = text;
   }
 
-  function plate(src, prompt, isData) {
-    var t = turn('answer', T.bot);
+  function plate(src, isData, holder) {
+    var t = holder || turn('answer', T.bot);
+    var text = t.querySelector('.turn__text');
+    text.innerHTML = '';
     var fig = el('figure', 'plate');
+    var frame = el('div', 'plate__frame');
     var img = new Image();
-    img.alt = prompt || T.prompt;
-    img.loading = 'lazy';
+    img.alt = T.imageAlt;
+    img.addEventListener('load', function () { frame.classList.add('is-ready'); });
     img.src = src;
-    fig.appendChild(img);
+    frame.appendChild(img);
+    fig.appendChild(frame);
     var cap = el('figcaption');
-    cap.appendChild(el('span', null, prompt ? prompt.slice(0, 80) : ''));
+    cap.appendChild(el('span', null, T.imageCap));
     var a = el('a', null, T.download);
     a.href = src;
     if (isData) a.setAttribute('download', 'red-zone-ai.jpg');
     else { a.target = '_blank'; a.rel = 'noopener'; }
     cap.appendChild(a);
     fig.appendChild(cap);
-    img.addEventListener('error', function () {
-      fig.innerHTML = '';
-      fig.appendChild(el('p', null, T.imageFail));
+    fig.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') return;
+      lightbox(src);
     });
-    t.querySelector('.turn__text').appendChild(fig);
+    text.appendChild(fig);
     scrollDown();
   }
 
@@ -231,16 +282,18 @@
     input.value = '';
     grow();
 
-    var wait = waitTurn();
+    var wantsImage = imageMode;
+    setImageMode(false);
+    var wait = wantsImage ? pictureTurn(T.drawing) : waitTurn();
     busy = true;
     send.disabled = true;
 
     var body = {
-      mode: imageMode ? 'image' : 'chat',
+      mode: wantsImage ? 'image' : 'chat',
       lang: 'ar',
       visitor: visitor(),
       prompt: q,
-      messages: imageMode ? [] : history.concat([{ role: 'user', content: q }])
+      messages: wantsImage ? [] : history.concat([{ role: 'user', content: q }])
     };
 
     fetch(FN, {
@@ -252,12 +305,34 @@
 
       if (!r.ok || ct.indexOf('text/event-stream') === -1) {
         return r.json().catch(function () { return {}; }).then(function (d) {
-          if (wait.parentNode) wait.parentNode.removeChild(wait);
           if (d && d.kind === 'image' && (d.image || d.imageUrl)) {
-            plate(d.image || d.imageUrl, d.prompt || q, !!d.image);
+            var src = d.image || d.imageUrl;
+            var probe = new Image();
+            var settled = false;
+            probe.addEventListener('load', function () {
+              if (settled) return;
+              settled = true;
+              plate(src, !!d.image, wait);
+              if (d.fallback) setNote(T.keyless, false);
+              unlock();
+            });
+            probe.addEventListener('error', function () {
+              if (settled) return;
+              settled = true;
+              if (wait.parentNode) wait.parentNode.removeChild(wait);
+              busy = false;
+              ask(q);
+            });
+            probe.src = src;
             if (d.used && d.caps) setNote(T.left(Math.max(0, d.caps.visitor - d.used.visitor), d.caps.visitor), false);
-            if (d.fallback) setNote(T.keyless, false);
-            unlock();
+            return;
+          }
+          if (wantsImage) {
+            /* the picture path came back empty: answer the question in words instead */
+            if (wait.parentNode) wait.parentNode.removeChild(wait);
+            busy = false;
+            send.disabled = false;
+            ask(q);
             return;
           }
           handleError(d);
@@ -302,7 +377,7 @@
               done = true;
               textEl.innerHTML = '';
               textEl.appendChild(markdown(answer));
-              if (!imageMode) history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]);
+              if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
               if (payload.used && payload.caps) {
                 setNote(T.left(Math.max(0, payload.caps.visitor - payload.used.visitor), payload.caps.visitor), false);
               }
@@ -320,7 +395,7 @@
         textEl.innerHTML = '';
         if (answer) {
           textEl.appendChild(markdown(answer));
-          if (!imageMode) history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]);
+          if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
         } else {
           noteTurn(T.net);
         }
@@ -368,6 +443,7 @@
     resetBtn.addEventListener('click', function () {
       log.innerHTML = '';
       history = [];
+      saveHistory();
       stage.classList.remove('is-chat');
       setNote('', false);
       input.value = '';

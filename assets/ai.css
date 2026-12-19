@@ -455,3 +455,17 @@ body.app:has(.stage[data-surface="paper"]) { background: #F6F2EA; }
 
 /* once the conversation starts, the suggestions step aside */
 .stage.is-chat .suggest { display: none; }
+
+/* picture plate: working state, framed image, in-place lightbox */
+.plate__frame{position:relative;display:block;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.04);min-height:120px}
+.plate--working .plate__frame{min-height:220px;display:grid;place-items:center}
+.plate__frame img{display:block;width:100%;height:auto;opacity:0;transition:opacity .45s ease}
+.plate__frame.is-ready img{opacity:1}
+.plate__spinner{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.16);border-top-color:var(--accent);animation:plateSpin .8s linear infinite}
+@keyframes plateSpin{to{transform:rotate(360deg)}}
+.plate--working figcaption{opacity:.7}
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(8,8,9,.94);display:grid;place-items:center;padding:24px;cursor:zoom-out}
+.lightbox img{max-width:min(96vw,1200px);max-height:88vh;border-radius:14px;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+.lightbox__close{position:fixed;top:18px;inset-inline-end:20px;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
+[data-surface="day"] .lightbox{background:rgba(250,247,242,.96)}
+[data-surface="day"] .lightbox__close{background:#fff;color:#141416;border-color:rgba(0,0,0,.12)}
