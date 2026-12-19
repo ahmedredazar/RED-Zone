@@ -632,6 +632,10 @@
   if (themeBtn) {
     syncTheme();
     themeBtn.addEventListener('click', function () {
+      setTimeout(function () {
+        var lab = document.getElementById('ai-theme-label');
+        if (lab) lab.textContent = document.querySelector('.stage').getAttribute('data-surface') === 'paper' ? 'ليلي' : 'نهاري';
+      }, 0);
       var night = stage.getAttribute('data-surface') === 'night';
       if (night) stage.removeAttribute('data-surface');
       else stage.setAttribute('data-surface', 'night');
