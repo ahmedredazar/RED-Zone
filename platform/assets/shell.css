@@ -390,3 +390,6 @@ html[data-surface="paper"] body.app { background: var(--page); color: var(--fg);
 @media (min-width: 901px) {
   #ai-drawer-open { display: none; }
 }
+
+/* the old sheet padded the body to clear a rail that no longer exists */
+body.app { padding: 0; }
