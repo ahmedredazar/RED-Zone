@@ -768,3 +768,47 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .files__btn:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
 .files__meta{font-size:12px;color:var(--dim);white-space:normal;word-break:break-word;max-width:100%}
 .files__note{font-size:11px;color:var(--dim)}
+
+/* ---- phone: a comfortable reading size --------------------------------- */
+/* rem units, so a browser text-size setting still scales everything */
+@media (max-width: 640px) {
+  html { font-size: 100%; }
+  body.app { font-size: 1.0625rem; line-height: 1.7; }
+  .stage__log { padding-inline: 16px; }
+  .stage__log, .turn__text, .md-table-wrap { max-width: 100%; }
+  .turn__text { font-size: 1.0625rem; line-height: 1.7; }
+  .turn--ask .turn__text { font-size: 1.0625rem; line-height: 1.65; }
+  .turn__text p { margin-bottom: .95em; }
+  .turn__text li { line-height: 1.7; margin-bottom: .45em; }
+  .turn__text ul, .turn__text ol { padding-inline-start: 1.45em; }
+  .turn__text h3 { font-size: 1.18em; }
+  .turn__text h4 { font-size: 1.07em; }
+  .turn__text h3, .turn__text h4 { margin: 1.25em 0 .55em; line-height: 1.45; }
+  .turn__who { font-size: .6875rem; }
+  .turn__text img, .turn__text video { max-width: 100%; height: auto; }
+  .md-table { font-size: .9375rem; }
+  .md-table th, .md-table td { padding: 9px 11px; }
+  .eq, .turn__text pre code { font-size: .875rem; }
+  .eq { line-height: 1.8; }
+  .srcs__list { font-size: .9375rem; }
+  .srcs__host, .pics__item figcaption { font-size: .8125rem; }
+  .pics__grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  .composer { padding: 13px 14px 11px; }
+  .composer textarea { font-size: 1.0625rem; line-height: 1.6; min-height: 46px; }
+  .tool { font-size: .8125rem; height: 34px; padding: 0 12px; }
+  .tool span { display: none; }
+  .suggest button { font-size: .8125rem; height: 34px; padding: 0 13px; }
+  .act { font-size: .8125rem; padding: 7px 15px; }
+  .reading { font-size: .9375rem; }
+  .stage__greet p { font-size: .9375rem; }
+  .stage__drawer-btn, .stage__account { font-size: .8125rem; }
+  .drawer__item { font-size: .9375rem; }
+  .drawer__group { font-size: .75rem; }
+  .drawer__actions button, .drawer__tg button { font-size: .8125rem; }
+  .drawer__top input { font-size: .9375rem; }
+  .auth__field span { font-size: .8125rem; }
+  .auth__field input { font-size: .9375rem; }
+  .auth__actions button { font-size: .9375rem; }
+  .confirm button { font-size: .875rem; }
+  .link-note, .files__btn { font-size: .875rem; }
+}
