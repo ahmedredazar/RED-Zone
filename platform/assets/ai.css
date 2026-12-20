@@ -863,3 +863,10 @@ select.set__input{appearance:none}
   .set__note{font-size:.75rem}
   .prj__name{font-size:.9375rem}
 }
+
+/* phone: the edit control on a question, and the answer actions, are visible without hover */
+@media (hover:none){
+  .turn__edit{position:static;opacity:1;margin-top:8px;font-size:.75rem;padding:5px 12px}
+  .turn__acts{gap:6px}
+  .turn__acts .act{font-size:.75rem;padding:6px 12px}
+}

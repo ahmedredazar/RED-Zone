@@ -773,6 +773,12 @@
     var node = turnEl.nextElementSibling;
     while (node) { var next = node.nextElementSibling; node.remove(); node = next; }
     turnEl.remove();
+    /* the edited question and everything after it leave the thread, so the new
+       send does not stack a second copy on top of the old context */
+    for (var i = history.length - 1; i >= 0; i--) {
+      if (history[i].role === 'user' && history[i].content === q) { history = history.slice(0, i); break; }
+    }
+    saveHistory();
     input.value = q;
     grow();
     input.focus();
@@ -893,6 +899,9 @@
       };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () {});
     });
+    var redo = el('button', 'act', 'أعد الرد');
+    redo.type = 'button';
+    redo.addEventListener('click', function () { regenerate(t); });
     var again = el('button', 'act', T.again);
     again.type = 'button';
     again.addEventListener('click', function () {
@@ -922,6 +931,7 @@
     up.addEventListener('click', function () { up.classList.toggle('is-on'); down.classList.remove('is-on'); });
     down.addEventListener('click', function () { down.classList.toggle('is-on'); up.classList.remove('is-on'); });
     row.appendChild(copy);
+    row.appendChild(redo);
     row.appendChild(again);
     row.appendChild(up);
     row.appendChild(down);
@@ -1315,11 +1325,29 @@
     return /((اعمل|إعمل|ارسم|إرسم|صمم|ولّد|ولد|هات)\s+(لي|لى|ليا)?\s*(صورة|صوره|رسمة|بوستر|لوجو|تصميم))|(draw me|make (me )?(an? )?(image|picture)|generate (an? )?(image|picture))/i.test(q);
   }
 
-  function ask(text, confirmed) {
+
+  /* a fresh answer in the same place: the old one leaves the thread and the
+     history loses it too, so the follow-up questions stay consistent */
+  function regenerate(t) {
+    var q = '';
+    var prev = t.previousElementSibling;
+    while (prev && !q) {
+      if (prev.classList.contains('turn--ask')) q = prev.querySelector('.turn__text').innerText;
+      prev = prev.previousElementSibling;
+    }
+    if (!q) return;
+    if (history.length && history[history.length - 1].role === 'assistant') history = history.slice(0, -1);
+    if (history.length && history[history.length - 1].role === 'user' && history[history.length - 1].content === q) history = history.slice(0, -1);
+    saveHistory();
+    if (t.parentNode) t.parentNode.removeChild(t);
+    ask(q, false, true);
+  }
+
+  function ask(text, confirmed, noAsk) {
     if (busy) return;
     var q = (text != null ? text : input.value).trim();
     if (!q) { input.focus(); return; }
-    if (!confirmed && !pending.length && (imageMode || looksLikePicture(q))) {
+    if (!confirmed && !noAsk && !pending.length && (imageMode || looksLikePicture(q))) {
       stage.classList.add('is-chat');
       askTurn(q);
       input.value = '';
@@ -1334,7 +1362,7 @@
     pending = [];
     renderAttached();
     stage.classList.add('is-chat');
-    if (!confirmed) askTurn(q, shots, docs);
+    if (!confirmed && !noAsk) askTurn(q, shots, docs);
     input.value = '';
     grow();
 
