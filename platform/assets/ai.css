@@ -812,3 +812,30 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
   .confirm button { font-size: .8125rem; }
   .link-note, .files__btn { font-size: .8125rem; }
 }
+
+/* ---- curriculum library sheet ------------------------------------------ */
+.top__cur{border:1px solid var(--line);background:none;color:var(--ink-2);font:inherit;font-size:13px;height:34px;padding:0 12px;border-radius:999px;cursor:pointer}
+.top__cur:hover{color:var(--ink);border-color:var(--accent)}
+.cur{position:fixed;inset:0;z-index:95;background:var(--bg,#12110F);display:flex;flex-direction:column}
+.cur[hidden]{display:none}
+.cur__top{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.cur__crumb{flex:1;font-size:15px;font-weight:500;color:var(--ink);text-align:start;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cur__back,.cur__x{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink-2);font-size:16px;line-height:1;cursor:pointer}
+.cur__src{margin:10px 16px 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
+.cur__list{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 14px 40px;display:flex;flex-direction:column;gap:8px}
+.cur__row{display:flex;align-items:center;gap:10px;width:100%;text-align:start;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--ink);font:inherit;font-size:15px;padding:13px 14px;border-radius:12px;cursor:pointer}
+.cur__row:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.cur__row-t{flex:1;line-height:1.45}
+.cur__row-s{font-size:12px;color:var(--muted);white-space:nowrap}
+.cur__row-a{color:var(--muted);font-size:16px}
+.cur__wait,.cur__hint{color:var(--muted);font-size:13px;line-height:1.7;margin:8px 2px}
+.cur__acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+.cur__act{border:1px solid var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--ink);font:inherit;font-size:14px;padding:14px 10px;border-radius:12px;cursor:pointer}
+.cur__act:hover{background:color-mix(in srgb,var(--accent) 20%,transparent)}
+@media (max-width:640px){
+  .top__cur{font-size:.75rem;height:30px;padding:0 10px}
+  .cur__row{font-size:.9375rem;padding:12px 12px}
+  .cur__crumb{font-size:.9375rem}
+  .cur__src{font-size:.6875rem}
+  .cur__act{font-size:.8125rem;padding:13px 8px}
+}

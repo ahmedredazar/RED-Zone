@@ -929,6 +929,154 @@
     return row;
   }
 
+
+  /* ---- the curriculum library ------------------------------------------
+     Grades and paths come from the ministry's 2026/2027 baccalaureate plan;
+     lesson order follows the student books. The library itself is served by
+     the same function, so the page and the bot read one copy. */
+  var curData = null, curStack = [];
+  var curEl = document.getElementById('cur');
+  var curList = document.getElementById('cur-list');
+  var curCrumb = document.getElementById('cur-crumb');
+  var curSrc = document.getElementById('cur-src');
+
+  function curOpen() {
+    if (!curEl) return;
+    curEl.hidden = false;
+    document.body.classList.add('cur-open');
+    if (curData) curRender(); else curLoad();
+  }
+  function curClose() {
+    if (!curEl) return;
+    curEl.hidden = true;
+    document.body.classList.remove('cur-open');
+  }
+  function curLoad() {
+    curCrumb.textContent = 'مكتبة المنهج';
+    curList.innerHTML = '<p class="cur__wait">بجيب المنهج…</p>';
+    var a = authLoad() || {};
+    fetch(FN, {
+      method: 'POST',
+      headers: { apikey: FN_KEY, Authorization: 'Bearer ' + (a.token || FN_KEY), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ mode: 'curriculum' })
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (!d || !d.grades) throw new Error('empty');
+      curData = d;
+      curSrc.textContent = d.source || '';
+      curRender();
+    }).catch(function () {
+      curList.innerHTML = '<p class="cur__wait">المنهج مش راضي يحمّل دلوقتي. جرب تاني.</p>';
+    });
+  }
+  function curRow(title, sub, onClick) {
+    var b = el('button', 'cur__row');
+    b.type = 'button';
+    var t = el('span', 'cur__row-t', title);
+    b.appendChild(t);
+    if (sub) b.appendChild(el('span', 'cur__row-s', sub));
+    b.appendChild(el('span', 'cur__row-a', '‹'));
+    b.addEventListener('click', onClick);
+    return b;
+  }
+  function curRender() {
+    if (!curData) return;
+    var lvl = curStack.length;
+    curList.innerHTML = '';
+    if (!lvl) {
+      curCrumb.textContent = 'مكتبة المنهج';
+      curData.grades.forEach(function (g) {
+        curList.appendChild(curRow(g.name, g.system, function () { curStack.push({ type: 'grade', g: g }); curRender(); }));
+      });
+      return;
+    }
+    var top = curStack[lvl - 1];
+    if (top.type === 'grade') {
+      curCrumb.textContent = top.g.name;
+      if (top.g.paths.length === 1) {
+        curStack.push({ type: 'path', g: top.g, p: top.g.paths[0] });
+        return curRender();
+      }
+      top.g.paths.forEach(function (p) {
+        curList.appendChild(curRow(p.name, p.subjects.length + ' مواد', function () { curStack.push({ type: 'path', g: top.g, p: p }); curRender(); }));
+      });
+      return;
+    }
+    if (top.type === 'path') {
+      curCrumb.textContent = top.p.name;
+      top.p.subjects.forEach(function (s) {
+        var sub = s.lessons.length ? s.lessons.length + ' درس' : 'المنهج بيتضاف';
+        curList.appendChild(curRow(s.name, sub, function () {
+          if (!s.lessons.length) { noteTurn('منهج ' + s.name + ' لسه بيتضاف — قول لي الدرس اللي محتاجه وأنا أشرحه.'); curClose(); return; }
+          curStack.push({ type: 'subject', s: s }); curRender();
+        }));
+      });
+      return;
+    }
+    if (top.type === 'subject') {
+      curCrumb.textContent = top.s.name;
+      top.s.lessons.forEach(function (title, i) {
+        curList.appendChild(curRow(title, '', function () { curStack.push({ type: 'lesson', s: top.s, i: i, t: title }); curRender(); }));
+      });
+      return;
+    }
+    if (top.type === 'lesson') {
+      curCrumb.textContent = top.t;
+      var acts = [
+        ['اشرح الدرس', 'explain'],
+        ['لخّصه', 'summary'],
+        ['اختبرني', 'quiz'],
+        ['بطاقات مراجعة', 'flashcards']
+      ];
+      var box = el('div', 'cur__acts');
+      acts.forEach(function (a) {
+        var b = el('button', 'cur__act', a[0]);
+        b.type = 'button';
+        b.addEventListener('click', function () { curStudy(top.s.id, top.i, a[1], top.t); });
+        box.appendChild(b);
+      });
+      curList.appendChild(box);
+      curList.appendChild(el('p', 'cur__hint', 'الشرح بيتكتب في المحادثة تحت، وتقدر تسأل عليه بعد كده عادي.'));
+    }
+  }
+  function curStudy(subjectId, lessonIndex, action, title) {
+    curClose();
+    stage.classList.add('is-chat');
+    var wait = turn('answer', T.bot);
+    var textEl = wait.querySelector('.turn__text');
+    textEl.innerHTML = '';
+    textEl.appendChild(el('span', 'reading', 'بجهّز ' + title + '…'));
+    var a = authLoad() || {};
+    fetch(FN, {
+      method: 'POST',
+      headers: { apikey: FN_KEY, Authorization: 'Bearer ' + (a.token || FN_KEY), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ mode: 'study', study: { subjectId: subjectId, lessonIndex: lessonIndex, action: action }, name: ((authLoad() || {}).name || ''), lang: 'ar' })
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (!d || d.error) {
+        if (wait.parentNode) wait.parentNode.removeChild(wait);
+        noteTurn((d && d.message) || T.net);
+        return;
+      }
+      textEl.innerHTML = '';
+      textEl.appendChild(markdown(d.text));
+      answerActs(wait, d.text);
+      scrollDown();
+    }).catch(function () {
+      if (wait.parentNode) wait.parentNode.removeChild(wait);
+      noteTurn(T.net);
+    });
+  }
+  (function () {
+    var openBtn = document.getElementById('cur-open');
+    var backBtn = document.getElementById('cur-back');
+    var xBtn = document.getElementById('cur-x');
+    if (openBtn) openBtn.addEventListener('click', curOpen);
+    if (xBtn) xBtn.addEventListener('click', curClose);
+    if (backBtn) backBtn.addEventListener('click', function () {
+      if (curStack.length) { curStack.pop(); curRender(); } else curClose();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && curEl && !curEl.hidden) curClose(); });
+  })();
+
   function noteTurn(text) {
     turn('note', '').querySelector('.turn__text').textContent = text;
   }
