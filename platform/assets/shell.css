@@ -399,3 +399,7 @@ body.app { padding: 0; }
 :root[data-surface="paper"] body.app { background: var(--page); color: var(--fg); }
 :root[data-surface="paper"] .stage .suggest .dot { border-color: var(--dim); background: var(--dim); }
 :root[data-surface="paper"] .stage__greet h1 { color: var(--fg); }
+
+/* history rows: full-width, start-aligned, one clean active bar */
+.side__hist .hist__item { display: block; width: 100%; text-align: start; }
+.side__hist .hist__item.is-on { background: var(--panel); color: var(--fg); box-shadow: inset -2px 0 0 var(--fg); }
