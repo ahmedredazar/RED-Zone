@@ -1393,6 +1393,28 @@
   var search = document.getElementById('ai-search');
   if (search) search.addEventListener('input', renderList);
 
+  /* the suggestion chips were decoration: now one tap puts the prompt in the box
+     and sends it, and the picture chip opens the file picker instead */
+  var suggestRow = document.getElementById('ai-suggest');
+  if (suggestRow) {
+    suggestRow.addEventListener('click', function (ev) {
+      var b = ev.target && ev.target.closest ? ev.target.closest('button[data-q]') : null;
+      if (!b) return;
+      input.value = b.getAttribute('data-q') || '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.focus();
+      if (b.hasAttribute('data-image')) {
+        if (fileInput) fileInput.click();
+        setNote('ارفق اللوحة أو الصورة وهحللها لك.', false);
+        return;
+      }
+      var form = document.getElementById('ai-form');
+      if (!form) return;
+      if (typeof form.requestSubmit === 'function') form.requestSubmit();
+      else form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+    });
+  }
+
   if (attachBtn && fileInput) {
     attachBtn.addEventListener('click', function () { fileInput.click(); });
     fileInput.addEventListener('change', function () {
