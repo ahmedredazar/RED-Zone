@@ -839,3 +839,27 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
   .cur__src{font-size:.6875rem}
   .cur__act{font-size:.8125rem;padding:13px 8px}
 }
+
+/* ---- settings and projects --------------------------------------------- */
+.set__field{display:block;margin:0 0 4px}
+.set__label{display:block;font-size:12px;color:var(--muted);margin:10px 2px 6px}
+.set__input{width:100%;height:44px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);color:var(--ink);font:inherit;font-size:15px;padding:0 12px}
+.set__input:focus{outline:none;border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+select.set__input{appearance:none}
+.set__row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.set__chip{border:1px solid var(--line);background:none;color:var(--ink-2);font:inherit;font-size:13px;padding:9px 14px;border-radius:999px;cursor:pointer}
+.set__chip:hover{color:var(--ink);border-color:var(--accent)}
+.set__group{font-size:12px;letter-spacing:.04em;color:var(--muted);margin:18px 2px 2px}
+.set__note{font-size:12.5px;line-height:1.8;color:var(--muted);margin:10px 2px}
+.prj__card{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.03)}
+.prj__head{display:flex;align-items:baseline;gap:8px}
+.prj__name{flex:1;font-size:15px;color:var(--ink)}
+.prj__count{font-size:12px;color:var(--muted)}
+.prj__acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+@media (max-width:640px){
+  .set__input{font-size:.9375rem;height:42px}
+  .set__label{font-size:.75rem}
+  .set__chip{font-size:.75rem;padding:8px 12px}
+  .set__note{font-size:.75rem}
+  .prj__name{font-size:.9375rem}
+}

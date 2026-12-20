@@ -1049,7 +1049,7 @@
     fetch(FN, {
       method: 'POST',
       headers: { apikey: FN_KEY, Authorization: 'Bearer ' + (a.token || FN_KEY), 'Content-Type': 'application/json' },
-      body: JSON.stringify({ mode: 'study', study: { subjectId: subjectId, lessonIndex: lessonIndex, action: action }, name: ((authLoad() || {}).name || ''), lang: 'ar' })
+      body: JSON.stringify({ mode: 'study', study: { subjectId: subjectId, lessonIndex: lessonIndex, action: action }, name: (userNameGet() || ((authLoad() || {}).name || '')), lang: 'ar' })
     }).then(function (r) { return r.json(); }).then(function (d) {
       if (!d || d.error) {
         if (wait.parentNode) wait.parentNode.removeChild(wait);
@@ -1076,6 +1076,170 @@
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && curEl && !curEl.hidden) curClose(); });
   })();
+
+
+  /* ---- settings and projects -------------------------------------------- */
+  var NAME_KEY = 'rz-eng-name';
+  function userNameGet() { try { return localStorage.getItem(NAME_KEY) || ''; } catch (e) { return ''; } }
+  function userNameSet(v) { try { localStorage.setItem(NAME_KEY, v); } catch (e) {} }
+
+  function sheetOpen(id) {
+    var s = document.getElementById(id);
+    if (!s) return;
+    s.hidden = false;
+  }
+  function sheetClose(id) {
+    var s = document.getElementById(id);
+    if (s) s.hidden = true;
+  }
+  function field(label, node) {
+    var box = el('label', 'set__field');
+    box.appendChild(el('span', 'set__label', label));
+    box.appendChild(node);
+    return box;
+  }
+  function openSettings() {
+    var body = document.getElementById('set-body');
+    if (!body) return;
+    body.innerHTML = '';
+
+    var nameInput = document.createElement('input');
+    nameInput.className = 'set__input';
+    nameInput.type = 'text';
+    nameInput.value = userNameGet();
+    nameInput.placeholder = 'اسمك';
+    nameInput.addEventListener('change', function () {
+      userNameSet(nameInput.value.trim().slice(0, 24));
+      setNote(userNameGet() ? 'تمام يا ' + userNameGet() + '، هندهلك باسمك.' : 'تمام، مش هندهلك باسم.', false);
+    });
+    body.appendChild(field('الاسم اللي المساعد يناديك بيه', nameInput));
+
+    var themeRow = el('div', 'set__row');
+    [['نهاري', false], ['ليلي', true]].forEach(function (t) {
+      var b = el('button', 'set__chip', t[0]);
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        var night = document.getElementById('stage').getAttribute('data-surface') === 'night';
+        if (night !== t[1]) document.getElementById('ai-theme').click();
+      });
+      themeRow.appendChild(b);
+    });
+    body.appendChild(field('المظهر', themeRow));
+
+    var depth = document.createElement('select');
+    depth.className = 'set__input';
+    [['fast', 'سريع — ردود قصيرة على طول'], ['deep', 'متوازن — يأخد وقته في التفكير']].forEach(function (o) {
+      var op = document.createElement('option');
+      op.value = o[0]; op.textContent = o[1];
+      depth.appendChild(op);
+    });
+    var curDepth = document.getElementById('ai-depth');
+    if (curDepth) depth.value = curDepth.value;
+    depth.addEventListener('change', function () { if (curDepth) curDepth.value = depth.value; });
+    body.appendChild(field('نوع الإجابة الافتراضي', depth));
+
+    body.appendChild(el('div', 'set__group', 'بياناتك'));
+    var expBtn = el('button', 'cur__row', 'نزّل كل محادثاتك');
+    expBtn.type = 'button';
+    expBtn.addEventListener('click', function () {
+      var blob = new Blob([JSON.stringify({ exported_at: new Date().toISOString(), conversations: db.convs, projects: db.projects }, null, 2)], { type: 'application/json' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'dezn-conversations.json';
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    });
+    body.appendChild(expBtn);
+
+    var clr = el('button', 'cur__row', 'امسح المحادثات من الجهاز');
+    clr.type = 'button';
+    clr.addEventListener('click', function () {
+      if (!confirm('هتمسح المحادثات المحفوظة على المتصفح ده. متأكد؟')) return;
+      db.convs = []; db.current = null; dbSave(db);
+      log.innerHTML = ''; stage.classList.remove('is-chat'); renderList();
+      setNote('اتمسحت المحادثات من الجهاز.', false);
+      sheetClose('set');
+    });
+    body.appendChild(clr);
+
+    body.appendChild(el('div', 'set__group', 'الخصوصية'));
+    body.appendChild(el('p', 'set__note', 'المحادثات بتتحفظ في المتصفح ده، ولو سجلت دخول بتتحفظ في حسابك كمان. الردود بتتولد عن طريق مزودين ذكاء اصطناعي خارجيين، فمتبعتش بيانات شخصية أو حساسة. اللي تكتبه في بوت تيليجرام بيوصل لتيليجرام الأول، وبيتحفظ عندنا كسجل للمحادثة.'));
+
+    sheetOpen('set');
+  }
+
+  function openProjects() {
+    var body = document.getElementById('prj-body');
+    if (!body) return;
+    body.innerHTML = '';
+
+    var row = el('div', 'set__row');
+    var inp = document.createElement('input');
+    inp.className = 'set__input';
+    inp.type = 'text';
+    inp.placeholder = 'اسم المشروع الجديد';
+    row.appendChild(inp);
+    var add = el('button', 'cur__act', 'أضف');
+    add.type = 'button';
+    add.style.flex = '0 0 auto';
+    add.addEventListener('click', function () {
+      var v = inp.value.trim();
+      if (!v) return;
+      if (db.projects.some(function (p) { return p.name === v; })) { setNote('فيه مشروع بالاسم ده.', false); return; }
+      db.projects.push({ id: uid(), name: v });
+      dbSave(db); renderList(); openProjects();
+    });
+    row.appendChild(add);
+    body.appendChild(row);
+
+    var loose = db.convs.filter(function (c) { return !c.projectId; }).length;
+    if (!db.projects.length) {
+      body.appendChild(el('p', 'set__note', 'لسه مفيش مشاريع. اعمل واحد وابدأ لمّ محادثاتك فيه — مثلًا «مشروع التخرج» أو «كود البناء».'));
+      return;
+    }
+    db.projects.forEach(function (p) {
+      var n = db.convs.filter(function (c) { return c.projectId === p.id; }).length;
+      var card = el('div', 'prj__card');
+      var head = el('div', 'prj__head');
+      head.appendChild(el('span', 'prj__name', p.name));
+      head.appendChild(el('span', 'prj__count', n + ' محادثة'));
+      card.appendChild(head);
+      var acts = el('div', 'prj__acts');
+
+      var open = el('button', 'set__chip', 'المحادثات');
+      open.type = 'button';
+      open.addEventListener('click', function () {
+        sheetClose('prj');
+        openDrawer();
+        var s = document.getElementById('ai-search');
+        if (s) { s.value = p.name; s.dispatchEvent(new Event('input', { bubbles: true })); }
+      });
+      acts.appendChild(open);
+
+      var ren = el('button', 'set__chip', 'إعادة تسمية');
+      ren.type = 'button';
+      ren.addEventListener('click', function () {
+        var v = prompt('الاسم الجديد', p.name);
+        if (!v || !v.trim()) return;
+        p.name = v.trim(); dbSave(db); renderList(); openProjects();
+      });
+      acts.appendChild(ren);
+
+      var del = el('button', 'set__chip', 'حذف');
+      del.type = 'button';
+      del.addEventListener('click', function () {
+        if (!confirm('تحذف المشروع «' + p.name + '»؟ المحادثات هتفضل موجودة من غير مشروع.')) return;
+        db.projects = db.projects.filter(function (x) { return x.id !== p.id; });
+        db.convs.forEach(function (c) { if (c.projectId === p.id) c.projectId = null; });
+        dbSave(db); renderList(); openProjects();
+      });
+      acts.appendChild(del);
+      card.appendChild(acts);
+      body.appendChild(card);
+    });
+    body.appendChild(el('p', 'set__note', loose + ' محادثة من غير مشروع.'));
+    sheetOpen('prj');
+  }
 
   function noteTurn(text) {
     turn('note', '').querySelector('.turn__text').textContent = text;
@@ -1199,6 +1363,7 @@
       depth: (document.getElementById('ai-depth') || {}).value || 'fast',
       lang: 'ar',
       visitor: visitor(),
+      name: userNameGet(),
       prompt: q,
       images: wantsImage ? [] : shots,
       files: wantsImage ? [] : docs,
@@ -1552,8 +1717,9 @@
       b.classList.add('is-on');
       if (k === 'home') { window.scrollTo({ top: 0, behavior: 'smooth' }); }
       else if (k === 'new') { document.getElementById('ai-new').click(); }
-      else if (k === 'history' || k === 'projects') { openDrawer(); }
-      else if (k === 'settings') { document.getElementById('ai-theme').click(); }
+      else if (k === 'history') { openDrawer(); }
+      else if (k === 'projects') { openProjects(); }
+      else if (k === 'settings') { openSettings(); }
       else if (k === 'profile') { document.getElementById('ai-account').click(); }
       else if (k === 'tools') { panelNote('الأدوات الهندسية (حاسبة الوحدات، جداول القطاعات، تحويل الأحمال) هتتفتح هنا. دلوقتي اطلبها في الشات وهي بتتحل معاك.'); }
       else if (k === 'library') { panelNote('مكتبة الملفات هتتفتح هنا: الملفات اللي ترفعها هتتخزن وتتقري في أي محادثة.'); }
@@ -1640,16 +1806,13 @@
     });
   });
 
-  Array.prototype.forEach.call(document.querySelectorAll('[data-rail]'), function (b) {
-    b.addEventListener('click', function () {
-      var k = b.getAttribute('data-rail');
-      if (k === 'new') return;
-      if (k === 'history') { openDrawer(); return; }
-      if (k === 'tools') { if (toolsBtn) toolsBtn.click(); return; }
-      if (k === 'profile') { if (accountBtn) accountBtn.click(); return; }
-      if (k === 'settings') { setNote('الإعدادات بتيجي قريب.', true); return; }
-      setNote('القسم ده لسه تحت الإنشاء.', true);
-    });
+  ['set', 'prj'].forEach(function (id) {
+    var x = document.getElementById(id + '-x');
+    if (x) x.addEventListener('click', function () { sheetClose(id); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    ['set', 'prj'].forEach(function (id) { sheetClose(id); });
   });
 
   var drawerOpen = document.getElementById('ai-drawer-open');
