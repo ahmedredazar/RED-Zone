@@ -410,3 +410,10 @@ body.app { padding: 0; }
   .stage__log .turn__tools,
   .stage__log .turn__actions { flex-wrap: wrap; max-width: 100%; }
 }
+
+/* phone: the answer actions were a 40px column with clipped labels */
+@media (max-width: 900px) {
+  .stage__log .turn--answer { grid-template-columns: 1fr; }
+  .stage__log .turn__acts { flex-direction: row; width: 100%; margin-top: 10px; gap: 6px; }
+  .stage__log .turn__acts .act { width: auto; padding: 4px 10px; font-size: 12px; white-space: nowrap; }
+}
