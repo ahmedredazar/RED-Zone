@@ -674,6 +674,42 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 </svg>
 """
 
+def drop_reading_time():
+    """Keep the reading-time line off the article meta, permanently.
+
+    The meta line is «بقلم … | التاريخ | المصادر مُتحقَّق منها» and nothing else.
+    This runs on every build, before the stamp, so a source copy that still
+    carries the renderer cannot put «دقائق» back on the page: the function and
+    its two appends are removed from assets/app.js, and the two i18n strings
+    with it. Idempotent — a clean tree is left byte-identical.
+    """
+    import re
+
+    app = ROOT / "assets" / "app.js"
+    changed = []
+    if app.exists():
+        s = app.read_text(encoding="utf-8")
+        before = s
+        s = re.sub(r"\n  function readingTime\(post\) \{.*?\n  \}\n", "\n", s, flags=re.S)
+        s = re.sub(
+            r"\n\s*m\.appendChild\(el\('span', \{ class: 'dot' \}\)\);"
+            r"\n\s*m\.appendChild\(el\('span', \{ text: readingTime\(post\) \}\)\);",
+            "", s)
+        if s != before:
+            app.write_text(s, encoding="utf-8")
+            changed.append("app.js")
+
+    i18n = ROOT / "assets" / "i18n.js"
+    if i18n.exists():
+        s = i18n.read_text(encoding="utf-8")
+        before = s
+        s = re.sub(r"\n\s*'meta\.min(?:One)?':\s*'[^']*',", "", s)
+        if s != before:
+            i18n.write_text(s, encoding="utf-8")
+            changed.append("i18n.js")
+    return changed
+
+
 def stamp_assets():
     """Put a build stamp on every asset URL.
 
@@ -722,6 +758,9 @@ if __name__ == "__main__":
             ' navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(function () {}); }); }</script>'
         ) if page == "admin" else ""
         (ROOT / name).write_text(shell(page, title, tkey, body, extra), encoding="utf-8")
+    removed = drop_reading_time()
+    if removed:
+        print("reading-time removed from", ", ".join(removed))
     stamp = stamp_assets()
     print("build stamp", stamp)
     # the tab icon is now a PNG under assets/brand/, written by the brand step

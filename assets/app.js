@@ -51,6 +51,7 @@
     return (body || []).map(function (b) { return b && b.x ? plain(b.x) : ''; }).join(' ');
   }
 
+
   /* ---------------- markdown body ----------------
      A story body is markdown, stored as one string. The source is escaped
      before anything else, so the only tags that reach the page are the ones

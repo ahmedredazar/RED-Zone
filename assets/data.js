@@ -10,6 +10,1740 @@
 window.RZ_DATA = {
   posts: [
   {
+    "id": "686af2b7-a034-4b86-ad9f-d709a5b5d393",
+    "slug": "herculaneum-carbonised-wood",
+    "date": "2026-12-20T05:31:39.338888+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/herculaneum-carbonised-wood/herculaneum-carbonised-wood-cover.jpg",
+    "coverCaption": "شارع في هركولانيوم.",
+    "coverCredit": "الصورة: Lucamato، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«هركولانيوم»: المدينة اللي حافظت على الخشب",
+    "deck": "بومبي مشهورة أكتر، بس هركولانيوم هي اللي حافظت على الأبواب والأسقف والأكل والبردي. والفرق في نوع الرماد.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Herculaneum",
+        "name": "Wikipedia — Herculaneum",
+        "what": "مدينة رومانية في إركلانو؛ تدفق بركاني في 79 م؛ أول مدينة فيزوفية تُكتشف؛ التفحّم الذي حفظ الخشب والأسقف والأبواب والأكل والبردي؛ إعادة الاكتشاف 1709 بحفر بئر؛ حفائر منتظمة من 1738 وجزء صغير مكشوف؛ سكان حوالي 5000."
+      }
+    ]
+  },
+  {
+    "id": "9a1fe83a-cce7-4710-81ba-1941919934ae",
+    "slug": "charles-bridge-only-crossing",
+    "date": "2026-12-20T05:31:14.315838+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/charles-bridge-only-crossing/charles-bridge-only-crossing-cover.jpg",
+    "coverCaption": "الجسر والناس والقلعة.",
+    "coverCredit": "الصورة: Falk2، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جسر تشارلز»: 516 متر، وكان المعبر الوحيد على النهر لحد 1841",
+    "deck": "بدأ سنة 1357، و16 قوس، وفيه 30 تمثال. وأهم حاجة فيه إنه كان الطريق الوحيد بين القلعة والمدينة القديمة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Charles_Bridge",
+        "name": "Wikipedia — Charles Bridge",
+        "what": "بناء بدأ 1357 في عهد تشارلز الرابع وخلص في أوائل القرن 15؛ خلف جسر يوديث 1158-1172 المتضرر في فيضان 1342؛ الاسم من 1870؛ المعبر الوحيد حتى 1841؛ 516 م طولًا و10 م عرضًا و16 قوسًا وثلاثة أبراج؛ على مسار التتويج؛ التماثيل من القرن 17."
+      }
+    ]
+  },
+  {
+    "id": "a1937c32-dc05-44c3-8a59-ae55cdeeabce",
+    "slug": "mycenae-lion-gate-found-by-description",
+    "date": "2026-12-20T05:30:53.335555+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/mycenae-lion-gate-found-by-description/mycenae-lion-gate-found-by-description-cover.jpg",
+    "coverCaption": "بوابة الأسدين.",
+    "coverCredit": "الصورة: Holger Uwe Schmitt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ميكيناي»: المدينة اللي اتعرفت من وصف في كتاب",
+    "deck": "مهندس فينيسي لقى المدينة سنة 1700 لأنه كان بيقرا وصف «باولسانيا» للبوابة، وشافها على الأرض.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mycenae",
+        "name": "Wikipedia — Mycenae",
+        "what": "موقع على تل 274 م؛ مركز في الألفية التانية واسم الفترة 1600-1100 ق.م؛ 30 ألف نفس على 32 هكتار سنة 1350 ق.م؛ تعريف فانديك للموقع سنة 1700 باستخدام وصف باولسانيا لبوابة الأسدين؛ اليونسكو 1999."
+      }
+    ]
+  },
+  {
+    "id": "055eccaf-6a67-4bec-89b5-d9d3c6e3d07a",
+    "slug": "segovia-aqueduct-no-mortar",
+    "date": "2026-12-20T05:30:32.350556+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/segovia-aqueduct-no-mortar/segovia-aqueduct-no-mortar-cover.jpg",
+    "coverCaption": "القناطر في الميدان.",
+    "coverCredit": "الصورة: Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope.\n\n\n\n This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.\nYou are free:\nto share – to copy, distribute and transmit the work\nto remix – to adapt the work\nUnder the following conditions:\nattribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nshare alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قناطر شقوبية»: 167 قوس من غير مونة، واشتغلت لحد 1973",
+    "deck": "قناة ميّة من القرن الأول الميلادي، طولها 18 كيلومتر. الحجر راكب على الحجر من غير أي مادة تمسك.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
+        "name": "Wikipedia — Aqueduct of Segovia",
+        "what": "قناة من القرن الأول الميلادي بطول 18 كم؛ 167 قوسًا؛ الاستخدام حتى 1973؛ غياب النقش المقروء؛ قراءة ألفولدي لتجاويف المراسي وتحديد دوميتيان و98 م؛ اليونسكو 1985."
+      }
+    ]
+  },
+  {
+    "id": "1906bb8b-42d6-41c9-b5dc-84159e3458fc",
+    "slug": "hampi-second-largest-city-1500",
+    "date": "2026-12-20T05:30:11.935687+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/hampi-second-largest-city-1500/hampi-second-largest-city-1500-cover.jpg",
+    "coverCaption": "مجمع «فيتالا» من فوق.",
+    "coverCredit": "الصورة: Ms Sarah Welch، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«هامبي»: تاني أكبر مدينة في العالم سنة 1500، وأطلالها بين صخور",
+    "deck": "عاصمة فيجاياناجار من 1336 لـ1565. البرتغاليين والفرس كتبوا عنها، وبعدها اتدهورت في سنة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hampi",
+        "name": "Wikipedia — Hampi",
+        "what": "موقع يونسكو في كارناتاكا؛ مذكور في الرامايانا والبورانات؛ عاصمة فيجاياناجار 1336-1565 وتهجيرها بعد الهزيمة؛ روايات الرحالة الفارسيين والبرتغاليين؛ تقدير كونها تاني أكبر مدينة في العالم سنة 1500 بعد بكين؛ تدمير العاصمة 1565؛ استمرار معبد فيروباكشا كمركز ديني."
+      }
+    ]
+  },
+  {
+    "id": "5a6854e6-10b8-4589-9fa2-e8d612004c64",
+    "slug": "ayutthaya-kingdom-three-great-powers",
+    "date": "2026-12-20T05:29:49.790666+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/ayutthaya-kingdom-three-great-powers/ayutthaya-kingdom-three-great-powers-cover.jpg",
+    "coverCaption": "أبراج «وات فرا سي سانفيت».",
+    "coverCredit": "الصورة: No(0)GoodNamesLeft، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أيوثايا»: مملكة كان الأوروبيين بيحسبوها مع الصين وفيجاياناجار",
+    "deck": "من 1351 لـ1767. الرحالة الأوروبيين في القرن الستاشر قالوا إنها واحدة من تلات قوى عظيمة في آسيا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ayutthaya_Kingdom",
+        "name": "Wikipedia — Ayutthaya Kingdom",
+        "what": "مملكة 1351-1767؛ وصف الرحالة الأوروبيين لها كواحدة من تلات قوى عظيمة مع فيجاياناجار ومينج؛ الاسم من أيوديا عبر راماكين؛ النشأة من تحالف مدن في وادي تشاو فرايا؛ تبعية بورما 1569-1584؛ ناراي 1657-1688 وسفارة لويس الرابع عشر 1686؛ «العصر الذهبي» الثقافي."
+      }
+    ]
+  },
+  {
+    "id": "b927252a-1d5a-400b-baff-f32d3ed043e6",
+    "slug": "split-diocletian-palace-became-city",
+    "date": "2026-12-20T05:29:29.278945+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/split-diocletian-palace-became-city/split-diocletian-palace-became-city-cover.jpg",
+    "coverCaption": "البيريستايل: قلب القصر.",
+    "coverCredit": "الصورة: Guus Gorter، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سبليت»: قصر إمبراطور اتحوّل لمدينة، والناس لسه عايشة جواه",
+    "deck": "ديوكليتيان بنى قصر للتقاعد سنة 305. النهاردة القصر ده نص مدينة سبليت القديمة، وفيه 3000 ساكن.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Diocletian%27s_Palace",
+        "name": "Wikipedia — Diocletian's Palace",
+        "what": "قصر في نهاية القرن 3 م، نصه للإمبراطور ونصه للحامية؛ شبه جزيرة 6 كم من سالونا (60 ألفًا ومكان ميلاده)؛ البداية حوالي 295 بعد الحكم الرباعي والتقاعد 1 مايو 305؛ اليوم نص مدينة سبليت القديمة و3000 ساكن؛ اليونسكو 1979."
+      }
+    ]
+  },
+  {
+    "id": "7e2a62e2-7ef2-4803-9df8-661be3126485",
+    "slug": "mont-saint-michel-tide-as-architecture",
+    "date": "2026-12-20T05:29:07.741999+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/mont-saint-michel-tide-as-architecture/mont-saint-michel-tide-as-architecture-cover.jpg",
+    "coverCaption": "الدير من البحر.",
+    "coverCredit": "الصورة: Giles Laurent، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مون سان ميشيل»: المد هو اللي بنى الدفاع",
+    "deck": "جزيرة على بعد كيلومتر من الساحل. المد بيعزلها، والجزر بيوصلها. والقلعة عمرها ما اتفتحت.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mont-Saint-Michel",
+        "name": "Wikipedia — Mont-Saint-Michel",
+        "what": "جزيرة مدّية 7 هكتارات وكيلومتر عن الساحل وسكان 23 سنة 2023؛ الوصول وقت الجزر والدفاع وقت المد؛ صد هجوم 1433 وعدم سقوطها في حرب المية سنة؛ تحويلها لسجن في عهد لويس الحادي عشر؛ اليونسكو 1979؛ 3 مليون زائر وأكتر من 60 مبنى محمي."
+      }
+    ]
+  },
+  {
+    "id": "4c25b053-7f43-4796-9e63-1c5e8f865434",
+    "slug": "skara-brae-stone-furniture",
+    "date": "2026-12-20T05:28:25.533523+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/skara-brae-stone-furniture/skara-brae-stone-furniture-cover.jpg",
+    "coverCaption": "القرية من فوق.",
+    "coverCredit": "الصورة: Bewahrerderwerte، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سكارا بري»: قرية من الحجر، وأثاثها كله حجر",
+    "deck": "أكمل قرية من العصر الحجري الحديث في أوروبا. عاشت من 3180 لـ2500 قبل الميلاد، وطلعت من تحت الرمل بعد عاصفة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae",
+        "name": "Wikipedia — Skara Brae",
+        "what": "قرية من العصر الحجري الحديث على خليج سكايل في أوركند؛ اكتُشفت بعد عاصفة؛ عشر مبانٍ وأربع ممرات وأثاث حجري؛ مسكونة 3180-2500 ق.م وأكمل قرية في أوروبا؛ اليونسكو «قلب أوركند الحديث»؛ معنى الاسم من الإسكتلندية والنوردية."
+      }
+    ]
+  },
+  {
+    "id": "701f43a9-fd46-4cd3-86a0-c8e934650de9",
+    "slug": "himeji-castle-warehouse-in-peace",
+    "date": "2026-12-20T05:28:04.976672+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/himeji-castle-warehouse-in-peace/himeji-castle-warehouse-in-peace-cover.jpg",
+    "coverCaption": "قلعة «هيميجي» من تحت.",
+    "coverCredit": "الصورة: Anagoria، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«هيميجي»: القلعة اللي كانت مخزن في وقت السلم",
+    "deck": "أحسن مثال باقي على عمارة القلاع اليابانية: 83 مبنى، وجدران بيضا، وبرج رئيسي كان بيستخدم مخزن.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Himeji_Castle",
+        "name": "Wikipedia — Himeji Castle",
+        "what": "83 مبنى وأنظمة دفاعية من العصر الإقطاعي؛ التينشو مخزن في السلم وبرج في الحرب؛ 1333 حصن أكاماتسو على هيمياما و1346 قلعة هيمياما؛ تجديد هيديوشي 1581؛ إيكيدا تيروماسا يعيد بناءها 1601-1609؛ مكاتب الحاكم والأبراج حوالين البرج."
+      }
+    ]
+  },
+  {
+    "id": "1074f009-0339-45aa-afc4-0d32ffc0e8f2",
+    "slug": "epidaurus-theatre-acoustics-claim",
+    "date": "2026-12-19T05:27:24.187725+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/epidaurus-theatre-acoustics-claim/epidaurus-theatre-acoustics-claim-cover.jpg",
+    "coverCaption": "المدرج من فوق.",
+    "coverCredit": "الصورة: Holger Uwe Schmitt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«إبيداوروس»: 14 ألف مقعد، وحكاية الصوت اللي بقت أسطورة",
+    "deck": "المدرج من القرن الرابع قبل الميلاد، والمرشدين بيقولوا إن الصوت بيوصل لكل الـ14 ألف. القياسات قالت حاجة أقل حماسًا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Epidaurus",
+        "name": "Wikipedia — Epidaurus",
+        "what": "تصميم بوليوكليتوس الصغير في القرن 4 ق.م و34 صفًا ثم 21 في العصر الروماني؛ 14 ألف مقعد؛ سمعة الصوتيات وقياسات الموقع التي تعدّلها؛ دور الحجر الجيري في فلترة الترددات المنخفضة وتضخيم العالية؛ الفرق عن المسرح الروماني في المنظر الخلفي؛ ازدهار الأسكليبِيون وبناء المسرح والهستياتوريون؛ اليونسكو 1988؛ مسرح المدينة بـ2000 مقعد من 1990 ومسح 140 مسرحًا."
+      }
+    ]
+  },
+  {
+    "id": "1f326970-bf25-4247-a51a-6c4cef5f4bb9",
+    "slug": "sanchi-stupa-that-grew-for-a-thousand-years",
+    "date": "2026-12-19T05:23:37.228374+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/sanchi-stupa-that-grew-for-a-thousand-years/sanchi-stupa-that-grew-for-a-thousand-years-cover.jpg",
+    "coverCaption": "شجرة الجهنمية على تلة «سانتشي».",
+    "coverCredit": "الصورة: Yann (talk)، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سانتشي»: تل من الطوب على رفات، اتحوّل في ألف سنة لبوابة منحوتة",
+    "deck": "أشوكا بنى تل بسيط في القرن التالت قبل الميلاد. بعد قرنين اتضافت أربع بوابات منحوتة. وبعد ألف سنة كان لسه بيتوسّع.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sanchi",
+        "name": "Wikipedia — Sanchi",
+        "what": "الستوبا الكبرى بأمر أشوكا في القرن 3 ق.م، نواة طوب نص كروية فوق رفات بوذا والتشاترا؛ ديفي من فيديشا وميلادها وزواجها؛ البوابات الأربع والدرابزين في القرن 1 ق.م؛ الاستمرار لحد القرن 10-11؛ شبكة الستوبات حولها (ساتدهارا 40 ستوبا ورفات ساريبوتا، بوجبور 60)."
+      }
+    ]
+  },
+  {
+    "id": "0c35503f-438d-47f2-a85f-25bf5a5c882e",
+    "slug": "ggantija-temples-older-than-pyramids",
+    "date": "2026-12-19T05:23:08.864939+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/ggantija-temples-older-than-pyramids/ggantija-temples-older-than-pyramids-cover.jpg",
+    "coverCaption": "معابد «جانتيا» من بعيد.",
+    "coverCredit": "الصورة: Dietrich Michael Weidmann، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جانتيا»: معبد أقدم من الأهرامات بألف سنة، وبانيه مش ملك",
+    "deck": "حجارة على جزيرة غوزو، من 3600 قبل الميلاد. أقدم من الأهرامات، وتاني أقدم مبنى ديني في العالم بعد «غوبكلي تبه».",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/%C4%A0gantija",
+        "name": "Wikipedia — Ġgantija",
+        "what": "معبدان من العصر الحجري الحديث 3600-2500 ق.م على غوزو؛ أقدم من الأهرامات وتاني أقدم مبنى ديني بعد غوبكلي تبه؛ اليونسكو «معابد مالطا العظمى»؛ معبدان وثالث غير مكتمل، خمس أبسس وآثار الجبس، الجنوبي 6 م؛ اتجاه شروق الاعتدال؛ تماثيل عبادة الخصوبة؛ حكاية العملاقة سانسونا."
+      }
+    ]
+  },
+  {
+    "id": "e2678bb7-c6fa-403f-81d5-9fe57bdbd087",
+    "slug": "kuelap-fortress-narrow-door",
+    "date": "2026-12-19T05:22:46.497383+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/kuelap-fortress-narrow-door/kuelap-fortress-narrow-door-cover.jpg",
+    "coverCaption": "مدخل «كويلاب» والسور.",
+    "coverCredit": "الصورة: Lushisea، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كويلاب»: سور 20 متر على 3000 متر ارتفاع، وباب بيعدّي منه واحد بس",
+    "deck": "مدينة على حافة جبل، سورها 20 متر، ومدخلها الرئيسي بيضيّق لحد ما يعدّي منه شخص واحد.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ku%C3%A9lap",
+        "name": "Wikipedia — Kuélap",
+        "what": "موقع مسوّر لشعب الشاتشابويا من القرن 6 م على 3000 م في وادي أوتكوبامبا؛ 6 هكتارات و584×110 م؛ سور 10-20 م وحجارة تصل 3 طن؛ ثلاثة مداخل والمدخل الرئيسي شبه منحرف يضيق لشخص واحد؛ 421 مبنى كلها دائرية ما عدا خمسة؛ أفاريز معينات ومتعرجة؛ «إل تينتيرو» 5.5 م وفرضية المرصد الشمسي؛ «بويبلو ألتو» وسور 11.5 م."
+      }
+    ]
+  },
+  {
+    "id": "02861c05-8891-4cc2-ab4e-cdfb17cdd7cd",
+    "slug": "stari-most-bridge-that-was-judged",
+    "date": "2026-12-19T05:22:23.911015+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/stari-most-bridge-that-was-judged/stari-most-bridge-that-was-judged-cover.jpg",
+    "coverCaption": "الغوّاصين على «ستاري موست».",
+    "coverCredit": "الصورة: Mark Ahsmann، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ستاري موست»: قوس واحد من 1557، اتهدّ في 1993، واتبنى تاني بنفس الحجر",
+    "deck": "الجسر اللي عدّى 400 سنة، قصفوه في الحرب. وبعد 11 سنة رجع، بالقواعد القديمة ونفس المحجر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Stari_Most",
+        "name": "Wikipedia — Stari Most",
+        "what": "جسر عثماني من القرن 16، عرض 4 م وطول 30 م وارتفاع 24 م؛ أمر سليمان القانوني 1557 وتصميم حيرالدين تلميذ سنان؛ الدعامات الحجرية والحيطان الجانبية بدل الأساسات؛ القصف في 9 نوفمبر 1993 وإعادة الافتتاح 23 يوليو 2004؛ حكم المحكمة الدولية 2017 بأنه كان هدفًا عسكريًا مشروعًا؛ اسم المدينة من حرّاس الجسر."
+      }
+    ]
+  },
+  {
+    "id": "ef8ef0a8-3e73-4bde-8bb6-1a429aaf4094",
+    "slug": "mesa-verde-cliff-palace-moved",
+    "date": "2026-12-19T05:22:01.850433+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/mesa-verde-cliff-palace-moved/mesa-verde-cliff-palace-moved-cover.jpg",
+    "coverCaption": "«قصر الجرف» محفور تحت الصخر.",
+    "coverCredit": "الصورة: W. Bulach، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ميسا فيردي»: 600 بيت محفور في الجرف، وأهلها ما اختفوش، هاجروا",
+    "deck": "فيه ناس بتقول إن سكان الجروف اختفوا. مش صحيح. هاجروا جنوبًا في آخر القرن التلتاشر، بسبب جفاف طويل.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mesa_Verde_National_Park",
+        "name": "Wikipedia — Mesa Verde National Park",
+        "what": "5000+ موقع و600 مسكن جرفي وأكبر محمية أثرية في أمريكا؛ «قصر الجرف»؛ التسلسل من 7500 ق.م لباسكيتميكر 1000 ق.م وبويبلو الأجداد 750 م؛ البيوت الجرفية من آخر القرن 12؛ الهجرة جنوبًا بحلول 1285 بسبب جفاف شديد؛ محمية 1906 بروزفلت؛ اليونسكو."
+      }
+    ]
+  },
+  {
+    "id": "2c603faa-333c-46b3-8e5c-bd4dbcc31bd4",
+    "slug": "su-nuraxi-nuraghe-nobody-knows",
+    "date": "2026-12-19T05:21:39.540236+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/su-nuraxi-nuraghe-nobody-knows/su-nuraxi-nuraghe-nobody-knows-cover.jpg",
+    "coverCaption": "برج «سو نوراكسي» المركزي.",
+    "coverCredit": "الصورة: Norbert Nagel، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سو نوراكسي»: برج من القرن 17 قبل الميلاد، ومحدش عارف كان بيستخدم في إيه",
+    "deck": "أقدم جزء فيه برج من البازلت بارتفاع 18.6 متر، وحواليه أربع أبراج وسور بسبع أضلاع. والوظيفة؟ لسه خلاف.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Su_Nuraxi_(Barumini)",
+        "name": "Wikipedia — Su Nuraxi (Barumini)",
+        "what": "برج مركزي 18.6 م من القرن 17-13 ق.م وثلاث حجرات؛ أربعة أبراج وسور وبئر في العصر البرونزي المتأخر؛ سور بسبع أضلاع في العصر الحديدي؛ القرية 40-200 كوخ و100-1000 ساكن؛ الخلاف حول وظيفة النوراغي وليليو والحصن؛ اليونسكو 1997."
+      }
+    ]
+  },
+  {
+    "id": "b57149f5-9530-4629-946d-5becbc6d058e",
+    "slug": "potala-palace-copper-in-foundations",
+    "date": "2026-12-19T05:21:16.003056+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/potala-palace-copper-in-foundations/potala-palace-copper-in-foundations-cover.jpg",
+    "coverCaption": "القصر من بعيد على تلة ماربو ري.",
+    "coverCredit": "الصورة: Chen Zhi، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بوتالا»: حيطان 5 متر، ونحاس مسكوب في الأساسات عشان الزلازل",
+    "deck": "قصر على ارتفاع 3700 متر، 13 دور، وأكتر من 1000 غرفة. وأغرب تفصيلة فيه مش في الشكل، في الأساس.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Potala_Palace",
+        "name": "Wikipedia — Potala Palace",
+        "what": "3700 م على تلة ماربو ري، 400×350 م، 13 دور، 1000+ غرفة، 119 م؛ الحيطان 3 م متوسط و5 م عند القاعدة والنحاس في الأساسات للحماية من الزلازل؛ بدأ 1645 بأمر الدالاي لاما الخامس ومستشاره كونشوج تشوبيل؛ موقع قصر سونغتسان غامبو (637) والشابيلين الباقيين؛ مقر شتوي 1649-1959 ثم متحف؛ أسلوب الدزونغ."
+      }
+    ]
+  },
+  {
+    "id": "5b4139ab-cccb-41bb-b336-af43b83a7f0f",
+    "slug": "prambanan-hindu-answer-to-borobudur",
+    "date": "2026-12-19T05:20:52.442928+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/prambanan-hindu-answer-to-borobudur/prambanan-hindu-answer-to-borobudur-cover.jpg",
+    "coverCaption": "أبراج «برامبانان» التلاتة وقت الشروق.",
+    "coverCredit": "الصورة: Aditya Prabaswara، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برامبانان»: 240 معبد، وأطول برج فيهم اتبنى كردّ على معبد بوذي",
+    "deck": "المعبد مش بس مكان عبادة. لما سلالة رجعت للحكم، بنت 240 معبد في نفس السهل، وخلّت البرج المركزي 47 متر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Prambanan",
+        "name": "Wikipedia — Prambanan",
+        "what": "معبد هندوسي من القرن التاسع في جنوب جاوة للتريمورتي؛ أكبر موقع هندوسي في إندونيسيا وتاني أكبر في جنوب شرق آسيا؛ 240 معبد وبرج مركزي 47 م؛ بدأه راكاي بيكاتان وافتتحه لوكابالا واتوسّع في عهد باليتونغ؛ نقش اسم بيكاتان على تاج سور برج شيفا؛ رد سلالة سانجايا على بوروبودور البوذي؛ اليونسكو."
+      }
+    ]
+  },
+  {
+    "id": "4698a350-5076-4a32-a54f-e91fe24cd241",
+    "slug": "pont-du-gard-gradient-aqueduct",
+    "date": "2026-12-19T05:20:31.283968+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/pont-du-gard-gradient-aqueduct/pont-du-gard-gradient-aqueduct-cover.jpg",
+    "coverCaption": "قناطر «بون دو جار» على نهر جاردون.",
+    "coverCredit": "الصورة: Holger Uwe Schmitt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بون دو جار»: 50 كيلومتر ميّة، وميل واحد سنتيمتر كل 182 متر",
+    "deck": "الجسر مش المعجزة. المعجزة إن الميّة قدرت تمشي 50 كيلومتر بميل ميولها سنتيمتر واحد كل 182 متر، من غير مضخات.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pont_du_Gard",
+        "name": "Wikipedia — Pont du Gard",
+        "what": "قناة نيم في القرن الأول الميلادي و50 كم و40 ألف م3 يوميًا؛ الميل سنتيمتر لكل 182 متر؛ 48.8 م وتلات أدوار وحجر جيري؛ توقف التدفق بعد القرن الرابع بسبب الترسّبات؛ دوره ككوبري برسوم؛ التلف في القرن 17؛ الترميمات لحد 2000؛ اليونسكو 1985."
+      }
+    ]
+  },
+  {
+    "id": "d92635a2-fc15-4d12-aae6-9dee3c355bb6",
+    "slug": "aksum-stelae-towers-of-granite",
+    "date": "2026-12-18T11:56:23.145947+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/aksum-stelae-towers-of-granite/aksum-stelae-towers-of-granite-cover.jpg",
+    "coverCaption": "حقل المسلات في أكسوم.",
+    "coverCredit": "الصورة: Adam Jones from Kelowna, BC, Canada، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أكسوم»: أبراج من جرانيت واحدة، ومبنية زي عمارة سكنية",
+    "deck": "المسلة 24 متر اتكسرت 5 قطع واتنقلت لروما سنة 1937. واللي في الحقل لسه واقف، وفيه واحدة واقعة أطول من كلهم.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Aksum",
+        "name": "Wikipedia — Aksum",
+        "what": "اليونسكو 1980 والسياحة قبل حرب تيجراي 2020؛ استيطان قبل أكسومي من القرن 7-4 ق.م ووصف «الطريق الإريتري» في القرن الأول الميلادي؛ تطور المسلات من الخام للمنحوت على شكل أبراج؛ العمارة الأكسومية والإطار الخشبي و«روس القردة»؛ المسلات كعلامات قبور ملكية؛ الاستيلاء الإيطالي على أكسوم أكتوبر 1935 وكسر مسلة 24 مترًا ونقلها لروما 1937 واتفاق 1947 والخلاف الدبلوماسي؛ الكراسي الجرانيت ونقوش عوساناس وعزانا وكالب ووازيبا؛ ترجمة الكتاب المقدس للجعزية وسفر أخنوخ؛ أكسوم صهيون وداويت الأول 1406 وتتويج زارا يعقوب 1436."
+      }
+    ]
+  },
+  {
+    "id": "7bc65155-66da-404d-a538-c1b8b6e2d6c1",
+    "slug": "hatra-circular-desert-city",
+    "date": "2026-12-18T11:53:37.3821+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/hatra-circular-desert-city/hatra-circular-desert-city-cover.jpg",
+    "coverCaption": "الحضر من فوق: التخطيط الدائري والسور.",
+    "coverCredit": "الصورة: Multi-National Corps Iraq Public Affairs، رخصة Public domain، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«الحضر»: مدينة دائرية صدّت روما مرتين، واللي كسّرها مش اللي قالوا",
+    "deck": "سورها 2 كيلومتر و160 برج، ومعبدها 30 متر. وداعش قالت إنها هدّتها، والتقييم بعد التحرير قال حاجة تانية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hatra",
+        "name": "Wikipedia — Hatra",
+        "what": "الموقع 290 كم من بغداد و110 من الموصل؛ التأسيس في القرن 3 أو 2 ق.م في العهد السلوقي؛ الازدهار على طرق القوافل ومملكة عربايا تحت النفوذ البارثي؛ سلسلة الحضر-تدمر-بعلبك-البتراء والمملكة العازلة؛ صد حصار تراجان 116/117 وسيفيروس 198/199؛ انتصار 238 في شهرزور والسقوط 241 على يد شابور الأول؛ أسطورة النضيرة؛ التخطيط الدائري والسور 2 كم وأكثر من 160 برجًا؛ الحرم 1.2 هكتار والمعبد الكبير 30 مترًا وشمش و«بيت الإله»؛ الآلهة الممزوجة؛ سيطرة داعش 2014 وإعلان التدمير 2015 وبدء الهدم 7 مارس 2015؛ استعادة 26 أبريل 2017 وتقييم ليلى صالح؛ اليونسكو 1985؛ أول نقش 1937."
+      }
+    ]
+  },
+  {
+    "id": "84ebc6b9-ecb1-4079-a453-0d5ab21369f9",
+    "slug": "meteora-monasteries-rock-refuge",
+    "date": "2026-12-18T11:51:29.447327+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/meteora-monasteries-rock-refuge/meteora-monasteries-rock-refuge-cover.jpg",
+    "coverCaption": "دير الميتيورون الكبير على حرف الصخرة والمدينة تحته.",
+    "coverCredit": "الصورة: Holger Uwe Schmitt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ميتيورا»: الدير اللي كان حيطانه صخرة، والصخرة بقت هي الخطر",
+    "deck": "24 دير فوق أعمدة صخر، والسلم كان بيتشال لما يجي خطر. وفي 1920 حفروا سلالم، فبقى المكان متاح للكل.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Meteora",
+        "name": "Wikipedia — Meteora",
+        "what": "الموقع في ثيسالي وارتفاع الأعمدة؛ 24 ديرًا من النصف الثاني للقرن 14 في عهد سيمون أوروش؛ أربعة أديرة مسكونة حاليًا (الميتيورون الكبير 1356 وفارلام والثالوث الأقدس والقديس ستيفن) واثنان قائمان بغير استخدام؛ اليونسكو 1988؛ الجيولوجيا: حجر رملي وكونجلوميرات وحركات قبل 60 مليون سنة وتعرية الكسور؛ النسّاك من القرن التاسع وكنيسة دوبياني؛ القرن 11 والقرن 14 والهجمات التركية؛ أثناسيوس 1344 وتأسيس الميتيورون الكبير 1356-1372 والسلم المسحوب؛ فارلام 1517؛ السلالم المحفورة في العشرينات؛ ستة أديرة شغالة بأقل من عشرة أشخاص؛ زلزال 1954 وسقوط صخرة 2005."
+      }
+    ]
+  },
+  {
+    "id": "176e3369-5cad-4ead-a10f-dcd5d0296f56",
+    "slug": "matera-sassi-shame-to-unesco",
+    "date": "2026-12-18T11:49:28.623539+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/matera-sassi-shame-to-unesco/matera-sassi-shame-to-unesco-cover.jpg",
+    "coverCaption": "ساسي ماتيرا والبرج والكاتدرائية.",
+    "coverCredit": "الصورة: Pava، رخصة CC BY-SA 3.0 it، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ماتيرا»: نفس الحجر كان عار في 1952 وتراث عالمي في 1993",
+    "deck": "ناس عاشت في كهوف من 8000 سنة قبل الميلاد، والحكومة طلّعتهم بالقوة. وبعدين رجّعوا الكهوف فنادق.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Matera",
+        "name": "Wikipedia — Matera",
+        "what": "سكن متصل من الألفية الثامنة ق.م؛ الساسي (باريزانو وكافيوزو) وفيتشيناتي و12 مستوى على 380 م؛ موقع المدينة على نهر جرافينا؛ انتقال الحياة العامة للبيانو في القرن 16 والنخبة في القرن 17 والحد الطبقي في آخر القرن 18؛ إعلان عدم صلاحية السكن ونقل السكان بالقوة بين 1952 والسبعينات؛ قانون 1986 والملاحظة عن الطبقة الوسطى (آن توكسي)؛ اليونسكو ديسمبر 1993؛ عاصمة الثقافة الأوروبية 2019."
+      }
+    ]
+  },
+  {
+    "id": "8c234e47-faae-439e-bbcf-b27e77b9369d",
+    "slug": "meroe-nubian-pyramids-iron",
+    "date": "2026-12-18T11:45:39.783772+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/meroe-nubian-pyramids-iron/meroe-nubian-pyramids-iron-cover.jpg",
+    "coverCaption": "أهرامات مروي ومصلى عند القاعدة.",
+    "coverCredit": "الصورة: mametsaru، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مروي»: 200 هرم نوبي، ومدينة كتبت حاجة إحنا لسه مش بنقراها",
+    "deck": "أهرامات أصغر وأحدّ من المصرية، ومملكة قامت على الحديد والمطر. ولغتها اتقريت نص قراية وبس.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mero%C3%AB",
+        "name": "Wikipedia — Meroë",
+        "what": "الموقع 200 كم من الخرطوم وعاصمة كوش من نحو 590 ق.م للقرن 4 م؛ مملكة كوش 800 ق.م-350 م ونقل العاصمة من نباتا على يد أسبالتا نحو 591 ق.م بعد نهب بسماتيك الثاني؛ اختيار الموقع لخام الحديد والخشب وحزام الأمطار وطرق البحر الأحمر؛ أكثر من 200 هرم في ثلاث مجموعات؛ الاسم المحلي ميدوي وقمبيز وسابا؛ الكتابة المروية المقروءة جزئيًا؛ هيرودوت؛ دفن الملوك والملكات من نحو 300 ق.م إلى 350 م؛ اليونسكو 2011."
+      }
+    ]
+  },
+  {
+    "id": "47972b1a-65fe-482e-885f-1ae32778ef68",
+    "slug": "el-jem-third-amphitheatre-unfinished",
+    "date": "2026-12-18T11:37:02.780959+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/el-jem-third-amphitheatre-unfinished/el-jem-third-amphitheatre-unfinished-cover.jpg",
+    "coverCaption": "مدرج الجم من فوق والمدينة حواليه.",
+    "coverCredit": "الصورة: Skander zarrad، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«الجم»: تالت مدرج في نفس المكان، وعمره ما اتكمّل",
+    "deck": "35 ألف متفرج، ومحور 148 متر. وأحسن أثر روماني محفوظ في أفريقيا هو مبنى اتساب في نص البناء.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Amphitheatre_of_El_Jem",
+        "name": "Wikipedia — Amphitheatre of El Jem",
+        "what": "البناء نحو 238 م في تيسدروس بأفريقيا بروكونسولاريس؛ السعة 35 ألفًا والمحوران 148 و122 م؛ ثالث مدرج في الموقع؛ الخلاف حول جورديان الثاني والأرجح جورديان الثالث؛ عدم اكتمال البناء بعد موته؛ الاستخدام كقلعة 430 و647؛ فتحة 1695 على يد محمد باي المرادي؛ اليونسكو 1979؛ إعلان نايك 1996."
+      }
+    ]
+  },
+  {
+    "id": "3b3bb8fc-96ba-4589-a646-3d7219976688",
+    "slug": "volubilis-olive-oil-roman-city",
+    "date": "2026-12-18T11:35:40.60606+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/volubilis-olive-oil-roman-city/volubilis-olive-oil-roman-city-cover.jpg",
+    "coverCaption": "الشارع المعمّد وقوس النصر في وليلي.",
+    "coverCredit": "الصورة: FuriousYogi، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«وليلي»: مدينة رومانية عاشت على الزيت، وماتت مرتين",
+    "deck": "20 ألف ساكن على حدود الإمبراطورية، وأرضيات فسيفساء لسه موجودة. واللي خلّصها مش حرب، ده زلزال ونهب حجر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Volubilis",
+        "name": "Wikipedia — Volubilis",
+        "what": "سكن من العصر الحجري الحديث والحضور القرطاجي في القرن 3 ق.م ومعبد بعل؛ يوبا الثاني 25 ق.م وكليوباترا سيليني؛ ضم كلوديوس 44 م؛ 42 هكتارًا وسور 2.6 كم و20 ألف ساكن وأكثر من 50 فيلا؛ الزيتون ووصف بومبونيوس ميلا؛ البازيليكا والمعبد وقوس النصر في القرن 2؛ السقوط نحو 285 وعدم استعادتها؛ 700 سنة سكنى والإدريسيون ومولاي إدريس زرهون؛ زلزال 1755 والنهب لبناء مكناس؛ التعرف على الموقع في أواخر القرن 19 وتنقيب نصفه؛ اليونسكو 1997."
+      }
+    ]
+  },
+  {
+    "id": "6a37c060-b78a-401e-be78-6b1d69537c8b",
+    "slug": "great-wall-not-one-wall",
+    "date": "2026-12-18T11:33:18.018432+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/great-wall-not-one-wall/great-wall-not-one-wall-cover.jpg",
+    "coverCaption": "السور على تلال خضرا في مقطع موتيانيو.",
+    "coverCredit": "الصورة: Velatrix، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سور الصين»: مش سور واحد، ووظيفته كانت الجمارك قبل الحرب",
+    "deck": "21 ألف كيلومتر، و25 ألف برج مراقبة. والمانشو دخلوا من الباب لما حد فتحه من جوه، مش من فوق السور.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "name": "Wikipedia — Great Wall of China",
+        "what": "أول الحيطان في القرن 7 ق.م وتوصيلها في عهد تشين؛ المينغ 1368-1644؛ الطول الكلي 21,196 كم من لياودونغ لبحيرة لوب؛ الوظائف: ضبط الحدود والهجرة ورسوم طريق الحرير؛ أبراج المراقبة والثكنات وإشارات الدخان؛ بناء الحجر والتراب المدكوك ثم الطوب والحجر في المينغ؛ هزيمة تومو واستراتيجية المينغ؛ أكثر من 25 ألف برج مراقبة؛ تشي جيجوانغ و1200 برج بين 1567 و1570؛ فتح وو سانغوي أبواب شانهاي في 25 مايو 1644؛ اليونسكو 1987 وعجايب الدنيا السبع 2007؛ معنى «وان لي» المجازي."
+      }
+    ]
+  },
+  {
+    "id": "342c7918-2a5f-45d4-8c2d-cc4414238619",
+    "slug": "palmyra-caravan-city-tariff-law",
+    "date": "2026-12-18T11:31:31.269972+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/palmyra-caravan-city-tariff-law/palmyra-caravan-city-tariff-law-cover.jpg",
+    "coverCaption": "الشارع الطويل في تدمر والأعمدة.",
+    "coverCredit": "الصورة: Bernard Gagnon، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تدمر»: مدينة بُنيت على الجمارك، و16 عمود فيهم واحد أصلي بس",
+    "deck": "أغنى مدينة في الصحرا السورية، وقانون ضرايبها محفور على بلاطة 5 متر. واللي باقي منها النهارده جزء منه ترميم 1963.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Palmyra",
+        "name": "Wikipedia — Palmyra",
+        "what": "الواحة وعين إفقا ووادي القبور و215 كم من دمشق ووصف بلينيوس؛ التجارة والمستعمرات على طريق الحرير والتدمرية واليونانية وآخر نقش 279/280؛ الشارع الطويل 1.1 كم والتترابيلون (عمود أصلي واحد من 16 والباقي خرسانة 1963 وجرانيت وردي من مصر)؛ الأغورا 71×84 م و11 مدخلًا و200 قاعدة وتوزيع الجهات؛ ساحة الجمارك وبلاطة قانون الضرايب 5 م؛ معبد بل (32 م، حيط 205 م) وتدمير السيلا 30 أغسطس 2015؛ بعشالمين (أقدم مراحله أواخر القرن 2 ق.م، مذبح 115 م، إعادة بناء 131 م) وتدميره 23 أغسطس 2015؛ قوس النصر والتترابيلون 2017؛ 200 قطعة في المتحف وتمثال اللات؛ أذينة وزنوبيا و200 ألف ساكن؛ أورليان 273 ودقلديانوس؛ تيمور 1400؛ الانتداب الفرنسي 1932؛ اليونسكو 1980 وقائمة الخطر 2013؛ سيطرة داعش مرتين واستعادة 2 مارس 2017."
+      }
+    ]
+  },
+  {
+    "id": "bbf1edef-c7b6-41ff-a2be-4d3a02759c0a",
+    "slug": "bamiyan-empty-niche-buddhas",
+    "date": "2026-12-18T11:29:43.890294+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bamiyan-empty-niche-buddhas/bamiyan-empty-niche-buddhas-cover.jpg",
+    "coverCaption": "جرف باميان والحفرة الكبيرة اللي كان واقف فيها التمثال.",
+    "coverCredit": "الصورة: EFarid، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«باميان»: التمثال اتشال، والحفرة اللي مكانه بقت الأثر",
+    "deck": "55 متر و38 متر في الجبل، وواحد منهم لسه واقف في صورة 1977. النهارده اللي باقي هو الفضا اللي كانوا واقفين فيه.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan",
+        "name": "Wikipedia — Buddhas of Bamiyan",
+        "what": "الموقع 130 كم من كابول وارتفاع 2500 م؛ تأريخ الكربون 544-595 للشرقي و591-644 للغربي وحكم الهفتاليين؛ الأسماء صلصال وشاه ماما؛ البناء من الحجر الرملي والطين والقش والجص والصبغ (أحمر قرمزي ولألوان متعددة) والأذرع الخشبية والأقنعة الخشبية؛ بوذية من القرن الثاني تحت الكوشان حتى 770 ثم 870-977؛ جنكيز خان 1221 وأورنكزيب؛ رسومات الكهوف 438-980 م؛ شوانزانغ 30 أبريل 630 وعشرة أديرة وألف راهب والدهب والجواهر وبوذا راقد ثالث؛ أمر الملا عمر 26 فبراير 2001 والتدمير في مارس 2001 ومذابح الهزارة و15 ألفًا؛ اليونسكو 2003 وقائمة الخطر؛ ارتفاع الحفرتين 58 و38 مترًا."
+      }
+    ]
+  },
+  {
+    "id": "1c00984e-74ef-44c1-80f7-e739887da397",
+    "slug": "kilwa-kisiwani-swahili-gold-port",
+    "date": "2026-12-18T07:13:26.907328+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/kilwa-kisiwani-swahili-gold-port/kilwa-kisiwani-swahili-gold-port-cover.jpg",
+    "coverCaption": "أقواس الجامع الكبير في كيلوا كيسيواني.",
+    "coverCredit": "الصورة: Vero.Lova، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كيلوا كيسيواني»: المدينة اللي ضربت عملة لمدة 500 سنة",
+    "deck": "جزيرة صغيرة على ساحل تنزانيا، ابن بطوطة قال عليها من أجمل مدن العالم. والبرتغال حرقوها في يوم.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+        "name": "Wikipedia — Kilwa Kisiwani",
+        "what": "تأسيس بداية القرن التاسع م بالتأريخ الكربوني؛ سلطنة كيلوا وقوتها في القرون 13-15 وأكتر من 10 آلاف ساكن؛ ابن بطوطة 1331؛ الحجر من القرن 13 والسيطرة على دهب سوفالا؛ العملة 1100-1600 وظهورها في زيمبابوي الكبرى؛ الصادرات والخزف المستورد؛ حرق البرتغال يوليو 1505؛ اليونسكو 1981 والمعرض للخطر 2004-2014؛ 1,150 ساكنًا والبنية والآبار والتصاريح؛ تحليل الحمض النووي 2023."
+      }
+    ]
+  },
+  {
+    "id": "81cedd4d-d352-422d-a83d-a3a2b51045b6",
+    "slug": "shibam-hadramawt-tower-houses",
+    "date": "2026-12-18T06:42:46.930006+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/shibam-hadramawt-tower-houses/shibam-hadramawt-tower-houses-cover.jpg",
+    "coverCaption": "شبام من فوق: أبراج الطين والوادي وراها.",
+    "coverCredit": "الصورة: Ljuba brank، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«شبام»: 500 برج طوب لبن، و«مانهاتن الصحرا» اللي بناها الخوف",
+    "deck": "بيوت 11 دور من الطين، وسكان 7 آلاف، ومدينة مسكونة 1700 سنة. واللي بنى الشكل ده مش الطموح، ده الخوف من الهجوم.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Shibam",
+        "name": "Wikipedia — Shibam",
+        "what": "وادي حضرموت و7,000 ساكن؛ التأسيس نحو القرن الثالث وعاصمة حضرموت 300 م و1700 سنة سكنى متصل؛ المدينة الحالية 1533؛ نحو 500 برج طيني بين 5 و11 دورًا وأوضة أو اثنتان في الدور والحماية من هجمات البدو؛ اليونسكو 1982؛ إعصار 2008 والانهيارات؛ هجوم 15 مارس 2009 وقتل أربعة سيّاح كوريين ومرشد؛ أضرار الحرب الأهلية والسيارة المفخخة والقصف؛ قائمة التراث في خطر 2015."
+      }
+    ]
+  },
+  {
+    "id": "84e2cd59-3b5c-471b-90ff-48b81dc28680",
+    "slug": "fatehpur-sikri-abandoned-capital",
+    "date": "2026-12-18T06:42:18.962319+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/fatehpur-sikri-abandoned-capital/fatehpur-sikri-abandoned-capital-cover.jpg",
+    "coverCaption": "بوابة بلند دروازة، مدخل جامع فتحبور سكري.",
+    "coverCredit": "الصورة: LIBINJOMATHEW، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«فتحبور سكري»: عاصمة إمبراطورية اتبنت في 14 سنة واتهجرت في 14",
+    "deck": "أكبر بوابة في العالم من نوعها في مدخلها، وحجر رملي أحمر من محجر قريب. أكبر بناها، وأكبر سابها.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+        "name": "Wikipedia — Fatehpur Sikri",
+        "what": "التأسيس 1571 والعاصمة حتى 1585 والهجران الكامل 1610؛ ميلاد جهانجير 1569 في سكري والشيخ سليم تشيشتي؛ اسم المدينة بعد حملة غوجارات 1573؛ بلند دروازة 54 مترًا؛ الحجر الرملي الأحمر المحلي؛ حفريات 1999-2000 ومعبد جايني من القرنين التاسع والحادي عشر ونقش ساراسفاتي 1010 ميلادي في سايكريكيا؛ اليونسكو 1986؛ المسافة من أجرا 35.7 كم."
+      }
+    ]
+  },
+  {
+    "id": "d7c1c18b-b750-4631-9cb3-50a122321679",
+    "slug": "chichen-itza-kukulcan-serpent-stairs",
+    "date": "2026-12-18T06:12:34.042709+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/chichen-itza-kukulcan-serpent-stairs/chichen-itza-kukulcan-serpent-stairs-cover.jpg",
+    "coverCaption": "ركن هرم إل كاستيو وسلالمه.",
+    "coverCredit": "الصورة: mark byzewski، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تشيتشن إتزا»: أفعى بتنزل السلالم مرتين في السنة",
+    "deck": "مدينة مايا بأساليب مكسيكية وسط الجزيرة، و2.6 مليون زاير. واللي بيفرّقها إن الحجر نفسه بيتكلم عن التقويم.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza",
+        "name": "Wikipedia — Chichen Itza",
+        "what": "العصور الكلاسيكي المتأخر والنهائي وما بعد الكلاسيكي (600-1200) والهجران في القرن الثالث عشر؛ تنوع الأساليب (وسط المكسيك وبوك وتشينيس) وتفسير الانتشار الثقافي بدل الغزو؛ إل كاستيو/كوكولكان؛ احتمالية كونها إحدى «تولان»؛ تنوع السكان؛ ملكية الأرض حتى 2010 وشراؤها من ولاية يوكاتان؛ إدارة المعهد الوطني للأنثروبولوجيا والتاريخ؛ اليونسكو 1988؛ 2.6 مليون زائر في 2017."
+      }
+    ]
+  },
+  {
+    "id": "2f285761-ad17-4a64-af59-6313b14146d5",
+    "slug": "leptis-magna-sand-preserved-roman-city",
+    "date": "2026-12-18T06:11:52.419912+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/leptis-magna-sand-preserved-roman-city/leptis-magna-sand-preserved-roman-city-cover.jpg",
+    "coverCaption": "نيمفيوم سيبتيميوس سيفيروس وانعكاسه في الماء.",
+    "coverCredit": "الصورة: Abdulfatah Amr، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«لبدة الكبرى»: مدينة رومانية كاملة، والرمل هو اللي حفظها",
+    "deck": "مدينة بونيقية قبل 500 قبل الميلاد، وواحد من أحسن المواقع الرومانية في المتوسط. اتدفنت تحت الكثبان، واتكشفت في العشرينيات.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Leptis_Magna",
+        "name": "Wikipedia — Leptis Magna",
+        "what": "تأسيس بونيقي في النصف الثاني من القرن السابع ق.م؛ العلاقة بروما من 111 ق.م والكتائب الأربع 107 ق.م؛ 3 ملايين رطل زيت زيتون ضريبة لقيصر في 46 ق.م؛ التوسع في عهد سيبتيميوس سيفيروس (193-211)؛ أزمة القرن الثالث وتسونامي 365؛ حكاية الحاكم رومانوس؛ الوندال 439 والضم الشرقي 533 والفتح الإسلامي نحو 647؛ الدفن تحت الكثبان والتنقيب الإيطالي في العشرينيات؛ اليونسكو 1982؛ نقل جزء من معبد إلى المتحف البريطاني 1816 وويندسور 1826."
+      }
+    ]
+  },
+  {
+    "id": "8022bb3c-31a6-4cf6-907b-ede49bd0f593",
+    "slug": "gobekli-tepe-first-monument",
+    "date": "2026-12-18T05:41:02.252103+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/gobekli-tepe-first-monument/gobekli-tepe-first-monument-cover.jpg",
+    "coverCaption": "حلقات غوبكلي تبه تحت السقف الواقي، والأعمدة الحجرية.",
+    "coverCredit": "الصورة: Middle East Minorities، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«غوبكلي تبه»: أقدم مبنى ضخم في العالم، و10% منه بس اللي اتحفر",
+    "deck": "11500 سنة، وأعمدة على شكل حرف T، وصهاريج محفورة في الصخر بتشيل 150 متر مكعب مية. والحكاية أقل رومانسية مما بيتقال.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+        "name": "Wikipedia — Göbekli Tepe",
+        "what": "السكنى من نحو 9500 إلى 8000 ق.م؛ تل 15 مترًا و8 هكتارات بمباني سكنية ومحاجر وصهاريج؛ أعمدة T-shaped من أقدم الأحجار الضخمة والنقوش الحيوانية؛ السقوف المحتملة والانهيارات وإعادة البناء؛ نتائج 2019 عن استيطان ومعالجة حبوب ومياه؛ نظام تجميع المطر والصهاريج التي تحمل 150 مترًا مكعبًا؛ أكثر من 20 حلقة بالمسح الجيوفيزيائي ونحو 10% محفور حتى 2021؛ شميدت 1994 والحفر 1995 والمشروع المشترك بعد 2014 بقيادة نجمي كارول؛ اليونسكو 2018."
+      }
+    ]
+  },
+  {
+    "id": "60e42854-3351-4324-b3f3-7f3d1613470b",
+    "slug": "baalbek-heliopolis-roman-temples",
+    "date": "2026-12-18T05:19:21.135287+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/baalbek-heliopolis-roman-temples/baalbek-heliopolis-roman-temples-cover.jpg",
+    "coverCaption": "معبد باخوس وسط الأطلال.",
+    "coverCredit": "الصورة: Haubi|Gerhard Haubold، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بعلبك»: واحد من أكبر معابد روما، ومدينة عمرها 11 ألف سنة",
+    "deck": "الإسكندر سماها هيليوبوليس، والرومان بنوا فيها معبدًا من أكبر معابد إمبراطوريتهم. والموقع في منطقة حرب، والزوار قلّوا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Baalbek",
+        "name": "Wikipedia — Baalbek",
+        "what": "تاريخ يعود 11 ألف سنة وإعادة تسميتها هيليوبوليس على يد الإسكندر 334 ق.م؛ ازدهار العصر الروماني ومعبد جوبيتر وباخوس وفينوس والتأثير المحلي في التخطيط؛ الغزوات المغولية والزلازل والتراجع العثماني؛ اليونسكو 1984؛ المحجر الروماني «حجر الحبلة» والمسجد الأموي ومقام الست خولة ومهرجان بعلبك؛ أثر الحروب 1975-1990 و2011-2017 ومنذ 2023 ونداءات الإخلاء وضربة 2024؛ سكان 82,608 في 1998."
+      }
+    ]
+  },
+  {
+    "id": "201f2017-5056-4622-a6c8-e708aaad08bc",
+    "slug": "sigiriya-lion-rock-water-gardens",
+    "date": "2026-12-18T05:18:52.682964+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/sigiriya-lion-rock-water-gardens/sigiriya-lion-rock-water-gardens-cover.jpg",
+    "coverCaption": "صخرة سيجيريا من بعيد، والغابة حوالينها.",
+    "coverCredit": "الصورة: Yourusernamewillbepublic2، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سيجيريا»: قصر على صخرة 180 متر، ومدينة مية تحتها",
+    "deck": "صخرة جرانيت واحدة، وقصر فوقها، وحدائق مية تحت. والملك اللي بناها حكم 18 سنة بس، وبعد موته المدينة بقت دير.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sigiriya",
+        "name": "Wikipedia — Sigiriya",
+        "what": "صخرة جرانيت 180 مترًا وإنسلبرج من سدادة ماجما؛ رواية كولافامسا عن الغابة والعواصف واختيار الملك كاسيابا (477-495)؛ القصر فوق القمة والجداريات وبوابة الأسد؛ التخلي بعد موت الملك والاستخدام كدير بوذي حتى القرن الرابع عشر؛ حدائق المياه والقنوات؛ اليونسكو 1982 وأحد أفضل أمثلة التخطيط الحضري القديم."
+      }
+    ]
+  },
+  {
+    "id": "392fef02-f5a5-487b-a3f0-5a8cdc670490",
+    "slug": "machu-picchu-terraces-drainage",
+    "date": "2026-12-17T21:16:30.695441+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/machu-picchu-terraces-drainage/machu-picchu-terraces-drainage-cover.jpg",
+    "coverCaption": "مباني ماتشو بيتشو الحجرية وقمة الجبل وراها.",
+    "coverCredit": "الصورة: Draceane، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ماتشو بيتشو»: المدينة اللي أهم حاجة فيها هي المصارف مش الحجر",
+    "deck": "750 واحد عاشوا على سلسلة جبلية، وأهم مهندس في المكان هو اللي عمل الصرف. والانهيارات الأرضية حصلت أثناء البناء نفسه.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+        "name": "Wikipedia — Machu Picchu",
+        "what": "البناء نحو 1450-1470 والتقدير الكربوني 1420-1530 (26 قياسًا، دراسة 2021)؛ ضيعة ملكية لباتشاكوتي ونحو 750 ساكنًا وتقليل العمال في الشتاء؛ الهجران نحو 1532-1565 والجدري؛ الحجر الجاف ومعبد الشمس ومعبد الشبابيك الثلاثة وإنتي واتانا؛ المصاطب لحماية المنحدر من التعرية والانهيار وزراعة الذرة والبطاطس؛ انهيارات أثناء البناء؛ ليثاراغا 1902 وبينغهام 1911؛ الاسم الأصلي المحتمل واينا بيتشو؛ محمية 1981 ويونسكو 1983 وعجائب الدنيا 2007 وأكثر من 1.5 مليون زائر سنويًا."
+      }
+    ]
+  },
+  {
+    "id": "084335c1-cd6b-4a52-80fa-1e66e2ddbe70",
+    "slug": "pantheon-rome-concrete-dome",
+    "date": "2026-12-17T21:16:01.152873+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/pantheon-rome-concrete-dome/pantheon-rome-concrete-dome-cover.jpg",
+    "coverCaption": "قبة البانثيون من ورا، والطوب والخرسانة عريانين.",
+    "coverCredit": "الصورة: Nhartmannphotos، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«البانثيون»: قبة 43 متر من خرسانة من غير حديد، واقفة من 1900 سنة",
+    "deck": "نفس القُطر ونفس الارتفاع: 43 متر. وأكبر قبة خرسانة غير مسلّحة في العالم لحد النهارده، والسبب الحقيقي في بقائها مش الهندسة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+        "name": "Wikipedia — Pantheon, Rome",
+        "what": "إتمام المبنى في عهد هادريان والتكريس نحو 126 م وإعادة استخدام نقش أغريبا؛ القبة الخرسانية غير المسلحة أكبر في العالم؛ تساوي القطر والارتفاع 43 مترًا؛ البورتيكو بأعمدة الجرانيت والدهليز؛ الفتحة كمصدر الضوء الوحيد؛ الاستخدام المستمر ككنيسة من القرن السابع ومقبرة فيكتور إيمانويل الثاني ورافائيل؛ الخلاف حول الاسم وتفسير كاسيوس ديو؛ أثره كنموذج للعمارة الكلاسيكية الجديدة."
+      }
+    ]
+  },
+  {
+    "id": "05cc9f1a-03ad-4ba9-9ec2-ded117b10397",
+    "slug": "petra-water-system-nabataean",
+    "date": "2026-12-17T20:47:47.735687+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/petra-water-system-nabataean/petra-water-system-nabataean-cover.jpg",
+    "coverCaption": "الخزنة بالليل والجمهور قدامها.",
+    "coverCredit": "الصورة: Qais E. Tweissi، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«البتراء»: المدينة اللي بنوها بالميّة قبل ما ينحتوها بالحجر",
+    "deck": "20 ألف نفس في الصحرا، وأكتر من مليون زاير في السنة. واللي خلّى المدينة تعيش مش الواجهات، ده نظام قنوات وصهاريج، والزلزال اللي كسّره سنة 363 هو اللي قتلها.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Petra",
+        "name": "Wikipedia — Petra",
+        "what": "السكن من 7000 ق.م واستقرار الأنباط في القرن الرابع ق.م والعاصمة في القرن الثاني ق.م؛ الاسم النبطي راقمو؛ نظام قنوات وصهاريج وخزانات لجمع المياه؛ الخزنة كضريح محتمل للحارث الرابع في القرن الأول الميلادي وسكان بنحو 20 ألفًا؛ الضم الروماني 106 والتراجع مع طرق التجارة البحرية؛ زلزال 363 وتعطيل نظام المياه؛ الكنيسة البيزنطية و140 بردية من الخمسينيات والستينيات من القرن السادس؛ بوركهارت 1812؛ اليونسكو 1985 وقرب مليون زائر سنويًا."
+      }
+    ]
+  },
+  {
+    "id": "c4b5557d-b904-4a94-b5dd-094817b0002d",
+    "slug": "hagia-sophia-pendentive-dome",
+    "date": "2026-12-17T20:46:54.205514+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/hagia-sophia-pendentive-dome/hagia-sophia-pendentive-dome-cover.jpg",
+    "coverCaption": "آيا صوفيا من برّه، والقبة والمآذن، والسقالات على الجانب.",
+    "coverCredit": "الصورة: Sergey A.، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«آيا صوفيا»: أول قبة معلّقة على أربع نقاط، و55 متر من غير سقالة تحت",
+    "deck": "اتبنيت في خمس سنين بين 532 و537، وأكبر فراغ داخلي في العالم وقتها. ومعماريها ما كانوش معماريين: واحد عالم رياضيات والتاني مهندس.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+        "name": "Wikipedia — Hagia Sophia",
+        "what": "البناء 532-537 في عهد جستنيان بتصميم أنثيميوس من تراليس وإيزيدور من ميليتوس؛ إعادة البناء بعد شغب نيكا؛ أكثر من عشرة آلاف عامل؛ أكبر فراغ داخلي في العالم وأكبر كنيسة أكثر من 500 سنة حتى كلوني؛ أول استخدام كامل للقبة على المثلثات الكروية؛ الارتفاع 55 مترًا؛ الرخام الخارجي والبلاستر الملون في ترميمات فوساتي؛ الرخام الملون والفسيفساء الذهبية داخليًا؛ كاتدرائية 360-1453 وجامع 1453 ومتحف 1935 وجامع 2020 والانتقادات؛ اليونسكو 1985."
+      }
+    ]
+  },
+  {
+    "id": "5ebec6b0-8c51-484b-a89a-7fa6c3ae0f99",
+    "slug": "persepolis-fire-preserved-archive",
+    "date": "2026-12-17T20:21:08.712036+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/persepolis-fire-preserved-archive/persepolis-fire-preserved-archive-cover.jpg",
+    "coverCaption": "بوابة الأمم في برسيبوليس، والأعمدة واللاماسو.",
+    "coverCredit": "الصورة: Morteza Aminoroayayi، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برسيبوليس»: النار اللي حرقت القصر هي اللي حفظت أرشيفه",
+    "deck": "تراس 125 ألف متر مربع من الحجر الجيري، اتبنى من 515 قبل الميلاد، واتحرق سنة 330. وفي الحريق نفسه حكاية معاكسة: اللي ولّع المبنى هو اللي خلّد وثايقه.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Persepolis",
+        "name": "Wikipedia — Persepolis",
+        "what": "أقدم الآثار 515 ق.م؛ العاصمة الاحتفالية الأخمينية؛ تراس 125,000 م² محفور جزئيًا من الجبل ومواد حجر جيري وطوب لبن وأرز؛ داريوس الأول والأبادانا وقاعة المجلس والخزانة وإتمامها في عهد خشايارشا؛ الاستخدام الموسمي والنوروز؛ سقوطها على يد اسكندر 330 ق.م وكمين أريوبرزانز 31 يومًا؛ بداية الحريق من قصر هديش ونظريات الانتقام وتايس؛ أردا فيراز وبيروني عن الأرشيف المحروق؛ حفظ أرشيف التحصينات بسبب انهيار السور الشمالي واكتشافه بواسطة معهد الشرق؛ فك المسمارية من النقوش ثلاثية اللغة؛ نقش 311 م «سد ستون»؛ اليونسكو 1979."
+      }
+    ]
+  },
+  {
+    "id": "92ff57b0-4c32-4ad8-a007-0a7b82a341e7",
+    "slug": "krak-des-chevaliers-concentric-castle",
+    "date": "2026-12-17T20:17:30.180138+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/krak-des-chevaliers-concentric-castle/krak-des-chevaliers-concentric-castle-cover.jpg",
+    "coverCaption": "قلعة الحصن من الغرب على تلة ارتفاعها 650 مترًا.",
+    "coverCredit": "الصورة: Gerhard Haubold، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة الحصن»: ألفا فارس وسورين، وسقطت برسالة مزوّرة",
+    "deck": "أول قلعة 1031، والتانية 1142-1170، وأول قلعة متحدة المركز في الشرق. سقطت سنة 1271 بعد حصار 36 يوم، والسبب رسالة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Krak_des_Chevaliers",
+        "name": "Wikipedia — Krak des Chevaliers",
+        "what": "القلعة الأولى 1031 على يد شبل الدولة نصر بحامية كردية (حصن الأكراد)؛ وهبها ريموند الثاني للإسبتارية 1142 والبناء الجديد حتى 1170؛ زلزال 1170 وتدمير الكنيسة؛ المرحلة الثانية في القرن 13 والسور الخارجي والقلعة المتحدة المركز؛ حامية نحو 2000 والجزية؛ التلة 650 مترًا وفجوة حمص؛ سقوط 1271 بعد حصار 36 يومًا والرسالة المزوّرة؛ مستوطنة داخل القلعة ونقل 500 ساكن في 1933 والترميم الفرنسي؛ الاستقلال 1946؛ اليونسكو 2006 مع قلعة صلاح الدين؛ أضرار الحرب السورية واستعادة 2014 والتقارير السنوية."
+      }
+    ]
+  },
+  {
+    "id": "e8afc0bd-33e3-4a97-88b1-e159a9c5e274",
+    "slug": "great-mosque-samarra-malwiya",
+    "date": "2026-12-17T20:16:58.444464+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/great-mosque-samarra-malwiya/great-mosque-samarra-malwiya-cover.jpg",
+    "coverCaption": "الملوية وسور جامع سامراء.",
+    "coverCredit": "الصورة: David Stanley from Nanaimo, Canada، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جامع سامراء»: أكبر مسجد في العالم وقتها، ومنارته الملوية لسه بترتفع 52 متر",
+    "deck": "اتبنى بين 848 و851، ومساحته 165,886 متر مربع، وبيشيل 60 ألف مصلٍّ. واللي فضل منه حيطة ومنارة، والمنارة اتقصّ راسها سنة 2005.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Samarra",
+        "name": "Wikipedia — Great Mosque of Samarra",
+        "what": "الأمر سنة 848 والإتمام 851 على يد المتوكل وأكبر مسجد في العالم وقتها؛ 165,886 مترًا مربعًا للسور الخارجي والسعة أكثر من 60 ألف مصلٍّ و37,440 مترًا مربعًا للحوش الداخلي و66,468 مع الأروقة؛ المنارة 52 مترًا ارتفاعًا و33 مترًا عرضًا بسلم لولبي؛ 44 برجًا نصف دائري و28 شباكًا و16 بابًا و464 عمودًا وسقف 11 مترًا؛ الرخام المستورد والفنانون من كل الدولة؛ الفسقية «كأس فرعون»؛ الألواح الزجاجية؛ 258-294 مليون درهم لمشاريع المتوكل؛ مقتل المتوكل 861 والحرب الأهلية 865-866؛ بقاء السور والمنارة فقط؛ ترميم 1956 و6 درجات متبقية؛ انفجار 2005 واستخدام البرج موقع قناصة؛ مشروع 2015 واليونسكو 2007 وقائمة الخطر."
+      }
+    ]
+  },
+  {
+    "id": "9bc4c7e0-bee9-49a6-b05e-96cffbd5b9ae",
+    "slug": "teotihuacan-city-without-kings",
+    "date": "2026-12-17T19:49:28.416379+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/teotihuacan-city-without-kings/teotihuacan-city-without-kings-cover.jpg",
+    "coverCaption": "طريق الموتى وهرم الشمس في تيوتيهواكان.",
+    "coverCredit": "الصورة: Ralf Roletschek، رخصة GFDL 1.2، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تيوتيهواكان»: مدينة 100 ألف نفس، ومفيش فيها صورة ملك واحد",
+    "deck": "أكبر مدينة في الأمريكتين في وقتها، 21 كيلومتر مربع، وشقق عائلية لكل الطبقات. والغريب إن فنّها مفيهوش لا ملك ولا كتابة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Teotihuacan",
+        "name": "Wikipedia — Teotihuacan",
+        "what": "التأسيس نحو 100 ق.م وأهرامات تحت الإنشاء حتى 250 م وهرم الشمس قبل 100 م؛ أكبر مدينة في الأمريكتين وسكان بنحو 100 ألف (وتقديرات أعلى) و21 كم² و2000 مبنى في 18 كم²؛ المجمعات السكنية متعددة الأسر و5-10 أفراد للوحدة والطبقات الثلاث؛ غياب الكتابة وصور الحكام؛ الأوبسيديان والتجارة؛ ثوران شيتلي وتدمير كويكويلكو نحو 100 ق.م؛ حريق القرن السابع المحدود بمباني النخبة وتكسير تماثيل تشالا وغياب آثار الغزو؛ الهجران 750 م؛ اليونسكو 1987 و83 كم² و1,313,321 زائرًا في 2024."
+      }
+    ]
+  },
+  {
+    "id": "9547c398-57d8-4eaf-808c-fd7a6d4af97b",
+    "slug": "bagan-restoration-cost-unesco",
+    "date": "2026-12-17T19:47:10.919878+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bagan-restoration-cost-unesco/bagan-restoration-cost-unesco-cover.jpg",
+    "coverCaption": "معابد باغان وقت الغروب على ضفة الإيراوادي.",
+    "coverCredit": "الصورة: Vyacheslav Argenberg، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«باغان»: 10 آلاف معبد، وترميم واحد ضيّع 24 سنة من اليونسكو",
+    "deck": "من 1044 لـ1287 بُنيت في السهل أكتر من 10 آلاف معبد، وفضل منهم 2,229. والترميم في التسعينيات هو اللي أخّر تسجيل الموقع العالمي لحد 2019.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bagan",
+        "name": "Wikipedia — Bagan",
+        "what": "أكثر من 10 آلاف أثر بين القرنين 11 و13 (نحو 1000 ستوبا و10 آلاف معبد صغير و3000 دير) في 104 كم²؛ العاصمة 1044-1287 وقمة البناء 1150-1200؛ اقتصاد البناء والحرف؛ انهيار 1287 والغزوات المغولية 1277-1301 ونهاية العاصمة ديسمبر 1297؛ ترميمات الكونباونج 1752-1885؛ أكثر من 400 زلزال 1904-1975 وزلزال 8 يوليو 1975 وبوبايا؛ ترميمات التسعينيات والانتقادات والجولف والطريق وبرج 61 مترًا؛ اليونسكو 6 يوليو 2019 بعد 24 سنة وتعهد نقل الفنادق؛ زلزال 24 أغسطس 2016 وحوالي 400 معبد و33 معبدًا مغلقًا؛ 2,229 معبدًا باقيًا."
+      }
+    ]
+  },
+  {
+    "id": "1ee41aeb-2731-469b-9c1f-b1440ac8069c",
+    "slug": "hegra-madain-salih-nabataean-tombs",
+    "date": "2026-12-17T19:45:20.48924+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/hegra-madain-salih-nabataean-tombs/hegra-madain-salih-nabataean-tombs-cover.jpg",
+    "coverCaption": "قصر الفريد في الحِجر (مدائن صالح)، مقبرة منحوتة وحدها في الصحراء.",
+    "coverCredit": "الصورة: Ahmad AlHasanat، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«الحِجر»: 131 مقبرة منحوتة في الصخر، وعاشت لأن محدش سكنها",
+    "deck": "تاني أكبر مدينة نبطية بعد البتراء، و131 مقبرة ملكية في الحجر الرملي، وأول موقع سعودي يدخل اليونسكو سنة 2008. وسرّ حفظها إنها فضلت فاضية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hegra",
+        "name": "Wikipedia — Hegra (Mada'in Salih)",
+        "what": "131 مقبرة ملكية منحوتة وأكثر من 110 بحالة جيدة؛ اليونسكو 2008 وأول موقع سعودي؛ ثاني أكبر مدينة نبطية وأقصى الجنوب؛ الحارث الرابع (9 ق.م–40 م)؛ المطر أقل من 50 ملم والآبار العميقة والمية الجوفية أقل من 10 أمتار والمحاصيل؛ الحجر الرملي الباليوزوي والتعرية وتبلور الملح؛ ضم روما 106 م والفيلق الثالث كيرينايكي ونقش 175-177 م وcivitas Hegrenorum وأكثر من 30 نقشًا؛ تحوّل طريق التجارة للبحر الأحمر والتصحر؛ حكاية ثمود في القرآن وسمعة المكان الملعون وتطوير السياحة."
+      }
+    ]
+  },
+  {
+    "id": "4a52159d-140e-4dfc-a50b-f8ce06a236b6",
+    "slug": "chan-chan-adobe-city-rain",
+    "date": "2026-12-17T19:23:32.761091+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/chan-chan-adobe-city-rain/chan-chan-adobe-city-rain-cover.jpg",
+    "coverCaption": "سور من الطوب اللبن في تشان تشان، والصحراء حواليه.",
+    "coverCredit": "الصورة: PsamatheM، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تشان تشان»: أكبر مدينة طوب لبن في الأمريكتين، والمطر هو اللي بيهدّها",
+    "deck": "20 كيلومتر مربع، وعشرة قصور ملكية، و40 لـ60 ألف نفس، وسور ارتفاعه 12 متر. واليونسكو سجّلتها وحطّتها على قائمة الخطر في نفس اليوم.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan",
+        "name": "Wikipedia — Chan Chan",
+        "what": "20 كيلومترًا مربعًا وأكبر مدينة طوب لبن في الأمريكتين؛ البناء نحو 850 وعاصمة تشيمور 900-1470 وسكان 40-60 ألفًا؛ عشرة قصور مسوّرة وأربعة مرمّمة وتشودي المفتوح للزوار؛ السور حتى 12 مترًا والسمك 5 أمتار عند القاعدة ومتر عند القمة لمواجهة الزلازل؛ نقوش الأسماك والتيارين؛ غزو الإنكا 1470 ونظام الميتمة وتروخيو 1535 والنهب و80 ألف بيزو من قبر واحد؛ اليونسكو 28 نوفمبر 1986 وقائمة الخطر؛ المظلات وشبكات الصرف؛ المخطط الشامل 1998؛ 46 نقطة ضرر حرج وتمويل لا ليبرتاد؛ مقبرة 2026 في أوتز أن بأكثر من 30 فردًا."
+      }
+    ]
+  },
+  {
+    "id": "9b80e21a-39fa-4903-b420-eed4e2503782",
+    "slug": "angkor-wat-water-temple",
+    "date": "2026-12-17T19:18:17.827601+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/angkor-wat-water-temple/angkor-wat-water-temple-cover.jpg",
+    "coverCaption": "أبراج أنغكور وات وانعكاسها في مية البركة الشمالية وقت الصبح.",
+    "coverCredit": "الصورة: Jakub Hałun، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أنغكور وات»: معبد كان بيخزّن مية الموسم، وبقى شغال من 900 سنة",
+    "deck": "من 1113 لـ1150، وخندق عرضه 190 متر وطوله أكتر من 5 كيلومتر، وسور 1,024×802 متر، وخمسة أبراج على شكل زهرة لوتس. ومليونين ونص زاير كل سنة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat",
+        "name": "Wikipedia — Angkor Wat",
+        "what": "البناء بين 1113 و1150 (البداية 1122 والانتهاء 1150) في عهد سوريافارمان الثاني؛ 162.6 هكتار وأكبر مجمع ديني في العالم؛ الأبراج الخمسة وجبل ميرو والتوجه الغربي والنقش العكسي؛ السور 1,024×802 متر بارتفاع 4.5 متر والخندق بعرض 190 مترًا ومحيط يتجاوز 5 كيلومترات وتخزين المياه بين الموسمين؛ شبكة البلوكات السكنية والبرك؛ اكتشافات جامعة سيدني 2015؛ التحول للبوذية وعدم هجره بالكامل ونقوش 1632 وحجاج يابانيون؛ وصف دا مادالينا 1586؛ هيئة 1908 والخمير الحمر 1975 والسرقة؛ ترميم المسح الهندي 1986-1992 والانتقادات؛ مشروع GACP و20% من النقوش؛ اليونسكو 1992 وقائمة الخطر حتى 2004 وأسبارا 1995 وقانون 1996 و2.5 مليون زائر."
+      }
+    ]
+  },
+  {
+    "id": "a3549109-d679-4b31-aaf5-9051d21e8f6c",
+    "slug": "mohenjo-daro-brick-city-conservation",
+    "date": "2026-12-17T19:14:46.05192+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/mohenjo-daro-brick-city-conservation/mohenjo-daro-brick-city-conservation-cover.jpg",
+    "coverCaption": "تل القلعة في موهينجو دارو والستوبا البوذية فوقه.",
+    "coverCredit": "الصورة: Saqib Qayyum، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«موهينجو دارو»: مدينة من الطوب الحرق، والحفر فيها ممنوع من 1965 عشان تنقذ",
+    "deck": "2500 سنة قبل الميلاد، و300 هكتار، وأكتر من 700 بير، وحمام عام طوله 12 متر. وأول موقع في جنوب آسيا يدخل اليونسكو، ووقف على الصيانة أكتر من الحفر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+        "name": "Wikipedia — Mohenjo-daro",
+        "what": "البناء نحو 2500 ق.م والهجران نحو 1700 ق.م؛ 300 هكتار وتقدير سكان بنحو 40 ألفًا؛ القلعة (تل طوب لبن نحو 12 مترًا) والمدينة السفلى؛ أكثر من 700 بئر وبئر لكل ثلاثة بيوت والمصارف المغطاة؛ الحمام الكبير 12×7×2.4 متر ومبطن بالبيتومين؛ نظرية الفيضانات المتكررة والمنصات المرتفعة؛ بانيرجي 1919-1920 وحفريات ديكشيت ومارشال وماكاي ووولر وديلز؛ منع الحفر بعد 1965؛ اليونسكو 1980 واتفاق باريس والمساهمات؛ توقف الحفاظ في ديسمبر 1996 واستئنافه 1997 وخطة العشرين سنة بـ10 ملايين دولار ونقل المسؤولية لإقليم السند 2011؛ المسطرة العاجية بوحدة 34 مم ودقة 0.13 مم؛ تقسيم 12 ألف قطعة بين الهند وباكستان."
+      }
+    ]
+  },
+  {
+    "id": "da92604c-2f62-4ce6-98e4-72cc56f0faab",
+    "slug": "borobudur-temple-dismantled-restored",
+    "date": "2026-12-17T18:54:04.617934+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/borobudur-temple-dismantled-restored/borobudur-temple-dismantled-restored-cover.jpg",
+    "coverCaption": "ستوبات بوروبودور المثقّبة وقت الفجر، وجبل ميرابي في الخلفية.",
+    "coverCredit": "الصورة: CEphoto, Uwe Aranas، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بوروبودور»: جبل من الحجر اتفكّ حجر حجر مرتين عشان ينقذوه",
+    "deck": "تسع منصات، و2,672 لوح نحت، و504 تمثال بوذا. وقف أكتر من ألف سنة في الغابة، وفي 1975 اتفك أكتر من مليون حجر واترقّم ورجع تاني مكانه.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Borobudur",
+        "name": "Wikipedia — Borobudur",
+        "what": "تسع منصات (ستة مربعة وثلاثة دائرية) و2,672 لوح نحت و504 تماثيل بوذا و72 بوذا داخل ستوبات مثقّبة و1,460 لوحًا سرديًا؛ أسرة سايلندرا ومراحل البناء الخمس من نحو 780 إلى 833؛ غياب أي سجل عن البناء أو الغرض؛ الهجران وانتقال العاصمة 928-1006 وذكر المبنى نحو 1365؛ رافلز وكورنيليوس و200 رجل في 1814؛ القاعدة المخفية 1885 وقطع شولالونغكورن 1896؛ ترميم فان إرب 1907-1911 والخرسانة القلوية ومشكلة الصرف؛ حملة 1968 ومخطط 1973 وترميم 1975-1982 (أكثر من مليون حجر، 600 شخص، 6.9 مليون دولار)؛ إدراج اليونسكو 1991؛ رماد ميرابي 2010 و55 ألف حجر."
+      }
+    ]
+  },
+  {
+    "id": "e104cb14-da8d-4d1d-8b7a-e113707bc703",
+    "slug": "florence-duomo-brunelleschi-dome",
+    "date": "2026-12-17T18:49:07.569791+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/florence-duomo-brunelleschi-dome/florence-duomo-brunelleschi-dome-cover.jpg",
+    "coverCaption": "قبة سانتا ماريا ديل فيوري في فلورنسا.",
+    "coverCredit": "الصورة: Kevin Poh، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قبة فلورنسا»: بنوها من غير سقالة، واللي صمّمها كان صايغ ذهب",
+    "deck": "المسابقة 1418، وقطر 44 مترًا، وأربع سلاسل حجرية جوه القبة، وأكتر من أربعة ملايين طوبة. والكاتدرائية اتقدست سنة 1436 قبل ما حد يعرف إزاي القبة هتقف.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+        "name": "Wikipedia — Florence Cathedral (Santa Maria del Fiore)",
+        "what": "بداية البناء 1296 بتصميم أرنولفو دي كامبيو والتقديس في 25 مارس 1436؛ مسابقة 19 أغسطس 1418 بين غيبرتي وبرونليسكي؛ القطر 44 مترًا والارتفاع 52 مترًا فوق الأرضية و114.5 مترًا بالقبة والفانوس؛ القشرتين والسلاسل الحجرية بقطر 43 سم والمسح المغناطيسي في السبعينيات؛ ترتيب الطوب عظمة السمكة؛ 37 ألف طن و4 ملايين طوبة وآلات الرفع؛ الفانوس وميكيلوتزو 1461 وكرة فيروكيو 1469؛ تقارير الشقوق 1639 و1694 و1695 ومسح 1984."
+      }
+    ]
+  },
+  {
+    "id": "f38b11d6-57ac-4adf-8bc7-e6d11fb17887",
+    "slug": "casa-da-musica-porto-koolhaas",
+    "date": "2026-12-17T18:17:55.010037+00:00",
+    "category": "openings",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/casa-da-musica-porto-koolhaas/casa-da-musica-porto-koolhaas-cover.jpg",
+    "coverCaption": "كازا دا ميوزيكا في بورتو.",
+    "coverCredit": "الصورة: John Samuel، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كازا دا ميوزيكا»: علبة بيضا في بورتو، وأول مبنى في البرتغال اتبنى للمزيكا بس",
+    "deck": "اتفتح في 15 أبريل 2005 بتصميم ريم كولهاس، عشان سنة بورتو عاصمة الثقافة الأوروبية 2001. والمشروع بدأ بمسابقة دولية سنة 1999 على أرض محطة ترام قديمة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Casa_da_M%C3%BAsica",
+        "name": "ويكيبيديا الإنجليزية — Casa da Música",
+        "what": "قاعة الحفلات في بورتو وتصميم ريم كولهاس وافتتاحها في 15 أبريل 2005؛ إعلان وزارة الثقافة في 1 سبتمبر 1998 في إطار بورتو عاصمة الثقافة الأوروبية 2001؛ المسابقة الدولية 1999 وفوز OMA؛ موقع محطة الترام القديمة عند دوّار بوافيستا وحجر الأساس 1999؛ أول مبنى في البرتغال مخصص للمزيكا؛ فريق المشروع: AFA Arup وأفاسوسيادوس وDucks scéno والصوتيات رينز فان لوكسمبورغ والداخل إنسايد أوتسايد (بيترا بلايس)؛ والأسطح الـ13 من 22×15 إلى 65×8 متر بنقشة خشب مذهّبة في القاعة الكبيرة."
+      }
+    ]
+  },
+  {
+    "id": "8710f3ed-73ba-4cd6-b17a-2bb283b05a8a",
+    "slug": "erbil-citadel-tell-unesco",
+    "date": "2026-12-17T17:45:51.65634+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/erbil-citadel-tell-unesco/erbil-citadel-tell-unesco-cover.jpg",
+    "coverCaption": "قلعة أربيل في إقليم كردستان العراق.",
+    "coverCredit": "الصورة: جيهان شيركو، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة أربيل»: تل مسكون من خمسة آلاف سنة، ومدينة كاملة فوق تلة ارتفاعها 32 مترًا",
+    "deck": "دخلت قائمة اليونسكو في 21 يونيو 2014. أقدم دليل على السكن بيرجع للألف الخامسة قبل الميلاد، وأول ذكر في المصادر التاريخية في ألواح إيبلا حوالي 2000 قبل الميلاد.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Citadel_of_Erbil",
+        "name": "ويكيبيديا الإنجليزية — Citadel of Erbil",
+        "what": "القلعة كتل مسكون ومركز تاريخي لمدينة أربيل في إقليم كردستان العراق؛ إدراجها في قائمة التراث العالمي 21 يونيو 2014؛ أقدم دليل على السكن من الألف الخامسة قبل الميلاد وأول ذكر في ألواح إيبلا حوالي 2000 قبل الميلاد؛ أهميتها في العصر الآشوري الحديث وكونها مركزًا مسيحيًا في العهد الساساني والعباسي؛ تراجعها بعد سيطرة المغول 1258؛ تغيّر البنية العمرانية في القرن العشرين وتهدّم بيوت ومبانٍ عامة؛ مساحة المباني البيضاوية 430×340 مترًا (102,000 م²) وارتفاع التل بين 25 و32 مترًا؛ وبقاء جامع ملا أفندي كهيكل ديني وحيد."
+      }
+    ]
+  },
+  {
+    "id": "8551b9f6-fc8c-44a7-85c4-f44c1051d595",
+    "slug": "marina-bay-sands-singapore-safdie",
+    "date": "2026-12-17T17:43:23.062781+00:00",
+    "category": "openings",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/marina-bay-sands-singapore-safdie/marina-bay-sands-singapore-safdie-cover.jpg",
+    "coverCaption": "مارينا باي ساندز في سنغافورة.",
+    "coverCredit": "الصورة: Basile Morin، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مارينا باي ساندز»: تلات أبراج وحمّام سباحة معلّق في الهوا، وسعر 8 مليار دولار سنغافوري",
+    "deck": "اتفتح 2010، وكان وقتها أغلى عقار كازينو مستقل في العالم. التصميم لموشيه صفدي، والسكاي بارك 340 مترًا بيربط الأبراج التلاتة فوق الشارع.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Marina_Bay_Sands",
+        "name": "ويكيبيديا الإنجليزية — Marina Bay Sands",
+        "what": "الافتتاح 2010 والتكلفة 8 مليار دولار سنغافوري (6.88 مليار دولار) وأغلى عقار كازينو مستقل؛ الفندق 1,850 غرفة ومركز المؤتمرات 120,000 م² والمول 74,000 م² والمتحف والمسرح بسعة 2,183 والكازينو بـ500 طاولة و3,000 ماكينة؛ أول متجر آبل عائم وأول ميزون لويس فيتون على جزيرة؛ السكاي بارك بطول 340 مترًا وسعة 3,902 وحمّام سباحة 150 مترًا على أكبر منصة كابولية عامة وببروز 66.5 مترًا؛ مساحة 20 هكتارًا وتصميم موشيه صفدي والمقاول سانج يونغ والملكية للاس فيغاس ساندز؛ وتأخير الافتتاح من 2009 بسبب التكاليف ونقص العمالة وأزمة 2008."
+      }
+    ]
+  },
+  {
+    "id": "98e24e4f-bfda-472a-8507-d0d63afa4db3",
+    "slug": "lalibela-rock-hewn-churches",
+    "date": "2026-12-17T17:17:23.619171+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/lalibela-rock-hewn-churches/lalibela-rock-hewn-churches-cover.jpg",
+    "coverCaption": "كنيسة القديس جرجس في لاليبيلا عند الغروب.",
+    "coverCredit": "الصورة: Thomas Fuhrmann، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«لاليبيلا»: إحداشر كنيسة محفورة في الصخر، عشان تبقى القدس التانية",
+    "deck": "المشروع اتبنى في عهد الملك جبره مسكل لاليبيلا من أسرة زاغوي، وخد 24 سنة. والموقع لسه بيستخدم للصلاة، ودخل اليونسكو سنة 1978.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela",
+        "name": "ويكيبيديا الإنجليزية — Rock-Hewn Churches, Lalibela",
+        "what": "الكنائس الإحدى عشرة المونوليث في المرتفعات الإثيوبية الغربية، وتسميتها بعد الملك جبره مسكل لاليبيلا من أسرة زاغوي (أواخر القرن 12 وأوائل 13) وأمره بالمشروع لإعادة خلق القدس؛ واستمرار استخدام الموقع في كنيسة التوحيد الإثيوبية الأرثوذكسية ومكانته كموقع حج؛ ومدة البناء 24 سنة؛ والتقليد المحلي عن تأسيس رُوها 1137 بأسرة زاغوي والحكاية عن الجولة في القدس؛ والراجح أن الشكل الحالي نتج عن مراحل متعددة؛ وإدراج اليونسكو 1978؛ والارتفاع نحو 2,480 مترًا."
+      }
+    ]
+  },
+  {
+    "id": "039c950b-a585-4c60-ac14-b48a42cee902",
+    "slug": "shali-siwa-kershif-fortress",
+    "date": "2026-12-17T17:14:30.022105+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/shali-siwa-kershif-fortress/shali-siwa-kershif-fortress-cover.jpg",
+    "coverCaption": "أطلال شالي في واحة سيوة.",
+    "coverCredit": "الصورة: Sara Nabih، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«شالي» في سيوة: مدينة من الملح والطين، هدّها مطر تلات أيام سنة 1926",
+    "deck": "الاسم شالي غادي، يعني «المدينة البعيدة». اتبنت على صخرة طبيعية بالكرشيف وسعف النخل، وفضلت مسكونة قرون، وبعدها اتسابت في تلات أيام.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
+        "name": "ويكيبيديا الإنجليزية — Siwa Oasis",
+        "what": "قلعة سيوة القديمة «شالي غادي» ومعنى الاسم، وبناؤها على صخرة طبيعية بالكرشيف (ملح وطوب لبن) وسعف النخل؛ وتأثرها بمطر غزير ثلاثة أيام في 1926 وتركها والانتقال لبيوت غير مسلحة في السهل ثم لمبانٍ أسمنتية؛ وترميم مبنى واحد فقط (جامع) واستخدامه؛ وارتفاعها خمسة أدوار وإضاءتها ليلًا، وطريق الوصول من الجنوب الغربي، والشقوق في الأرض والمباني؛ وضم سيوة لمحمد علي 1820 واضطراب الحكم المصري بعدها؛ وصور هيرمان بورشهارت لعمارة سيوة في ربيع 1893 المحفوظة في المتحف الإثنولوجي ببرلين."
+      }
+    ]
+  },
+  {
+    "id": "97ef9ea3-6b4b-4e3a-8be8-bbade704dfe3",
+    "slug": "pompeys-pillar-alexandria-serapeum",
+    "date": "2026-12-17T16:51:08.836641+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/pompeys-pillar-alexandria-serapeum/pompeys-pillar-alexandria-serapeum-cover.jpg",
+    "coverCaption": "عمود السواري في الإسكندرية.",
+    "coverCredit": "الصورة: Hatem Moushir، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«عمود السواري»: اسمه غلط، وصاحبه مش بومبي، وهو آخر حاجة واقفة في مكانها في الإسكندرية",
+    "deck": "اتعمل تكريمًا للإمبراطور دقلديانوس بين 298 و302 ميلادي، وكان شايل تمثال بورفيري ضخم ليه. والاسم اللي إحنا بنقوله جاي من قراءة غلط لنقش يوناني.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pompey%27s_Pillar_(column)",
+        "name": "ويكيبيديا الإنجليزية — Pompey's Pillar (column)",
+        "what": "العمود كعمود روماني احتفالي في الإسكندرية أُقيم تكريمًا لدقلديانوس بين 298 و302 ميلادي وحمل تمثالًا بورفيريًا ضخمًا للإمبراطور؛ وموقعه شرق حرم السرابيوم؛ وكونه الأثر القديم الوحيد في الإسكندرية الباقي في مكانه الأصلي؛ وأصل الاسم من قراءة خاطئة للنقش اليوناني (ΠΟΥΠΛΙΟΣ بدل ΠΟΜΠΗΙΟΣ) وتفسيرات الاسم المحلي «عمود السواري»؛ وحملة دقلديانوس في مصر 297 ومقتل أوريليوس أخيليوس 298 وعودته 302 وتموين الغلال؛ ولقب «بوليوخوس» حامي المدينة في نص الإهداء."
+      }
+    ]
+  },
+  {
+    "id": "086ec335-92cb-4ef1-b5f7-c3d0116b33ab",
+    "slug": "great-mosque-djenne-adobe",
+    "date": "2026-12-17T16:46:58.964828+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/great-mosque-djenne-adobe/great-mosque-djenne-adobe-cover.jpg",
+    "coverCaption": "جامع جِنِّي في مالي.",
+    "coverCredit": "الصورة: Ruud Zwart، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جامع جِنِّي»: أكبر مبنى طوب لبن في العالم، وبيتجدّد بإيد أهل البلد كل سنة",
+    "deck": "أول جامع على الموقع من حوالي القرن التلاتاشر، والمبنى الحالي من 1907. ودخل قائمة اليونسكو سنة 1988 مع مدن جِنِّي القديمة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+        "name": "ويكيبيديا الإنجليزية — Great Mosque of Djenné",
+        "what": "الجامع كأكبر مبنى طوب لبن في العالم في الطراز السوداني-الساحلي، وموقعه على سهل فيضان نهر باني، وأول جامع في القرن الثالث عشر والمبنى الحالي من 1907، وإدراج اليونسكو 1988 مع مدن جِنِّي القديمة؛ وتواريخ البناء المقترحة بين 1200 و1330 ورواية «تاريخ السودان» لعبد السعدي عن السلطان كونبورو وخلفائه، وتفسير لابيل بروسين لتبدّل المباني؛ ودور الصيانة السنوية في بقاء المبنى."
+      }
+    ]
+  },
+  {
+    "id": "8e824332-a574-446c-b5f4-648d0147f54e",
+    "slug": "neues-museum-berlin-stuler-chipperfield",
+    "date": "2026-12-17T16:44:16.898023+00:00",
+    "category": "openings",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/neues-museum-berlin-stuler-chipperfield/neues-museum-berlin-stuler-chipperfield-cover.jpg",
+    "coverCaption": "المتحف الجديد في جزيرة المتاحف ببرلين.",
+    "coverCredit": "الصورة: Joyofmuseums، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«المتحف الجديد» في برلين: 2344 خازوقًا تحت الأرض، ومبنى اتقصف وساب آثاره",
+    "deck": "اتبنى بين 1841 و1855 لستولر، واتقصف في الحرب، واترمم بين 1999 و2009 على إيد ديفيد تشيبرفيلد. والترميم ما خبّاش الجروح، سابها ظاهرة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Neues_Museum",
+        "name": "ويكيبيديا الإنجليزية — Neues Museum",
+        "what": "البناء من 1841 بأمر فريدريك وليام الرابع وإسناد المشروع لستولر في 8 مارس 1841؛ مشكلة الأرض والتراب الدياتومي و2344 خازوقًا خشبيًا بطول 6.9 إلى 18.2 متر وماكينة البخار بخمسة حصان؛ حجر الأساس 6 أبريل 1843 وإتمام الحوائط والسقف ثم الإنشاءات الحديدية والسكة المساعدة والقضبان الداخلية؛ الواجهة 1846 والتشطيبات 1847 وتأخير ثورة 1848 والافتتاح 1855 واستمرار الفريسكات حتى 1866؛ التوزيع الأصلي للمجموعات وإضافة الميزانين 1883-1887؛ الأضرار في الحرب والتدهور في ألمانيا الشرقية والترميم 1999-2009 بديفيد تشيبرفيلد؛ المجموعات الحالية وإدراج جزيرة المتاحف في اليونسكو 1999."
+      }
+    ]
+  },
+  {
+    "id": "a508b42d-eb92-49f4-a1fb-860bf02b26e1",
+    "slug": "cairo-tower-naoum-shebib",
+    "date": "2026-12-17T16:18:05.336819+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/cairo-tower-naoum-shebib/cairo-tower-naoum-shebib-cover.jpg",
+    "coverCaption": "برج القاهرة على جزيرة الزمالك.",
+    "coverCredit": "الصورة: أحمد ناجي، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برج القاهرة»: نحلة خرسانية على النيل، وحكاية فلوس أمريكية اتحوّلت لبرج",
+    "deck": "اتبنى بين 1956 و1961 بتصميم نعوم شبيب، و187 مترًا، وفضل أعلى مبنى في مصر 37 سنة. والحكاية اللي بتتقال عن تمويله أغرب من شكله.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cairo_Tower",
+        "name": "ويكيبيديا الإنجليزية — Cairo Tower",
+        "what": "الارتفاع 187 مترًا وأرقام القياس في مصر وشمال أفريقيا وأفريقيا؛ البناء بين 1956 و1961 وتصميم نعوم شبيب والاستلهام من زهرة اللوتس الفرعونية؛ منصة المشاهدة والمطعم الدوار؛ ورواية الوثائق المنشورة عن تمويل أمريكي عبر كيرميت روزفلت وتحويل ناصر للمبلغ لبناء البرج؛ والألقاب الشعبية وفتوى التسعينيات؛ وترميم 2006-2009 بتكلفة 15 مليون جنيه على إيد المقاولون العرب."
+      }
+    ]
+  },
+  {
+    "id": "a4be1621-0003-4141-9f2d-29f44231fa55",
+    "slug": "salk-institute-louis-kahn",
+    "date": "2026-12-17T16:16:00.590477+00:00",
+    "category": "openings",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/salk-institute-louis-kahn/salk-institute-louis-kahn-cover.jpg",
+    "coverCaption": "معهد سالك في لا جولا، كاليفورنيا.",
+    "coverCredit": "الصورة: Carol M. Highsmith، ملكية عامة، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«معهد سالك»: لوي كاهن صمّمه ساحة مفتوحة على المحيط، والحكاية جواه مش نضيفة زي الصورة",
+    "deck": "صالك، اللي عمل مصل شلل الأطفال، أسّس المعهد سنة 1960 على تلال توري باينز. البناء بدأ 1962، وأول معمل اشتغل 1963، والحكاية كلها اتبنت على وعد حكومة بمكان.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Salk_Institute_for_Biological_Studies",
+        "name": "ويكيبيديا الإنجليزية — Salk Institute for Biological Studies",
+        "what": "تأسيس المعهد 1960 على إيد جوناس صالك ومستشارين مؤسسين منهم جاكوب برونوفسكي وفرانسيس كريك؛ طلب الأرض على تلال توري باينز في مارس 1960 والموافقة بعد استفتاء يونيو 1960؛ تمويل مؤسسة شلل الأطفال الوطنية (مارش أوف دايمز)؛ بدء البناء في ربيع 1962 ودخول أول معمل 1963؛ مباني التسعينيات بتصميم أنشن وآلن؛ النقش الذهبي على المدخل؛ ومنصب كريك في المعهد حتى 2004؛ وقضايا التمييز الجنسي 2017 وما ترتب عليها من استقالات، وواقعة إندر فيرما 2018 ونتائجها."
+      }
+    ]
+  },
+  {
+    "id": "8a1493a7-d119-450b-8d5c-509ea01a4aa7",
+    "slug": "sultan-hasan-mosque-madrasa-cairo",
+    "date": "2026-12-17T15:51:36.885422+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/sultan-hasan-mosque-madrasa-cairo/sultan-hasan-mosque-madrasa-cairo-cover.jpg",
+    "coverCaption": "مسجد ومدرسة السلطان حسن في القاهرة.",
+    "coverCredit": "الصورة: R Prazeres، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مسجد السلطان حسن»: أغلى جامع في القاهرة الوسطى، وضريحه فضل فاضي",
+    "deck": "بناه سلطان اتولى وهو عنده تلتاشر سنة، واتقتل قبل ما يخلص، وجسمه ما اتلقاش. البناء كلّف 30 ألف درهم في اليوم، وأكتر من مليون دينار في الإجمالي.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
+        "name": "ويكيبيديا الإنجليزية — Mosque-Madrasa of Sultan Hasan",
+        "what": "البناء بين 1356 و1363 في العصر المملوكي البحري بأمر الناصر حسن؛ توليه العرش في سن 13 سنة 1347/1348 والقبض على منجق وسجنه 1351 ثم عودته وقتله 1361 على يد يلبغا العمري وعدم العثور على جثمانه وعدم خدمة الضريح لغرضه؛ البناء في زمن الطاعون واستمرار العمل ثلاث سنوات دون توقف؛ دور أمير محمد بن بيلك المحسني؛ رواية المقريزي عن تكلفة 30,000 درهم يوميًا وأكثر من مليون دينار في الإجمالي وأغلى جامع في القاهرة الوسطى ومصادر التمويل؛ وجذب الصناع من الأناضول والاعتقاد باستخدام حجر جيري من أهرامات الجيزة؛ واستخدام الجامع كموقع محصن لقصف القلعة في 1391 و1500."
+      }
+    ]
+  },
+  {
+    "id": "45eb9213-35b5-409d-982e-e1551f8dabdf",
+    "slug": "muhammad-ali-mosque-alabaster",
+    "date": "2026-12-17T15:48:16.67528+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/muhammad-ali-mosque-alabaster/muhammad-ali-mosque-alabaster-cover.jpg",
+    "coverCaption": "جامع محمد علي في قلعة صلاح الدين بالقاهرة.",
+    "coverCredit": "الصورة: kallerna، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جامع محمد علي»: بناه والي عثماني في قلعة مملوكية، وكسّاه مرمرًا عشان صناعة كانت بتموت",
+    "deck": "اتأسس 1830، والبناء اتعمل بين 1832 و1857. أول تصميم كان لمهندس فرنسي على طراز مملوكي، ومحمد علي رفضه، فاتعمل تصميم تاني على الطراز العثماني، ومحدش عارف مين صاحبه.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali",
+        "name": "ويكيبيديا الإنجليزية — Mosque of Muhammad Ali",
+        "what": "تأسيس الجامع 1830 والبناء بين 1832 و1857، والأمر به من محمد علي وهدّ القصور المملوكية والردم لتهيئة الموقع؛ وتصميم باسكال كوست 1827 على الطراز المملوكي ورفض محمد علي له وإعادة البناء 1832 على طراز عثماني بمهندس غير معروف (يُرجّح يوناني أو أرمني)؛ وإصرار محمد علي على المرمر لتنشيط صناعة محلية متدهورة؛ وإتمام الزخارف 1857 في عهد سعيد باشا؛ ونزع ألواح المرمر العلوية لصالح قصور عباس الأول وتغطية الحوائط بخشب مطلي؛ والمدفن من مرمر كارارا ونقل الجثمان 1857 من حوش الباشا."
+      }
+    ]
+  },
+  {
+    "id": "7b040054-c2ea-4bc6-b836-09f85af943eb",
+    "slug": "trellick-tower-goldfinger-london",
+    "date": "2026-12-17T15:45:17.697001+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/trellick-tower-goldfinger-london/trellick-tower-goldfinger-london-cover.jpg",
+    "coverCaption": "برج تريليك من أسفل، وبرج الخدمات المنفصل.",
+    "coverCredit": "الصورة: Edwardx، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برج تريليك»: غولدفينغر رسمه بإيده على ورق الجزارين، والمبنى نفسه اتهموه بالوحشية",
+    "deck": "اتفتح في 28 يونيو 1972 بتكلفة 2.4 مليون جنيه. وبعد سنين بقى رمزًا للجريمة، وبعدها بقى مبنى مرغوبًا، وفي 1998 اتصنّف Grade II*.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Trellick_Tower",
+        "name": "ويكيبيديا الإنجليزية — Trellick Tower",
+        "what": "الارتفاع 98 مترًا و120 مع السارية، و31 دورًا و217 وحدة، والتصنيف Grade II*، وبرج الخدمات المنفصل المتصل كل ثلاثة أدوار، وغرفة المعدات والتدفئة وأزمة 1973، ورسم غولدفينغر على ورق الجزارين والفروق بين الشقق وحلول توفير المساحة وخشب السيدار، وبدء البناء 1968 والافتتاح 28 يونيو 1972 والتكلفة 2.4 مليون جنيه، ورفض المجلس طلب البواب والأمن وتدهور المبنى ثم تحسنه بعد جمعية السكان، وحريق 2017 ومقارنته بجرينفيل، وسكن غولدفينغر في برج بلفرون وحفلاته مع السكان."
+      }
+    ]
+  },
+  {
+    "id": "3b8539af-3c5a-4da0-b18e-f984790697a2",
+    "slug": "casa-batllo-gaudi-barcelona",
+    "date": "2026-12-17T15:20:51.28358+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/casa-batllo-gaudi-barcelona/casa-batllo-gaudi-barcelona-cover.jpg",
+    "coverCaption": "كازا باتيو في برشلونة بواجهتها المتموجة.",
+    "coverCredit": "الصورة: ChristianSchd، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كازا باتيو»: غاودي خد بيتًا عاديًا من 1877 وخلّاه من غير خط مستقيم",
+    "deck": "البيت اتبنى 1877 لمستشار عادي، واتشرى 1903، واتصمم من جديد 1904. النتيجة إنه بقى واحد من أربع مباني في «جزيرة الخلاف» على شارع باسيو دي غراسيا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3",
+        "name": "ويكيبيديا الإنجليزية — Casa Batlló",
+        "what": "بناء البيت 1877 لمصلحة لويز سالا سانشيز بتصميم إميلي سالا كورتيس (أستاذ غاودي) وطابعه الكلاسيكي وتكوينه؛ شراء عيلة باتيو 1903 وأسباب اختيار الموقع؛ إعادة تصميم غاودي 1904 ومساعدوه دومينيك سوغرانياس وجوزيب كاناليتا وجوان روبيو؛ موقعه على باسيو دي غراسيا في الإيشامبلي وضمن «إيّا دي لا ديسكورديا»؛ الواجهة المتموجة والنوافذ البيضاوية والتكسية بالترينكاديس؛ إدراجه في قائمة التراث العالمي 2005."
+      }
+    ]
+  },
+  {
+    "id": "4fbfc118-bbcb-4a65-be94-5564f31a7def",
+    "slug": "saqqara-tombs-top-discoveries-2026",
+    "date": "2026-12-17T15:17:05.18209+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/saqqara-tombs-top-discoveries-2026/saqqara-tombs-top-discoveries-2026-cover.jpg",
+    "coverCaption": "مدخل مصطبة في جبانة سقارة (مقبرة كاجمني).",
+    "coverCredit": "الصورة: Gary Todd، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سابو» و«بتاح شبسس»: مقبرتان في سقارة، ومقصورة ضاعت من مارييت",
+    "deck": "بعثة تشيكية برئاسة ميروسلاف بارتا لقيت تاني مقبرتين من القرن التالت والعشرين قبل الميلاد، فيهم مقصورة زوجة سابو اللي فاتت على مارييت سنة 1858.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://cegu.ff.cuni.cz/en/czech-archaeologists-rediscover-the-tombs-of-sabu-and-ptahshepses-at-saqqara/",
+        "name": "المعهد التشيكي لعلم المصريات، جامعة تشارلز — بيان وزارة السياحة والآثار",
+        "what": "إعادة اكتشاف مقبرتي سابو وابنه بتاح شبسس بسقارة على إيد بعثة بارتا، ومقصورة إيخت نفرت وحجرة دفن بتاح شبسس والتابوت الجيري؛ وحفائر مارييت 1858-1860 ونحو 160 مقبرة؛ وأبعاد مقبرة سابو 54×28 م وارتفاعها نحو 5 م وزخرفة واجهات القصور الملكية؛ ومقصورة القرابين بنقوش سابو وابنه ومواكب القرابين؛ ومقبرة بتاح شبسس فوق 900 م² والمدخل المزخرف والممر الهابط وحجرة الدفن؛ وزواج بتاح شبسس من خع ماعت بنت أوسركاف؛ وتحديد الموقع بالأقمار الصناعية؛ وتصريحات شريف فتحي وهشام الليثي وميروسلاف بارتا."
+      },
+      {
+        "url": "https://archaeology.org/news/2026/10/28/old-kingdom-tombs-investigated-in-saqqara/",
+        "name": "Archaeology Magazine — Old Kingdom Tombs Investigated in Saqqara",
+        "what": "تغطية إعادة اكتشاف المقابر وأجزائها غير الموثقة، وسياق بعثة المعهد التشيكي في سقارة."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Saqqara",
+        "name": "ويكيبيديا الإنجليزية — Saqqara",
+        "what": "موقع سقارة كجبانة لمنف على بعد نحو 30 كم جنوب القاهرة ومساحتها نحو 7×1.5 كم؛ هرم زوسر المدرّج كأقدم مجموعة حجرية كاملة معروفة من الأسرة الثالثة؛ وبناء ستة عشر ملكًا أهراماتهم هناك؛ واستمرار استخدام الموقع للدفن والعبادة أكثر من 3000 سنة."
+      }
+    ]
+  },
+  {
+    "id": "9d206661-6d9a-4618-84a6-5e2623a9169e",
+    "slug": "cairo-citadel-aqueduct",
+    "date": "2026-12-17T15:14:15.319043+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/cairo-citadel-aqueduct/cairo-citadel-aqueduct-cover.jpg",
+    "coverCaption": "سور مجرى العيون بامتداده وأقواسه.",
+    "coverCredit": "الصورة: R Prazeres، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سور مجرى العيون»: قناة فوق سور، وعجل مية، ومية وصلت القلعة 700 سنة",
+    "deck": "بدأت أيام صلاح الدين، واتوسّعت في عهد الناصر محمد، واتعمّرت في 1480، واتعاد بناؤها في 1506-1508 على إيد الغوري اللي زوّد العجل من أربعة لستة. وبعدها شالت مية القاهرة لحد 1872.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cairo_Citadel_Aqueduct",
+        "name": "ويكيبيديا الإنجليزية — Cairo Citadel Aqueduct",
+        "what": "نشأة القناة في العهد الأيوبي مع صلاح الدين وخلفائه وربطها بسور القاهرة، وبناء برج السحب في فم الخليج بشكل سداسي وأربع سواعي، والأبراج المتدرجة وخزان بير السبع سواقي، ومسار السور نحو 1.5 كم؛ وتجديد الناصر محمد 1311-1312 ودور الأشرف خليل؛ وإصلاحات قايتباي 1480 وتجديد الغوري 1506-1508 وزيادة العجل من 4 إلى 6 وشعاره على البرج؛ والاستخدام العثماني والتوقف في الحملة الفرنسية 1798-1801؛ واستمرار الإمداد بالماء حتى 1872 حسب كارولين ويليامز؛ وفقد أجزاء في القرن العشرين وإعادة بناء جزء 1982-1983 بعد انهيار 1950-1951، وترميمات 2000s وخطط 2018 وترميم 2023."
+      }
+    ]
+  },
+  {
+    "id": "8caf5229-346f-44d8-b895-54a80e0b9044",
+    "slug": "new-gourna-hassan-fathy",
+    "date": "2026-12-17T14:48:28.335323+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/new-gourna-hassan-fathy/new-gourna-hassan-fathy-cover.jpg",
+    "coverCaption": "مسجد القرنة الجديدة الذي صممه حسن فتحي.",
+    "coverCredit": "الصورة: رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«القرنة الجديدة»: حسن فتحي بنى قرية بالطوب اللبن، وسمّاها بنفسه تجربة فاشلة",
+    "deck": "بين 1946 و1952 بنى فتحي قرية لنقل أهل القرنة بعيدًا عن مناطق الآثار. الفكرة نجحت معماريًا، وفشلت اجتماعيًا، وهو نفسه كتب إن التجربة فشلت.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hassan_Fathy",
+        "name": "ويكيبيديا الإنجليزية — Hassan Fathy",
+        "what": "سيرة حسن فتحي (1900-1989) وتأسيسه لاستخدام الطوب اللبن والتقنية المناسبة، وجائزة الآغا خان 1980، وتخرجه 1926 وتدريسه من 1930 وأول مبانيه الطينية في أواخر الثلاثينيات؛ وقسم القرنة الجديدة: نقل أهل القرنة من مناطق وادي الملوك والملكات، ورفضه الصلب والأسمنت والخشب والزجاج اقتصاديًا، واستشارة الأسر، وعدم حماس الأهالي لانقطاعهم عن تجارة الآثار، وتأثره بالعمارة النوبية 1941 (الفناء المغلق والسقف بالقبو والكلاسترا)، واعتراض النقاد على استخدام القباب الجنائزية في السكن، ووصفه التجربة بالفشل في «عمارة الفقراء»."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Kurna",
+        "name": "ويكيبيديا الإنجليزية — Kurna (New Qurna)",
+        "what": "بناء القرنة الجديدة بين 1946 و1952 بين تمثالي ممنون والجيزة على طريق الجبانة، وهدف الإسكان والتجربة الرخيصة الصديقة للبيئة، وحل مشكلة المياه والزرع بالقرب من النيل، وغياب الكهرباء وحلول التبريد والتدفئة المدمجة، وإدراج الموقع في قائمة المراقبة العالمية للمواقع الأكثر عرضة للخطر 2010."
+      }
+    ]
+  },
+  {
+    "id": "a0533cd8-ca66-4b93-9171-ef4829aca378",
+    "slug": "baron-empain-palace",
+    "date": "2026-12-17T14:45:56.431482+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/baron-empain-palace/baron-empain-palace-cover.jpg",
+    "coverCaption": "قصر البارون إمبان في مصر الجديدة.",
+    "coverCredit": "الصورة: amr moustafa shalaby، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قصر البارون»: خرسانة مسلحة على شكل معبد هندي، في قلب مصر الجديدة",
+    "deck": "بناه البارون إدوار إمبان بعد ما جاء مصر سنة 1904 يمد خطوط ترام. التصميم لألكسندر مارسيل، والداخل لجورج-لويس كلود، والمادة خرسانة مسلحة كانت وقتها علامة ترف.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Baron_Empain_Palace",
+        "name": "ويكيبيديا الإنجليزية — Baron Empain Palace",
+        "what": "بناء القصر للبارون إدوار إمبان والقدوم إلى مصر 1904 ومشروع الترام، واستعانته بإرنست جاسبار 1906 و«الطراز الهليوبوليتاني»؛ تصميم ألكسندر مارسيل وديكور جورج-لويس كلود والإلهام من أنغكور وات ومعابد أوريسا؛ البناء بالخرسانة المسلحة بين 1907 و1911؛ الزخارف والتماثيل؛ وفاة البارون 1929 والإهمال بعد 1952، وشراء الحكومة 2005، والتصنيف أثرًا تاريخيًا 2007، واتفاق الترميم مع بلجيكا 2012، وبدء تحضير المرحلة الأولى 2016؛ وتعارض تاريخ البناء بين 1905 في المقدمة و1907-1911 في قسم العمارة."
+      }
+    ]
+  },
+  {
+    "id": "bc83d572-3e31-4ac1-92d6-aec9ffb490ae",
+    "slug": "bibliotheca-alexandrina",
+    "date": "2026-12-17T14:44:59.01932+00:00",
+    "category": "openings",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bibliotheca-alexandrina/bibliotheca-alexandrina-cover.jpg",
+    "coverCaption": "قرص السقف المائل لمكتبة الإسكندرية من الخارج.",
+    "coverCredit": "الصورة: رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مكتبة الإسكندرية»: ساعة شمسية مائلة على البحر، وحائط جرانيت بـ120 خطًا",
+    "deck": "فكرة 1974، ومسابقة يونسكو 1988 كسبتها سنوهيتا من 525 مشروعًا، وبناء من 1995 كلّف أكثر من 285 مليون دولار، وافتتاح في 16 أكتوبر 2002.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina",
+        "name": "ويكيبيديا الإنجليزية — Bibliotheca Alexandrina",
+        "what": "نشأة الفكرة 1974 واختيار الأرض قرب موقع المكتبة القديمة، ومسابقة اليونسكو 1988 وفوز سنوهيتا من 525 مشروعًا، ومؤتمر أسوان 1990 وتعهدات 65 مليون دولار، وبدء البناء 1995 والتكلفة فوق 285 مليون دولار والافتتاح في 16 أكتوبر 2002؛ والقاعة الرئيسية 20,000 متر مربع على 11 مستوى، وسعة ثمانية ملايين كتاب، وإهداء 500,000 كتاب من المكتبة الوطنية الفرنسية 2009؛ والسقف الزجاجي 32 مترًا بقطر نحو 160 مترًا، والجرانيت المحفور بـ120 خطًا بتصميم يورون سانيس؛ والمتاحف ومنها متحف الآثار بنحو 1,316 قطعة؛ وتبرع أرشيف الإنترنت."
+      }
+    ]
+  },
+  {
+    "id": "206e365b-d2d6-42c3-a2d6-63514c78ce0e",
+    "slug": "grand-egyptian-museum",
+    "date": "2026-12-17T14:22:12.909171+00:00",
+    "category": "openings",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/grand-egyptian-museum/grand-egyptian-museum-cover.jpg",
+    "coverCaption": "تمثال على السلّم العظيم بالمتحف المصري الكبير.",
+    "coverCredit": "الصورة: Richard Mortel، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«المتحف المصري الكبير»: تلاتة وتلاتين سنة، و117 فدان، ودرج بيطلّعك على الهرم",
+    "deck": "أرض اتخصصت سنة 1992، وحجر أساس سنة 2002، ومسابقة كسبتها هينيغان بينغ سنة 2003، وافتتاح في 1 نوفمبر 2025. الجدول الزمني نفسه هو الخبر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://gem.eg/about/museum-story/",
+        "name": "المتحف المصري الكبير — الموقع الرسمي: قصة المتحف",
+        "what": "الجدول الزمني الرسمي: تخصيص 117 فدانًا سنة 1992، حجر الأساس 2002، فوز هينيغان بينغ بالمسابقة 2003، البناء 2005-2008، مركز الترميم 2010، تمثال رمسيس الثاني 2018، السلّم العظيم 2023، القاعات 2024، الافتتاح 1 نوفمبر 2025؛ ووصف المتحف كأكبر متحف مخصص للحضارة المصرية القديمة."
+      },
+      {
+        "url": "https://www.reuters.com/world/africa/egypt-opens-colossal-new-antiquities-museum-after-two-decade-wait-2025-11-01/",
+        "name": "Reuters — افتتاح المتحف المصري الكبير",
+        "what": "الافتتاح في 1 نوفمبر 2025 بعد أكثر من عشرين عامًا من البناء، وتعطّل العمل بسبب أحداث 2011 والجائحة والحروب في الدول المجاورة؛ كنوز توت عنخ آمون والقناع الذهبي والعرش والتابوت؛ وانتقال تمثال رمسيس الثاني من ميدانه وسط القاهرة إلى بهو المتحف."
+      }
+    ]
+  },
+  {
+    "id": "cb597e9d-aa95-41fd-a5dc-f320c085820c",
+    "slug": "abu-simbel-rescue",
+    "date": "2026-12-17T14:19:18.631547+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/abu-simbel-rescue/abu-simbel-rescue-cover.jpg",
+    "coverCaption": "معبد أبو سمبل الكبير على واجهته الصخرية.",
+    "coverCredit": "الصورة: Diego Delso، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أبو سمبل»: فكّوا المعبد حجر حجر، ورفعوه ستين مترًا، ولسه واقف",
+    "deck": "قرار السد العالي 1954، ونداء اليونسكو في 8 مارس 1960، ونحو ثلاثين دولة، وحملة خلصت في 10 مارس 1980. عشرين سنة شغل عشان معبد ما يغرقش.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/story-abu-simbel/",
+        "name": "UNESCO World Heritage Centre — Working Together: Abu Simbel",
+        "what": "تماثيل رمسيس الثاني الأربعة بارتفاع 21 مترًا والنحت في القرن الثالث عشر قبل الميلاد؛ خطر الغرق بسبب السد العالي؛ نداء 8 مارس 1960؛ نحو ثلاثين دولة شكّلت لجانًا وطنية؛ خطة التفكيك والنقل وإعادة التركيب؛ تسجيل آثار النوبة في التراث العالمي منذ 1979."
+      },
+      {
+        "url": "https://whc.unesco.org/en/activities/172/",
+        "name": "UNESCO — International Campaign to Save the Monuments of Nubia",
+        "what": "قرار بناء السد العالي 1954، وطلب مصر والسودان 1959، وانتهاء الحملة في 10 مارس 1980؛ وحملة 1982 لإنشاء متحف النوبة والمتحف القومي للحضارة."
+      },
+      {
+        "url": "https://whc.unesco.org/en/activities/173/",
+        "name": "UNESCO — The Rescue of Nubian Monuments and Sites",
+        "what": "قائمة المعابد والمعالم المنقولة ومواقعها الجديدة: فيلة إلى أجيليكا، وبيت الوالي وكلابشة، ودكة والمحرقة والسبوع، وعمادة ودير ومقبرة بنّوت، وأبو سمبل في موقعه الأصلي ولكن 60 مترًا فوقه؛ وارتفاع الماء نحو خمسين مترًا."
+      }
+    ]
+  },
+  {
+    "id": "5ee9f881-0d8d-44f6-8c80-8db81faa8994",
+    "slug": "ibn-tulun-mosque",
+    "date": "2026-12-17T14:17:57.4104+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/ibn-tulun-mosque/ibn-tulun-mosque-cover.jpg",
+    "coverCaption": "صحن مسجد أحمد بن طولون وقبته ومئذنته.",
+    "coverCredit": "الصورة: Berthold Werner، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ابن طولون»: مسجد فضل وحده لما المدينة كلها اتهدّت",
+    "deck": "القطائع اتبنت حوالين المسجد سنة 868، واتهدّت سنة 905، والمسجد فضل واقف. والمئذنة الحلزونية اللي كلنا بنصوّرها مش أصلية: السلطان لاجين بناها تاني سنة 1296.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://www.archnet.org/sites/1522",
+        "name": "Archnet — Jami' ibn Tulun",
+        "what": "سيرة ابن طولون ووصوله 868 واستقلاله وحكم أسرته 135 سنة حتى 905؛ تأسيس القطائع على جبل يشكر؛ هدم المدينة 905 وبقاء المسجد؛ الطوب الأحمر والجص المنحوت والزيادات والأروقة على دعامات؛ المئذنة الحلزونية من إعادة بناء السلطان لاجين 1296؛ احتراق الفوارة 986؛ الترميم في أواخر التسعينيات."
+      }
+    ]
+  },
+  {
+    "id": "297ba751-6976-455b-bfde-2d3b3a85437e",
+    "slug": "chandigarh-capitol-complex-le-corbusier",
+    "date": "2026-12-17T14:13:29.393175+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/chandigarh-capitol-complex-le-corbusier/chandigarh-capitol-complex-le-corbusier-cover.jpg",
+    "coverCaption": "مجمع الكابيتول في شانديغار بالهند.",
+    "coverCredit": "الصورة: Chetanstr، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«شانديغار»: حكومة على تلة، ويد مفتوحة، ومدينة رسمها لو كوربوزييه لجسد إنسان",
+    "deck": "قبل ما يقبل المشروع سنة 1951، اشترط لو كوربوزييه إن ابن عمه بيير جانيريه يقعد في الهند. الشرط ده لوحده بيقول إن الراجل كان عارف إن الحكاية مش رسم على ورق.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chandigarh_Capitol_Complex",
+        "name": "ويكيبيديا الإنجليزية — Chandigarh Capitol Complex",
+        "what": "تكوين المجمع ومكوناته، والمساحة نحو 100 هكتار وإدراج اليونسكو 2016، وتاريخ التخطيط بعد التقسيم 1947 وماير ونوفيتسكي ودعوة لو كوربوزييه 1951 وشرط جانيريه، والمخطط الأنثروبومورفي، وثلاث الساحات والمباني غير المنفذة، وحجر الأساس 1952، وبرج الظلال، والخرسانة والشمسيات ونقاط العمارة الخمسة والمودولور."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/1321/",
+        "name": "اليونسكو — العمل المعماري للو كوربوزييه",
+        "what": "إدراج أعمال لو كوربوزييه في قائمة التراث العالمي 2016، ومنها مجمع الكابيتول في شانديغار، ومعايير الإدراج."
+      }
+    ]
+  },
+  {
+    "id": "252cb9c1-e777-45e8-8699-474e7717066e",
+    "slug": "sydney-opera-house-utzon-shells",
+    "date": "2026-12-17T14:13:00.199902+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/sydney-opera-house-utzon-shells/sydney-opera-house-utzon-shells-cover.jpg",
+    "coverCaption": "دار أوبرا سيدني على بنيلونغ بوينت.",
+    "coverCredit": "الصورة: Mfield, Matthew Field، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أوبرا سيدني»: كل قشرة فيها جزء من كرة واحدة، والحكاية الإدارية مش أقل من القشرة",
+    "deck": "نصف قطر 75.2 مترًا، و2,194 قطعة خرسانية سابقة الصب، و1,056,006 بلاطة بلونين. لكن اللي بيميز المبنى فعلًا إنه بقاله خمسين سنة بيشتغل، مش بس بيتصوّر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+        "name": "ويكيبيديا الإنجليزية — Sydney Opera House",
+        "what": "مسابقة 1957 وفوز أوتزون والبدء 1958 والافتتاح 1973، وتجاوزات التكلفة والجدول والاستقالة وإكمال بيتر هول، وأبعاد المبنى والركائز والقطع الخرسانية والبلاط وألواح الجرانيت والخشب، والقاعات وعدد المقاعد والأرغن، وإدراج اليونسكو 2007، وأرقام الزوار والعروض."
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/166/",
+        "name": "اليونسكو — دار أوبرا سيدني",
+        "what": "إدراج المبنى في قائمة التراث العالمي 2007 ومعيار الإدراج الثقافي، ووصف قيمته المعمارية."
+      }
+    ]
+  },
+  {
     "id": "c5d68428-9c99-4fd2-a634-0b84ec8904ae",
     "slug": "qarawiyyin-fez-mosque-oldest-university",
     "date": "2026-12-17T13:53:21.576895+00:00",
@@ -19,7 +1753,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/qarawiyyin-fez-mosque-oldest-university/qarawiyyin-fez-mosque-oldest-university-cover.jpg",
     "coverCaption": "سقوف قاعة الصلاة والمئذنة في أفق فاس البالي.",
     "coverCredit": "الصورة: xiquinhosilva، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«القرويين» في فاس: الجامع الذي تُنسب إليه أقدم جامعة في العالم، وحكايته أقل يقينًا مما يُقال",
     "deck": "أسستها فاطمة الفهرية في 857 على رواية ابن أبي زرع، ونقش كوفي على خشب الأرز يقول إن مسجدًا أُسس في 877. الفارق بينهما عشرون عامًا ونقاش تاريخي لم يُحسم.",
     "body": [],
@@ -37,33 +1771,6 @@ window.RZ_DATA = {
     ]
   },
   {
-    "id": "086ec335-92cb-4ef1-b5f7-c3d0116b33ab",
-    "slug": "great-mosque-djenne-adobe",
-    "date": "2026-12-17T13:52:59.684354+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/great-mosque-djenne-adobe/great-mosque-djenne-adobe-cover.jpg",
-    "coverCaption": "الجامع الكبير في جني بمالي، أكبر مبنى من الطوب اللبن في العالم.",
-    "coverCredit": "الصورة: Ondřej Havelka، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
-    "author": "",
-    "title": "«الجامع الكبير» في جني: أكبر مبنى طيني في العالم يغطيه أهل المدينة بالطين كل عام",
-    "deck": "ثلاثة أبراج وستة عشر مترًا من الطين والتبن على ضفة نهر باني. أُنجز في 1907 بإشراف رئيس نقابة البنائين، ولا يبقى واقفًا إلا لأن المدينة تعيد طلاءه بيديها كل سنة.",
-    "body": [],
-    "sources": [
-      {
-        "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
-        "name": "ويكيبيديا الإنجليزية — Great Mosque of Djenné",
-        "what": "المادة والإنشاء: الطوب الطيني والطلاء وحزم سعف الدوم والأنابيب الفخارية؛ وتاريخ المباني المتعاقبة من كونبورو إلى سيكو أحمد؛ وبناء 1906–1907 بإشراف إسماعيل تراوري والعمل بالسخرة والجدل حول التأثير الفرنسي؛ والصيانة السنوية؛ وشغب 2006 وانهيار البرج 2009."
-      },
-      {
-        "url": "https://whc.unesco.org/en/list/116/",
-        "name": "اليونسكو — مدن جني القديمة (تراث عالمي رقم 116)",
-        "what": "الإدراج في 1988، والسكن منذ 250 ق.م، ودور المدينة في تجارة الذهب عبر الصحراء وفي نشر الإسلام في القرنين 15 و16، ونحو ألفي بيت تقليدي على تلال «توجيري» لمواجهة الفيضانات."
-      }
-    ]
-  },
-  {
     "id": "084850f1-d883-45b8-8ac0-7a05ef715be3",
     "slug": "cordoba-mosque-cathedral-arches",
     "date": "2026-12-17T13:52:18.34774+00:00",
@@ -73,7 +1780,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/cordoba-mosque-cathedral-arches/cordoba-mosque-cathedral-arches-cover.jpg",
     "coverCaption": "مسجد قرطبة (الكاتدرائية) من الجو.",
     "coverCredit": "الصورة: Toni Castillo Quero، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«مسجد قرطبة»: غابة أعمدة تحولت إلى كاتدرائية، ولا تزال الأقواس واقفة",
     "deck": "أسسه عبد الرحمن الداخل في 785، وتوسّع قرونًا، ثم صار كاتدرائية في 1236. آلاف الأعمدة وأقواس مزدوجة تجعل داخله أحد أغرب الفراغات الدينية في أوروبا.",
     "body": [],
@@ -100,7 +1807,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/alhambra-granada-nasrid-palace/alhambra-granada-nasrid-palace-cover.jpg",
     "coverCaption": "الحمراء على تلة السبيكة في غرناطة عند الفجر.",
     "coverCredit": "الصورة: Jebulon، ملكية عامة (CC0)، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«الحمراء»: القصر الوحيد الباقي من العالم الإسلامي الوسيط بكامل تفاصيله",
     "deck": "بدأ بناء مجمع القصر والحصن في 1238 على تلة السبيكة، وبلغ ذروته في القرن الرابع عشر في عهد يوسف الأول ومحمد الخامس، ثم صار بلاطًا ملكيًا بعد 1492.",
     "body": [],
@@ -127,7 +1834,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/al-azhar-mosque-fatimid-cairo/al-azhar-mosque-fatimid-cairo-cover.jpg",
     "coverCaption": "صحن الجامع الأزهر في القاهرة الإسلامية.",
     "coverCredit": "الصورة: Wildoo78، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«الجامع الأزهر»: أول مسجد في مدينة الألف مئذنة، وأول مؤسسة تعليمية كبرى فيها",
     "deck": "أسسه الفاطميون في 970 وأُنجز في 972، ثم صار جامعة استقدمت 35 عالمًا في 989. خمس مآذن، ومساحة 15,600 متر مربع، وقلبٌ للعمارة والسلطة في القاهرة.",
     "body": [],
@@ -145,43 +1852,6 @@ window.RZ_DATA = {
     ]
   },
   {
-    "id": "a508b42d-eb92-49f4-a1fb-860bf02b26e1",
-    "slug": "cairo-tower-naoum-shebib",
-    "date": "2026-12-17T13:50:52.516411+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/cairo-tower-naoum-shebib/cairo-tower-naoum-shebib-cover.jpg",
-    "coverCaption": "برج القاهرة مضاءً ليلًا فوق النيل عند الزمالك.",
-    "coverCredit": "الصورة: Mohamed Ouda، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
-    "author": "",
-    "title": "«برج القاهرة»: 187 مترًا من الخرسانة رسمها نعوم شبيب كزهرة لوتس",
-    "deck": "نعوم شبيب لم يكن معماري البرج فقط، بل مهندسه الإنشائي ومقاوله أيضًا: مبنى واحد بقاعدة من الجرانيت الوردي وثمانية ملايين فسيفساء، وقصة تمويل سياسية لم تُروَ إلا بعد نصف قرن.",
-    "body": [],
-    "sources": [
-      {
-        "url": "https://naoumshebib.com/pages_en/tour_du_caire_en.html",
-        "name": "موقع نعوم شبيب الرسمي — برج القاهرة",
-        "what": "المصدر الأساسي: اختيار شبيب 1954، وبدأ الأعمال وتوقفها ثلاث سنوات بسبب حرب 1956، والافتتاح في 11 أبريل 1961، والارتفاع 187 مترًا والقطر 14 مترًا، والقلب الخرساني والأعمدة الأربعة والمعينات، وثمانية ملايين فسيفساء، وجرانيت أسوان، والصخر على عمق 25 مترًا، و500 عامل، ومقتطفات من خطاب الافتتاح."
-      },
-      {
-        "url": "https://cairo.gov.eg/en/culture/cairo-history/modern-landmarks/cairo-tower/",
-        "name": "بوابة محافظة القاهرة — برج القاهرة",
-        "what": "الارتفاع 187 مترًا، وشكل زهرة اللوتس الشبكي، والمطعم الدوّار، ونسبة التصميم إلى نعوم شبيب، ومدة التنفيذ خمس سنوات بين 1956 و1961 (تختلف عن رواية موقع المعماري)."
-      },
-      {
-        "url": "https://arab-architecture.org/db/building/cairo-tower",
-        "name": "أرشيف المركز العربي للعمارة (ACA) — برج القاهرة",
-        "what": "توصيف إنشائي للمبنى، وقراءة محمد الشاهد في مادية الخرسانة عند شبيب، ومراجع المدخل."
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Cairo_Tower",
-        "name": "ويكيبيديا الإنجليزية — Cairo Tower و Naoum Shebib",
-        "what": "سجل الارتفاعات (أعلى مبنى في مصر حتى 1998)، ورواية تمويل المكتب الأمريكي كما نشرها اللواء عادل شاهين، والاسم الشعبي «وقف روزفلت»، وفتوى الهدم في التسعينيات، وترميم 2006–2009 بكلفة 15 مليون جنيه، وسيرة شبيب وأعماله الأخرى."
-      }
-    ]
-  },
-  {
     "id": "67190477-eb4d-45d3-a74b-177995b6fe64",
     "slug": "niteroi-contemporary-art-museum-niemeyer",
     "date": "2026-12-17T13:49:36.404809+00:00",
@@ -191,7 +1861,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/niteroi-contemporary-art-museum-niemeyer/niteroi-contemporary-art-museum-niemeyer-cover.jpg",
     "coverCaption": "متحف الفن المعاصر في نيتيروي على جرف يطل على خليج غوانابارا.",
     "coverCredit": "الصورة: Maria Fátima Leite، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«متحف نيتيروي»: صحن طائر من الخرسانة على جرف يطل على خليج غوانابارا",
     "deck": "اكتمل في 1996 بتصميم أوسكار نيماير، بارتفاع 16 مترًا وقبة قطرها 50 مترًا، وحوض انعكاس مساحته 817 مترًا مربعًا يحيط بقاعدته. والأرض التي بُني عليها كانت موضوع فضيحة سياسية.",
     "body": [],
@@ -218,7 +1888,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/nakagin-capsule-tower-tokyo/nakagin-capsule-tower-tokyo-cover.jpg",
     "coverCaption": "برج كبسولات ناكاغين في غينزا بطوكيو.",
     "coverCredit": "الصورة: Jordy Meow، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«برج كبسولات ناكاغين»: أول عمارة كبسولات في العالم، هُدم في 2022 وبقيت كبسولات",
     "deck": "برجان من الخرسانة و140 كبسولة سابقة التجهيز في غينزا، صممها كيشو كوروكاوا واكتمل في 1972. لم ينجُ المبنى، لكن 23 وحدة أُبقيت وأُعيد استخدامها في مواقع أخرى.",
     "body": [],
@@ -245,7 +1915,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/sanaa-old-city-tower-houses/sanaa-old-city-tower-houses-cover.jpg",
     "coverCaption": "مدينة صنعاء القديمة وأسطح بيوتها البرجية.",
     "coverCredit": "الصورة: ai@ce، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«صنعاء القديمة»: 6500 بيت برجي داخل سور من الطين، ومدينة تعمل منذ 2500 عام",
     "deck": "أكثر من مئة مسجد و12 حمامًا و6500 منزل، بجدران مدينة ارتفاعها 9 إلى 14 مترًا. البيوت متعددة الطوابق بأسطح مسطحة وزخارف ونوافذ زجاجية ملونة، وهي نموذج عمراني كامل لا مجموعة مبانٍ.",
     "body": [],
@@ -272,7 +1942,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/great-zimbabwe-stone-city/great-zimbabwe-stone-city-cover.jpg",
     "coverCaption": "مدينة زيمبابوي الكبرى الحجرية من الجو.",
     "coverCredit": "الصورة: Janice Bell، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«زيمبابوي الكبرى»: مدينة من حجر الجرانيت بلا مونة، بناها أسلاف الشونا قبل ألف عام",
     "deck": "7.22 كيلومتر مربع، وأسوار جافة بارتفاع 11 مترًا، وسياج كبير يُرجَّح أنه كان مقرًا ملكيًا. اسم المدينة صار اسم الدولة، وقصة إنكار أصلها الأفريقي جزء من تاريخها.",
     "body": [],
@@ -299,7 +1969,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/barbican-estate-london-brutalism/barbican-estate-london-brutalism-cover.jpg",
     "coverCaption": "باربيكان من الجو في مدينة لندن.",
     "coverCredit": "الصورة: Suttonpubcrawl، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«باربيكان»: ألفا شقة فوق مدينة لندن، وأشهر مثال على الوحشية البريطانية",
     "deck": "مشروع سكني على أرض قصفها الحرب، بأبراج خرسانية وجسور معلقة وبحيرة داخلية. صممه تشامبرلين وباول وبون، وأصبح مجمعًا ثقافيًا وتعليميًا، ومُدرجًا بالكامل في الدرجة الثانية.",
     "body": [],
@@ -317,60 +1987,6 @@ window.RZ_DATA = {
     ]
   },
   {
-    "id": "8a1493a7-d119-450b-8d5c-509ea01a4aa7",
-    "slug": "sultan-hasan-mosque-madrasa-cairo",
-    "date": "2026-12-17T13:37:21.194086+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/sultan-hasan-mosque-madrasa-cairo/sultan-hasan-mosque-madrasa-cairo-cover.jpg",
-    "coverCaption": "مسجد ومدرسة السلطان حسن في ساحة صلاح الدين بالقاهرة.",
-    "coverCredit": "الصورة: Dennis G. Jarvis، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
-    "author": "",
-    "title": "«مسجد ومدرسة السلطان حسن»: بناء سبع سنوات وُصف بأنه أعظم ما بناه المماليك",
-    "deck": "بدأ في 1356 وانتهى في 1363، في ساحة صلاح الدين. قبة واحدة ومئذنتان، وحجم وابتكار معماري جعلا منه أحد أكثر مباني القاهرة التاريخية تأثيرًا.",
-    "body": [],
-    "sources": [
-      {
-        "url": "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
-        "name": "ويكيبيديا الإنجليزية — Mosque-Madrasa of Sultan Hasan",
-        "what": "البناء بين 1356 و1363 في العصر المملوكي البحري بأمر الناصر حسن، والموقع في ساحة صلاح الدين، ووصف حجمه وعناصره المبتكرة، والقبة والمئذنتين، وإدراجه ضمن القاهرة التاريخية في التراث العالمي 1979."
-      },
-      {
-        "url": "https://whc.unesco.org/en/list/89/",
-        "name": "اليونسكو — القاهرة التاريخية",
-        "what": "إدراج القاهرة التاريخية 1979، وسياق المنطقة التي تضم القلعة والأزهر وشارع المعز."
-      }
-    ]
-  },
-  {
-    "id": "97ef9ea3-6b4b-4e3a-8be8-bbade704dfe3",
-    "slug": "pompeys-pillar-alexandria-serapeum",
-    "date": "2026-12-17T13:34:42.182485+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/pompeys-pillar-alexandria-serapeum/pompeys-pillar-alexandria-serapeum-cover.jpg",
-    "coverCaption": "عمود السواري عند أطلال السرابيوم في الإسكندرية.",
-    "coverCredit": "الصورة: Roland Unger، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
-    "author": "",
-    "title": "«عمود السواري»: النصب الروماني الوحيد في الإسكندرية الذي لم يتحرك من مكانه",
-    "deck": "عمود من الجرانيت بارتفاع 26.85 مترًا، نُصب تكريمًا للإمبراطور دقلديانوس لا لبومبي، وكان يحمل في الأصل تمثالًا ضخمًا من حجر السماق. وهو النصب القديم الوحيد في المدينة الباقي في موضعه الأصلي.",
-    "body": [],
-    "sources": [
-      {
-        "url": "https://en.wikipedia.org/wiki/Pompey%27s_Pillar",
-        "name": "ويكيبيديا الإنجليزية — Pompey's Pillar",
-        "what": "التاريخ والتكريم لدقلديانوس 298–302، والتمثال الضخم من السماق، والارتفاعات والأقطار والمواد، وموقع العمود شرق السرابيوم، وكونه النصب القديم الوحيد الباقي في موضعه الأصلي، وتفسيرات اسم «السواري»."
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Pompey%27s_Pillar#/media/File:Pompey's_Pillar_at_Alexandria_(1911)_-_TIMEA.jpg",
-        "name": "مكتبة الإسكندرية الرقمية — صور تاريخية لعمود السواري",
-        "what": "صورة من 1911 من مشروع TIMEA المحفوظ في المكتبة الرقمية، تعرض العمود والمحيط في مطلع القرن العشرين."
-      }
-    ]
-  },
-  {
     "id": "a56af42c-adf5-4d72-b004-29a3ac9ffe90",
     "slug": "heydar-aliyev-center",
     "date": "2026-12-17T13:27:19.517911+00:00",
@@ -380,7 +1996,7 @@ window.RZ_DATA = {
     "cover": "assets/img/stories/heydar-aliyev-center-1.jpg",
     "coverCaption": "مركز حيدر علييف في باكو.",
     "coverCredit": "الصورة: Yasseralaamobarak، رخصة CC-BY-SA-4.0، عبر ويكيميديا كومنز.",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "مركز حيدر علييف: سطح بلا زاوية قائمة، وخلفه إطار فضائي من طبقتين",
     "deck": "زاها حديد صممته بين 2007 و2012 في باكو، وكسرت به العمارة السوفيتية الضخمة. الشكل السائل ليس نحتًا فقط: وراءه هيكل معدني معقد يخفي كل ما يبدو بلا هيكل.",
     "body": [
@@ -473,112 +2089,6 @@ window.RZ_DATA = {
     ]
   },
   {
-    "id": "9d206661-6d9a-4618-84a6-5e2623a9169e",
-    "slug": "cairo-citadel-aqueduct",
-    "date": "2026-12-17T13:27:17.742099+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "assets/img/stories/cairo-citadel-aqueduct-1.jpg",
-    "coverCaption": "قناطر سور مجرى العيون في القاهرة.",
-    "coverCredit": "الصورة: R Prazeres، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز.",
-    "author": "",
-    "title": "سور مجرى العيون: قناة ماء من النيل إلى القلعة بُنيت على مدى قرنين",
-    "deck": "بدأناه فكرة في زمن صلاح الدين، وبُني السور على مرحلتين مملوكيتين بين 1312 و1508. كان يرفع الماء من النيل إلى القلعة بالسواقي، ثم يسير على قناطر عبر المدينة.",
-    "body": [
-      {
-        "t": "p",
-        "x": "الناس بتمشي جنب سور مجرى العيون كل يوم ومش شايفة إنه بنية تحتية."
-      },
-      {
-        "t": "p",
-        "x": "الفكرة بدأت مع صلاح الدين الأيوبي (حكم 1169-1193): بنى سور القاهرة، وعمل قناة على السور تنقل الماء، بترفعه سواقي من بئر، لحد القلعة للشرب وري الحقول [1]."
-      },
-      {
-        "t": "img",
-        "alt": "قناطر السور من جهة أخرى.",
-        "src": "assets/img/stories/cairo-citadel-aqueduct-2.jpg",
-        "credit": "الصورة: R Prazeres، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "اللي بنشوفه النهارده"
-      },
-      {
-        "t": "p",
-        "x": "السور الحالي من العصر المملوكي، بين 1312 و1508. الراعي الأول السلطان الناصر محمد بن قلاوون، والتاني السلطان قنصوه الغوري [1]."
-      },
-      {
-        "t": "img",
-        "alt": "برج مأخذ الماء عند النيل.",
-        "src": "assets/img/stories/cairo-citadel-aqueduct-3.jpg",
-        "credit": "الصورة: {Ashashyou، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "والمسار بيبدأ من ضفة النيل عند فم الخليج، وينتهي عند ميدان السيدة عائشة قرب قلعة صلاح الدين [1]. والنهارده الطرق الحديثة قطّعته، يعني المدينة بنت فوقه مش حواليه."
-      },
-      {
-        "t": "p",
-        "x": "وأنا بقولها كمعماري: ده أخطر حاجة بتحصل لبنية تحتية تاريخية. مش الترميم هو المشكلة، المشكلة إن حد يبني في نص المسار وخلاص."
-      },
-      {
-        "t": "img",
-        "alt": "السور في صورة من 1890.",
-        "src": "assets/img/stories/cairo-citadel-aqueduct-6.jpg",
-        "credit": "الصورة: Zangaki (Zangaki Brothers)، رخصة Public domain، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "ليه مهم"
-      },
-      {
-        "t": "p",
-        "x": "سور مجرى العيون مش جسر ولا سور دفاعي. ده منظومة رفع ونقل ماء بطول كيلومترات، مبنية بالحجر، بتشتغل بالجاذبية والسواقي."
-      },
-      {
-        "t": "img",
-        "alt": "برج المأخذ عند فم الخليج.",
-        "src": "assets/img/stories/cairo-citadel-aqueduct-5.jpg",
-        "credit": "الصورة: R Prazeres، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وده بيفكّرني إن العمارة الإسلامية في القاهرة مكانتش مساجد وقصور بس. كانت شبكات ماء كمان، ودي غالبًا اللي مش بتتصوّر."
-      },
-      {
-        "t": "p",
-        "x": "وقيمته المعمارية في التكرار: قنطرة بعد قنطرة بنفس القياس. والتكرار ده هو اللي خلّى السور قابل للترميم على أجزاء من غير ما يفقد شكله."
-      },
-      {
-        "t": "img",
-        "alt": "قناطر السور.",
-        "src": "assets/img/stories/cairo-citadel-aqueduct-4.jpg",
-        "credit": "الصورة: R Prazeres، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "رأيي"
-      },
-      {
-        "t": "p",
-        "x": "المطلوب مش ترميم الحجر بس. المطلوب إعادة تعريف علاقة السور بالمدينة اللي قطعته. من غير كده، هنرمّم حاجة جميلة معزولة."
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Beg%3Bmon01%3B27%3Ben",
-        "name": "Discover Islamic Art (Museum With No Frontiers) — Aqueduct, Cairo",
-        "what": "تاريخ المعلم 1312-1508؛ الرعاة: الناصر محمد بن قلاوون وقنصوه الغوري؛ المسار من فم الخليج إلى السيدة عائشة قرب القلعة؛ الأصل في فكرة صلاح الدين والسواقي والقناة أعلى السور؛ قطع السور بالطرق الحديثة."
-      },
-      {
-        "url": "https://www.archnet.org/sites/2245",
-        "name": "Archnet — Qanatir al-Mamluk",
-        "what": "تسجيل المعلم باسم قناطر المماليك (السور المملوكي) في فم الخليج، وتواريخ 1311 و1505، والعصر المملوكي، وتصنيفه ضمن مجموعات إمداد المياه."
-      }
-    ]
-  },
-  {
     "id": "a33953b6-da29-4522-8d2c-5b32e6bd9b21",
     "slug": "new-administrative-capital",
     "date": "2026-12-17T13:27:15.958954+00:00",
@@ -588,7 +2098,7 @@ window.RZ_DATA = {
     "cover": "assets/img/stories/new-administrative-capital-1.jpg",
     "coverCaption": "مبنى البرلمان المصري في العاصمة الإدارية الجديدة.",
     "coverCredit": "الصورة: Abdelrhman 1990، رخصة CC BY 4.0، عبر ويكيميديا كومنز.",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "مبنى البرلمان في العاصمة الإدارية: قبتان، 108 آلاف متر مربع، وألف مقعد",
     "deck": "افتُتح رسميًا في 3 أبريل 2024 مع أداء اليمين لولاية رئاسية ثالثة. القاعة الرئيسية 108,659 مترًا مربعًا، وقبة فولاذية بقطر 52 مترًا فوقها قبة خرسانية بقطر 57.",
     "body": [
@@ -689,7 +2199,7 @@ window.RZ_DATA = {
     "cover": "assets/img/stories/masdar-city-1.jpg",
     "coverCaption": "مشربية من الخشب تُستخدم في واجهات مدينة مصدر لتظليل النوافذ.",
     "coverCredit": "الصورة: pacificgreen.net، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز.",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "مدينة مصدر: مدينة صحراوية بلا سيارات في الشارع، وأبرد عشر درجات",
     "deck": "فوستر أند بارتنرز صممها على 640 هكتارًا كمدينة منخفضة ومكثفة، بشارع مظلل ورفع الجزء المركزي سبعة أمتار ليلتقط ريح الصحراء. الهدف المعلن: صفر كربون وصفر نفايات.",
     "body": [
@@ -799,7 +2309,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/kanal-brussels-citroen-garage-museum/kanal-brussels-citroen-garage-museum-cover.jpg",
     "coverCaption": "مبنى كانال عند ساحة اليزر في بروكسل، في غاراج سيتروين السابق.",
     "coverCredit": "الصورة: Marc-AntoineV، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«كانال» في بروكسل: غاراج سيتروين يتحول إلى أكبر مشروع متحفي في أوروبا",
     "deck": "40 ألف متر مربع، وثلاثة مبانٍ جديدة داخل الهيكل القديم، وأكثر من 20 ألف متر مربع مجانية للجميع. افتُتح في 28 نوفمبر 2026 بعد سنوات من العمل بمشاركة أكثر من 3400 عامل.",
     "body": [],
@@ -831,7 +2341,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/qaitbay-citadel-alexandria-lighthouse/qaitbay-citadel-alexandria-lighthouse-cover.jpg",
     "coverCaption": "قلعة قايتباي على طرف جزيرة فاروس في الإسكندرية، في موقع منارة الإسكندرية القديمة.",
     "coverCredit": "الصورة: رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز (ملف: Qaitbay citadel Alexandria)",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«قلعة قايتباي»: الحصن الذي قام على أساسات منارة الإسكندرية",
     "deck": "في 1477 أمر السلطان قايتباي ببناء برج على أساسات المنارة القديمة، إحدى عجائب الدنيا السبع، فقام الحصن في عامين. ثم هدمه قصف 1882، وعاد متحفًا بحريًا على طرف جزيرة فاروس.",
     "body": [],
@@ -854,38 +2364,6 @@ window.RZ_DATA = {
     ]
   },
   {
-    "id": "45eb9213-35b5-409d-982e-e1551f8dabdf",
-    "slug": "muhammad-ali-mosque-alabaster",
-    "date": "2026-12-17T13:23:35.417057+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/muhammad-ali-mosque-alabaster/muhammad-ali-mosque-alabaster-cover.jpg",
-    "coverCaption": "جامع محمد علي داخل قلعة صلاح الدين بالقاهرة، بقبابه ومئذنتيه.",
-    "coverCredit": "الصورة: Ahmed Ragheb، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
-    "author": "",
-    "title": "«جامع محمد علي» في القلعة: أول مبنى في القاهرة يتحدث العثمانية",
-    "deck": "بدأ في 1830 على أنقاض قصور مملوكية، وأكمل عباس باشا زخارفه. قبة قطرها 21 مترًا، ومئذنتان بارتفاع 84 مترًا هما الأعلى في مصر، وساعة فرنسية ردّ عليها محمد علي بمسلة رمسيس الثاني.",
-    "body": [],
-    "sources": [
-      {
-        "url": "https://egymonuments.gov.eg/ar/monuments/muhammad-ali-mosque",
-        "name": "وزارة السياحة والآثار — مسجد محمد علي",
-        "what": "الموقع داخل قلعة صلاح الدين، والاسم «جامع الألبستر»، وارتفاع المئذنتين 84 مترًا وأنهما الأعلى في مصر، والطراز التركي وتكوين القبة والأنصاف والقباب الأربع، والمنبران، وضريح محمد علي، وساعة لويس فيليب 1845 ومسلة رمسيس الثاني، مع تاريخ الأمر بالبناء 1265هـ/1848م."
-      },
-      {
-        "url": "https://islamicart.museumwnf.org/database_item.php?id=monument;isl;eg;mon01;21;ar",
-        "name": "Discover Islamic Art — جامع محمد علي باشا الكبير",
-        "what": "بداية البناء 1830 واستمراره حتى وفاة محمد علي 1848، ودفنه في الضريح الذي أعده، وإكمال عباس باشا الأول لأعمال الرخام والنقش والتذهيب وإضافته المقصورة النحاسية، والاقتباس من جامع السلطان أحمد، وإشارة إلى أعمال 1931."
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque",
-        "name": "ويكيبيديا الإنجليزية — Muhammad Ali Mosque",
-        "what": "مخطط باسكال كوست المملوكي 1827 ورفضه، وإعادة البناء 1832 على الطراز العثماني، ومقاييس القبة والمآذن والمواد، وسبب إصرار محمد علي على الألبستر، وتفاصيل ترميم 1931–1939 وكلفته وإعادة الافتتاح."
-      }
-    ]
-  },
-  {
     "id": "56214137-3daf-4fa4-b9b2-cc94a0f63892",
     "slug": "lunuganga-geoffrey-bawa-garden",
     "date": "2026-12-17T13:23:19.102286+00:00",
@@ -895,7 +2373,7 @@ window.RZ_DATA = {
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/lunuganga-geoffrey-bawa-garden/lunuganga-geoffrey-bawa-garden-cover.jpg",
     "coverCaption": "حديقة لونوغانغا في بنتوتا بسريلانكا، البيت والحديقة التي عمل عليها جيفري باوا من 1948.",
     "coverCredit": "الصورة: Labeet، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
-    "author": "",
+    "author": "أحمد رضا",
     "title": "«لونوغانغا»: الحديقة التي بدأها جيفري باوا قبل أن يتعلم العمارة",
     "deck": "اشترى مزرعة مطاط مهجورة في 1948 وهو في التاسعة والعشرين، وأراد حديقة إيطالية في أدغال سيلان، ثم اكتشف أنه لا يعرف كيف يبني. فذهب ليتعلم العمارة، وعاد ليصنع واحدة من أهم مدارس الحداثة الاستوائية.",
     "body": [],
@@ -913,702 +2391,12 @@ window.RZ_DATA = {
     ]
   },
   {
-    "id": "039c950b-a585-4c60-ac14-b48a42cee902",
-    "slug": "shali-siwa-kershif-fortress",
-    "date": "2026-12-17T13:22:37.260693+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/shali-siwa-kershif-fortress/shali-siwa-kershif-fortress-cover.jpg",
-    "coverCaption": "قلعة شالي القديمة فوق البلدة الحديثة في واحة سيوة.",
-    "coverCredit": "الصورة: Michael Hermann، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
-    "author": "",
-    "title": "«شالي»: مدينة سيوة التي بُنيت من الملح والطين وهجرها أهلها بعد ثلاثة أيام مطر",
-    "deck": "قامت شالي على صخرة طبيعية من الكرشيف، خليط الملح والطين وجذوع النخيل، وظلت مسكونة قرونًا. في 1926 هدمها المطر فانتقل أهل سيوة إلى السهل، وفي 2020 عادت إلى الواجهة بمشروع ترميم أوروبي.",
-    "body": [],
-    "sources": [
-      {
-        "url": "https://www.eeas.europa.eu/delegations/egypt/official-inauguration-restored-shali-fortress-siwa-oasis_en",
-        "name": "الاتحاد الأوروبي — بعثة الاتحاد في مصر: افتتاح قلعة شالي المرمّمة",
-        "what": "بيان 6 نوفمبر 2020: المبادرة وتمويلها الأوروبي وتنفيذ شركة البيئة للتنمية، وفترة العمل من 2018 إلى نهاية 2020، وأسماء الوزراء والمحافظ والحضور، وأهداف المشروع في الحفاظ على الكرشيف والسياحة البيئية."
-      },
-      {
-        "url": "https://english.ahram.org.eg/NewsContent/32/99/472383/Heritage/Heritage-special/Preserving-Siwa%E2%80%99s-urban-story.aspx",
-        "name": "أهرام أونلاين — «Preserving Siwa’s urban story»",
-        "what": "31 يوليو 2022: تعريف الكرشيف بأنه خليط الملح والطين، وأن أغرمي وشالي من أقدم قرى الواحة، وكتاب «سيوة: قصة حضرية» لحاتم الطويل ضمن سلسلة ذاكرة المدينة، ونحو 140 رسمًا، ومبادرة الهيئة العامة للتنسيق الحضاري مع المجتمع السيوي، وتاريخ سيوة ومعبد آمون."
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
-        "name": "ويكيبيديا الإنجليزية — Siwa Oasis",
-        "what": "وصف شالي بأنها بُنيت على صخرة طبيعية من الكرشيف وجذوع النخيل، وتضررها من ثلاثة أيام أمطار في 1926 وهجرها، وبقاء مسجد واحد مستخدمًا فيها، وموقع الواحة 19 مترًا تحت سطح البحر ونحو 200 نبع."
-      }
-    ]
-  },
-  {
-    "id": "bc83d572-3e31-4ac1-92d6-aec9ffb490ae",
-    "slug": "bibliotheca-alexandrina",
-    "date": "2026-12-17T13:20:25.122981+00:00",
-    "category": "openings",
-    "verified": "checked",
-    "featured": false,
-    "cover": "assets/img/stories/bibliotheca-alexandrina.jpg",
-    "coverCaption": "مبنى مكتبة الإسكندرية على الميناء القديم.",
-    "coverCredit": "الصورة: Azniv Stepanian، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز.",
-    "author": "",
-    "title": "مكتبة الإسكندرية: قرص مائل بقطر 160 مترًا ونصفه تحت الأرض",
-    "deck": "مشروع سنوهيتا 1989-2001 لم يكن استعادة للمكتبة القديمة، بل مبنى جديد على الميناء القديم: 11 طابقًا، وأربعة ملايين مجلد، وسطح يميل إلى البحر.",
-    "body": [
-      {
-        "t": "p",
-        "x": "أنا بحب المباني اللي بتحل مشكلة بذكاء. مكتبة الإسكندرية واحدة منها، ومش بسبب شكلها."
-      },
-      {
-        "t": "p",
-        "x": "المكتبة قاعد على الميناء القديم في وسط البلد. أرض تاريخية، ومبنى عايز مساحة كبيرة. تعمل إيه؟ [1]"
-      },
-      {
-        "t": "img",
-        "alt": "قاعة القراءة الرئيسية.",
-        "src": "assets/img/stories/bibliotheca-alexandrina-2.jpg",
-        "credit": "الصورة: Ahmedsalahemam، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "الحل: ادفن نص المبنى"
-      },
-      {
-        "t": "p",
-        "x": "المبنى قرص مائل، قطره 160 مترًا، بيرتفع 32 مترًا فوق الأرض، وبينزل 12 مترًا تحتها [1]. يعني جزء كبير من الحجم مدفون، واللي الناس بتشوفه هو السطح المائل."
-      },
-      {
-        "t": "img",
-        "alt": "المبنى من جهة الساحة وبركة الانعكاس.",
-        "src": "assets/img/stories/bibliotheca-alexandrina-3.jpg",
-        "credit": "الصورة: Ahmedsalahemam، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وأنا شايف إن ده أذكى قرار في المشروع كله. لو كانوا بنوا برجًا، كان هيبقى أعلى من الكورنيش وواقف في وش البحر. القرص المائل بيدخل المدينة من غير ما يزاحمها."
-      },
-      {
-        "t": "h2",
-        "x": "البرنامج"
-      },
-      {
-        "t": "img",
-        "alt": "ميناء الإسكندرية الشرقي.",
-        "src": "assets/img/stories/bibliotheca-alexandrina-4.jpg",
-        "credit": "الصورة: Mmelouk، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "11 طابقًا، وتستوعب لحد أربعة ملايين مجلد، وتقدر توصل لتمانية ملايين بالتخزين المكثّف [1]. وجنب القاعات: قبة سماوية، ومتاحف، ومدرسة لعلوم المعلومات، ومرافق للحفظ والترميم [1]."
-      },
-      {
-        "t": "p",
-        "x": "حول المبنى ساحة مفتوحة وبركة انعكاس، وجسر للمشاة بيربط المدينة بجامعة الإسكندرية [1]. المشروع ده مش مكتبة بس، ده مجمع ثقافي في مبنى واحد."
-      },
-      {
-        "t": "img",
-        "alt": "المبنى من الخارج.",
-        "src": "assets/img/stories/bibliotheca-alexandrina-5.jpg",
-        "credit": "الصورة: Argenberg، رخصة CC BY 2.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "من 1989 لـ2001"
-      },
-      {
-        "t": "p",
-        "x": "مكتب سنوهيتا اشتغل على المشروع من 1989 لحد 2001 [1]. وده رقم مهم: مشروع اتناشر سنة، في مدينة ساحلية، على أرض ليها تاريخ. مفيش حد بيصمم حاجة زي دي في شهر."
-      },
-      {
-        "t": "img",
-        "alt": "لوحة تذكارية بافتتاح المكتبة 2002.",
-        "src": "assets/img/stories/bibliotheca-alexandrina-6.jpg",
-        "credit": "الصورة: David Lisbona from Haifa, Israel، رخصة CC BY 2.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "ولو سألتني عن رأيي في الشكل: السطح المائل بيبان في الصور أجمل من أي زاوية تانية. وده مش عيب، ده طبيعة المباني اللي شكلها فكرة."
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://www.snohetta.com/projects/bibliotheca-alexandrina",
-        "name": "Snøhetta — Bibliotheca Alexandrina",
-        "what": "مدة المشروع 1989-2001؛ 11 طابقًا؛ سعة 4 ملايين مجلد وتوسّع إلى 8 ملايين بالتخزين المكثّف؛ الشكل الدائري المائل بقطر 160 مترًا وارتفاع 32 مترًا ونزول 12 مترًا تحت الأرض؛ الساحة وبركة الانعكاس والجسر إلى جامعة الإسكندرية؛ القبة السماوية والمتاحف ومدرسة علوم المعلومات ومرافق الحفظ."
-      }
-    ]
-  },
-  {
-    "id": "a0533cd8-ca66-4b93-9171-ef4829aca378",
-    "slug": "baron-empain-palace",
-    "date": "2026-12-17T13:20:13.922175+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "assets/img/stories/baron-empain-palace.jpg",
-    "coverCaption": "قصر البارون إمبان في مصر الجديدة.",
-    "coverCredit": "الصورة: Jean-Pierre Dalbéra، رخصة CC BY 2.0، عبر ويكيميديا كومنز.",
-    "author": "",
-    "title": "قصر البارون: أول ترميم كامل لمبنى 1911، وأُعيد فتحه في 2020",
-    "deck": "بُني في مصر الجديدة سنة 1911، وظل لعقود مبنى مغلقًا تحيط به الحكايات. أول ترميم كامل له انتهى بإعادة افتتاحه للجمهور في 30 يونيو 2020.",
-    "body": [
-      {
-        "t": "p",
-        "x": "قصر البارون كان لسنين مبنى مقفول، والناس بتحكي عنه حكايات أكتر من اللي بتحكي عن عمارته."
-      },
-      {
-        "t": "p",
-        "x": "أُعيد فتحه للجمهور في 30 يونيو 2020، بعد يوم من افتتاحه رسميًا، وبعد أول ترميم كامل له [1]."
-      },
-      {
-        "t": "img",
-        "alt": "القصر من الشارع في مصر الجديدة.",
-        "src": "assets/img/stories/baron-empain-palace-2.jpg",
-        "credit": "الصورة: Crosskimo، رخصة CC0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "المبنى"
-      },
-      {
-        "t": "p",
-        "x": "الأصل بيرجع لسنة 1911 [1]. وقعد عقود مقفول، وارتبط بحكايات شعبية إنه مسكون وبيُستخدم في طقوس، والحكايات دي اتوثقت في التغطية الصحفية وقت إعادة افتتاحه [1]."
-      },
-      {
-        "t": "img",
-        "alt": "واجهة القصر بتفاصيلها.",
-        "src": "assets/img/stories/baron-empain-palace-3.jpg",
-        "credit": "الصورة: Jean-Pierre Dalbéra from Paris, France، رخصة CC BY 2.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وأنا شايف إن الحكايات دي مش مشكلة، دي جزء من قيمة المكان. المباني القديمة بتاخد معناها من الناس اللي عاشت حواليها، مش من الحجر بس."
-      },
-      {
-        "t": "h2",
-        "x": "الترميم"
-      },
-      {
-        "t": "img",
-        "alt": "برج القصر.",
-        "src": "assets/img/stories/baron-empain-palace-4.jpg",
-        "credit": "الصورة: Ahmedsamirhamadah، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "الترميم اتعمل بالتعاون مع هيئة الهندسة للقوات المسلحة وشركة المقاولون العرب، بميزانية تجاوزت 100 مليون جنيه [1]."
-      },
-      {
-        "t": "p",
-        "x": "وبعد الافتتاح، القصر اتفتح من 9 الصبح لـ6 المغرب لمدة أسبوعين، بحد أقصى عشرة زوار في كل قاعة [1]. القيد ده نفسه بيقول حاجة: ده قصر سكني، مش متحف مبني لزحمة."
-      },
-      {
-        "t": "img",
-        "alt": "السلم الداخلي.",
-        "src": "assets/img/stories/baron-empain-palace-6.jpg",
-        "credit": "الصورة: Ahmedsamirhamadah، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "اللي يهمني في الحكاية"
-      },
-      {
-        "t": "p",
-        "x": "مش كل يوم في القاهرة مبنى من 1911 ينجو، ويتقفل، وبعدها يترمّم بالكامل بدل ما يتهد. والقرار هنا اقتصادي أكتر منه معماري: أكتر من 100 مليون جنيه لمبنى مش بيولّد إيراد مباشر، فبيتحسب كموقع سياحي ومعرض لتاريخ مصر الجديدة [1]."
-      },
-      {
-        "t": "img",
-        "alt": "نقوش داخلية في القصر.",
-        "src": "assets/img/stories/baron-empain-palace-5.jpg",
-        "credit": "الصورة: Ahmedsamirhamadah، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "والسؤال الحقيقي في ملفات الترميم عندنا مش «إزاي نرمّم»، السؤال «مين هيدفع ومين هيدير بعد الترميم». من غير إجابة للسؤال ده، كل ترميم بيتحول لمبنى مقفول تاني بعد سنين."
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://english.ahram.org.eg/News/373255.aspx",
-        "name": "Ahram Online — Egypt reopens Baron Empain Palace",
-        "what": "إعادة الفتح للجمهور 30 يونيو 2020 بعد افتتاح رسمي في 29 يونيو؛ المبنى الأصلي من 1911؛ أول ترميم كامل؛ التعاون مع هيئة الهندسة للقوات المسلحة والمقاولون العرب بميزانية تجاوزت 100 مليون جنيه؛ الحكايات الشعبية عن القصر؛ مواعيد الزيارة وحد أقصى عشرة زوار لكل قاعة."
-      }
-    ]
-  },
-  {
-    "id": "8caf5229-346f-44d8-b895-54a80e0b9044",
-    "slug": "new-gourna-hassan-fathy",
-    "date": "2026-12-17T13:20:12.120799+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "assets/img/stories/new-gourna.jpg",
-    "coverCaption": "القرنة الجديدة على البر الغربي في الأقصر.",
-    "coverCredit": "الصورة: Egraf، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز.",
-    "author": "",
-    "title": "القرنة الجديدة: قرية بنى حسن فتحي نصفها فقط، وبقيت درسًا",
-    "deck": "بين 1946 و1952 صمم حسن فتحي قرية لنقل أهل القرنة من فوق مقابر طيبة. لم تكتمل، ولم ينتقل معظم الأهالي، ومع ذلك صارت مرجعًا عالميًا في البناء بالطين والمواد المحلية.",
-    "body": [
-      {
-        "t": "p",
-        "x": "القرنة الجديدة مشروع فشل، وده اللي بيخلّيه مهم."
-      },
-      {
-        "t": "p",
-        "x": "حسن فتحي (1900-1989) صمّم وبنى جزءًا من القرية بين 1946 و1952، في الأقصر على البر الغربي، جوه موقع طيبة المسجل في التراث العالمي [1]."
-      },
-      {
-        "t": "img",
-        "alt": "القرنة القديمة على جبانة طيبة.",
-        "src": "assets/img/stories/new-gourna-hassan-fathy-2.jpg",
-        "credit": "الصورة: Bernard Gagnon، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "ليه اتبنت"
-      },
-      {
-        "t": "p",
-        "x": "عشان ينقلوا أهل القرنة القديمة اللي عايشين فوق المقابر في جبانة طيبة، وده كان حلًا لتقليل الأضرار اللي بتلحق بالمقابر [1]. يعني المشروع بدأ قرار إداري لحماية الآثار، مش فكرة معمارية."
-      },
-      {
-        "t": "img",
-        "alt": "مباني القرية بالقباب والمواد المحلية.",
-        "src": "assets/img/stories/new-gourna-hassan-fathy-3.jpg",
-        "credit": "الصورة: User:Orientalist، رخصة Public domain، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وهنا أول درس: الفكرة اللي بتتحول لمشروع معماري غالبًا بتيجي من بره العمارة."
-      },
-      {
-        "t": "h2",
-        "x": "فتحي عمل إيه"
-      },
-      {
-        "t": "img",
-        "alt": "القرنة على البر الغربي في طيبة.",
-        "src": "assets/img/stories/new-gourna-hassan-fathy-4.jpg",
-        "credit": "الصورة: Olaf Tausch، رخصة CC BY 3.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "القرية إعادة تفسير لنمط عمراني تقليدي، بمواد وتقنيات محلية، وبحساسية للمناخ [1]. وأثبتت إن الاستدامة والتماسك الاجتماعي ممكنين بالعمارة العامية، في زمن كانت «الحركة الحديثة» هي الكلام [1]."
-      },
-      {
-        "t": "p",
-        "x": "وأنا شايف إن ده أهم من أي شكل. الطين والقباب مش «بديل رخيص»، دول قرار مناخي. النهارده مشاريع الاستدامة بترجع لنفس الحكاية، بعد ما سابتها سنين."
-      },
-      {
-        "t": "img",
-        "alt": "شيخ عبد القرنة.",
-        "src": "assets/img/stories/new-gourna-hassan-fathy-5.jpg",
-        "credit": "الصورة: Olaf Tausch، رخصة CC BY 3.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "الحقيقة اللي لازم تتقال"
-      },
-      {
-        "t": "p",
-        "x": "القرية اتبنت جزئيًا بين 1945 و1948 [2]. والتجربة نفسها توصف بأنها «تاريخ مأساوي»، لأن معظم الأهالي ماانتقلوش، والقرية ماكتملتش [2]."
-      },
-      {
-        "t": "img",
-        "alt": "مقابر طيبة فوقها بيوت القرنة القديمة.",
-        "src": "assets/img/stories/new-gourna-hassan-fathy-6.jpg",
-        "credit": "الصورة: User:Orientalist، رخصة Public domain، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وكتاب فتحي «عمارة الفقراء» اتنشر بعد التجربة بنحو عشرين سنة، وركّز على تاريخ القرية دي بالذات [2]. والأرشيف بيقول إن أهمية القرية في الأسئلة اللي طرحتها، أكتر من الحلول اللي حاولت تحلها [2]."
-      },
-      {
-        "t": "p",
-        "x": "وأنا موافق على الجملة دي تمامًا. فيه مشاريع بتنجح في التنفيذ وبتفشل في الفكرة، وفيه مشاريع بتفشل في التنفيذ وبتنجح في الفكرة. القرنة الجديدة من النوع التاني."
-      },
-      {
-        "t": "h2",
-        "x": "النهارده"
-      },
-      {
-        "t": "p",
-        "x": "القرية داخلة في مشروع حماية تقوده اليونسكو جوه موقع طيبة [1]. والحماية نفسها اعتراف إن التجربة جزء من التراث المعماري المصري، مش محاولة فاشلة من الخمسينيات."
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://whc.unesco.org/en/activities/637/",
-        "name": "UNESCO World Heritage Centre — Safeguarding Hassan Fathy's New Gourna Village",
-        "what": "موقع القرية داخل موقع طيبة؛ تصميم وبناء حسن فتحي بين 1946 و1952؛ الهدف نقل أهل القرنة من فوق المقابر؛ إعادة تفسير النمط التقليدي والمواد والتقنيات المحلية والحساسية المناخية؛ وصفها كنموذج للاستدامة والتماسك الاجتماعي؛ مشروع الحماية الذي تقوده اليونسكو."
-      },
-      {
-        "url": "https://www.archnet.org/sites/90",
-        "name": "Archnet — New Gourna Village",
-        "what": "البناء الجزئي بين 1945 و1948؛ وصف التجربة بأنها تاريخ مأساوي؛ كتاب «عمارة الفقراء» ونشره بعد التجربة بنحو عشرين عامًا؛ أن أهمية القرية في الأسئلة التي تطرحها أكثر من الحلول."
-      }
-    ]
-  },
-  {
-    "id": "5ee9f881-0d8d-44f6-8c80-8db81faa8994",
-    "slug": "ibn-tulun-mosque",
-    "date": "2026-12-17T13:20:10.349544+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "assets/img/stories/ibn-tulun-mosque.jpg",
-    "coverCaption": "مسجد أحمد بن طولون في القاهرة من الجو.",
-    "coverCredit": "الصورة: K. A. C. Creswell، ملكية عامة (Public domain)، عبر ويكيميديا كومنز.",
-    "author": "",
-    "title": "مسجد ابن طولون: المبنى الوحيد الباقي من مدينة كاملة",
-    "deck": "بُني في القرن التاسع كمسجد جامع لمدينة القطائع، ثم هُدمت المدينة سنة 905 وبقي المسجد وحده. مئذنته الحلزونية الحالية ليست الأصلية: أعاد بناءها السلطان لاجين سنة 1296.",
-    "body": [
-      {
-        "t": "p",
-        "x": "أغرب حاجة في مسجد ابن طولون إنه فضل لوحده."
-      },
-      {
-        "t": "p",
-        "x": "أحمد بن طولون اتعبط لمصر سنة 868 واليًا على الفسطاط، وبعد أقل من سنتين بقى واليًا على البلد كلها، وبعدها امتنع عن إرسال الخراج للعباسيين وبقى مستقل. أسرته حكمت مصر 135 سنة لحد 905 [1]."
-      },
-      {
-        "t": "img",
-        "alt": "صحن المسجد وأروقته.",
-        "src": "assets/img/stories/ibn-tulun-mosque-2.jpg",
-        "credit": "الصورة: Gerd Eichmann، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "مدينة كاملة اختفت"
-      },
-      {
-        "t": "p",
-        "x": "ابن طولون بنى مدينة جديدة على نتوء صخري اسمه جبل يشكر شمال شرق الفسطاط، بعد ما شال مقبرة مسيحية ويهودية كانت على التل [1]. سماها «القطائع»، على تقسيمات الأرض اللي سكنت فيها كل جماعة من أتباعه [1]."
-      },
-      {
-        "t": "img",
-        "alt": "المئذنة الحلزونية التي أعاد بناءها لاجين سنة 1296.",
-        "src": "assets/img/stories/ibn-tulun-mosque-3.jpg",
-        "credit": "الصورة: Abdo tahoon، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وفي 905 رجع العباسيون، فهدموا المدينة وسوّوها بالأرض. واللي فضل من كل ده هو المسجد اللي كان في نصها [1]."
-      },
-      {
-        "t": "p",
-        "x": "أنا بقف قدام الحكاية دي كل مرة. مدينة كاملة تختفي، ومبنى واحد يفضل، والمبنى ده يبقى هو الدليل الوحيد إن المدينة كانت موجودة."
-      },
-      {
-        "t": "img",
-        "alt": "المسجد من الداخل.",
-        "src": "assets/img/stories/ibn-tulun-mosque-4.jpg",
-        "credit": "الصورة: Holger Uwe Schmitt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "البناء"
-      },
-      {
-        "t": "p",
-        "x": "المسجد مبني بالكامل من الطوب الأحمر المحروق المكسو بالجص المنحوت، وله زيادات (مساحات مفتوحة حواليه) وسقف على أروقة ودعامات [1]. وأنا شايف إن ده مش تفصيل إنشائي بس، ده أسلوب مدينة كاملة جاية من سامراء، موطن ابن طولون [1]."
-      },
-      {
-        "t": "img",
-        "alt": "قاعة الصلاة.",
-        "src": "assets/img/stories/ibn-tulun-mosque-5.jpg",
-        "credit": "الصورة: Holger Uwe Schmitt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "المئذنة"
-      },
-      {
-        "t": "p",
-        "x": "المئذنة الحلزونية اللي بنشوفها دلوقتي مش الأصلية. هي إعادة بناء من السلطان لاجين سنة 1296 [1]. وفي المصادر إن لاجين كان من اللي شاركوا في اغتيال السلطان الأشرف خليل، وإنه نذر يرمّم المسجد لو نجا وهو مستخبي فيه [1]."
-      },
-      {
-        "t": "img",
-        "alt": "بين أعمدة المسجد.",
-        "src": "assets/img/stories/ibn-tulun-mosque-6.jpg",
-        "credit": "الصورة: Abdo tahoon، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "يعني المئذنة اللي بنصوّرها كل يوم هي نذر راجل خايف. الحكاية دي مش في أي كتاب معمار، لكنها في قلب المبنى."
-      },
-      {
-        "t": "h2",
-        "x": "اللي بنى واللي رمّم"
-      },
-      {
-        "t": "p",
-        "x": "قبة نافورة الوضوء اتبنت على موقع «الفوارة» اللي بناها ابن طولون واتحرقت سنة 986، وكانت وظيفتها زخرفية بحتة [1]. ومرافق الوضوء الأصلية والعيادة كانوا جوه الزيادة، لأسباب صحية [1]."
-      },
-      {
-        "t": "p",
-        "x": "والترميم اللي حصل سنة 1999 ماسابش كتير من الجص الأصلي، والصحن اتبلّط، والنافورة اتكسّت بالرخام الأسود [1]. فلو حد قالك إن المسجد «زي ما كان»، ده مش دقيق. المبنى أصلي، والسطح مش أصلي."
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://www.archnet.org/sites/1522",
-        "name": "Archnet — Jami' ibn Tulun",
-        "what": "سيرة ابن طولون (868، الاستقلال، حكم الأسرة 135 عامًا حتى 905)؛ تأسيس القطائع على جبل يشكر؛ هدم المدينة 905 وبقاء المسجد؛ الطوب الأحمر والجص المنحوت والزيادات والأروقة على دعامات؛ المئذنة الحلزونية من إعادة بناء لاجين 1296؛ الفوارة التي أحرقت 986؛ ترميم 1999."
-      }
-    ]
-  },
-  {
-    "id": "cb597e9d-aa95-41fd-a5dc-f320c085820c",
-    "slug": "abu-simbel-rescue",
-    "date": "2026-12-17T13:18:27.343204+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": false,
-    "cover": "assets/img/stories/abu-simbel-rescue.jpg",
-    "coverCaption": "معبد أبو سمبل الكبير بواجهته وأربعة تماثيل لرمسيس الثاني.",
-    "coverCredit": "الصورة: Than217، ملكية عامة (Public domain)، عبر ويكيميديا كومنز.",
-    "author": "",
-    "title": "أبو سمبل: كيف فُكِّك معبد من الصخر وأُعيد تركيبه على ارتفاع 60 مترًا",
-    "deck": "بين 1960 و1980 نقلت حملة دولية معابد النوبة قبل أن يغرقها بحيرة السد العالي. معبد رمسيس الثاني لم يُنقل إلى مكان آخر فقط، بل رُفع 60 مترًا فوق موقعه الأصلي.",
-    "body": [
-      {
-        "t": "p",
-        "x": "فيه مشاريع بتخلّيك تحترم المهنة. مشروع أبو سمبل واحد منها."
-      },
-      {
-        "t": "p",
-        "x": "تخيل معايا: معبد منحوت في الصخر، وقرار دولة إنها تبني سدًا، والماء هيغطي المعبد. الحل إيه؟ [1]"
-      },
-      {
-        "t": "img",
-        "alt": "تفكيك تماثيل المعبد الكبير أثناء حملة الإنقاذ في الستينيات.",
-        "src": "assets/img/stories/abu-simbel-rescue-2.jpg",
-        "credit": "الصورة: UNESCO، رخصة CC BY-SA 3.0 igo، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "البداية"
-      },
-      {
-        "t": "p",
-        "x": "قرار بناء السد العالي اتاخد سنة 1954. وفي 1959 طلبت مصر والسودان من اليونسكو المساعدة في إنقاذ آثار النوبة [2]."
-      },
-      {
-        "t": "img",
-        "alt": "معبد نفرتاري بجوار المعبد الكبير.",
-        "src": "assets/img/stories/abu-simbel-rescue-3.jpg",
-        "credit": "الصورة: Than217 at English Wikipedia، رخصة Public domain، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وفي 8 مارس 1960 أُطلق النداء الدولي، واتشكلت لجنة تنفيذية وصندوق ائتمان [1][2]. الحملة قعدت عشرين سنة، وخلصت في 10 مارس 1980، ووصفتها اليونسكو بـ«نجاح كامل ومذهل» [2]."
-      },
-      {
-        "t": "h2",
-        "x": "اللي كان على وشك يغرق"
-      },
-      {
-        "t": "img",
-        "alt": "نموذج يوضح الموقع الأصلي للمعبد.",
-        "src": "assets/img/stories/abu-simbel-rescue-4.jpg",
-        "credit": "الصورة: Zureks، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "المعبد الكبير في أبو سمبل منحوت من القرن الثالث عشر قبل الميلاد، وأربعة تماثيل لرمسيس الثاني واقفة قدامه، كل واحد 21 مترًا [1]. وجنبها معابد تانية: فيلة، وكلابشة، وبيت الوالي، والدكة، والسبوع، وعمادة، ودير، ومقبرة بنّوت في عنيبة، ومعابد في السودان [1]. والماء كان هيرتفع حوالي خمسين مترًا فوق المواقع دي [1]."
-      },
-      {
-        "t": "h2",
-        "x": "القرار"
-      },
-      {
-        "t": "img",
-        "alt": "المعبد الصغير في أبو سمبل.",
-        "src": "assets/img/stories/abu-simbel-rescue-5.jpg",
-        "credit": "الصورة: Holger Uwe Schmitt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "الخطة اللي وضعها خبراء اليونسكو كانت جذرية: نفكّك المعبد، ننقله، ونركّبه تاني [1]. وأنا بقولها بصراحة: ده قرار عنيف. تفكيك معبد منحوت في الصخر مش ترميم، ده عملية جراحية."
-      },
-      {
-        "t": "p",
-        "x": "وأبو سمبل نفسها مترحّلتش لمكان تاني. اترجعت في نفس الموقع بس 60 مترًا فوقه [3]. فيلة راحت جزيرة أجيليكا، وكلابشة وبيت الوالي راحوا جنب السد، ودكة والمحرقة والسبوع راحوا موقع السبوع القديم، وعمادة ودير ومقبرة بنّوت راحوا موقع عمادة [3]."
-      },
-      {
-        "t": "img",
-        "alt": "نموذج يوضح الموضعين القديم والجديد.",
-        "src": "assets/img/stories/abu-simbel-rescue-6.jpg",
-        "credit": "الصورة: The original uploader was Asb at German Wikipedia.، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "حوالي تلاتين دولة شكّلت لجان وطنية ساعدت [1]. وهنا الحكاية الحقيقية: المعبد اتحمى لأن حد قرر إنه مش ملك دولة واحدة."
-      },
-      {
-        "t": "h2",
-        "x": "اللي فضل"
-      },
-      {
-        "t": "p",
-        "x": "آثار النوبة من أبو سمبل لفيلة مسجلة في التراث العالمي من 1979 [1]. وفي 1982 بدأت حملة لإنشاء متحف النوبة في أسوان والمتحف القومي للحضارة في القاهرة [2]."
-      },
-      {
-        "t": "p",
-        "x": "الدرس بالنسبالي مش في شكل المعبد. الدرس إن البديل كان التوثيق وبعدها الغرق. واختاروا التفكيك. وأنا شايف إن ده أنضف من إنك تسيب حاجة تغرق وتسجّلها في كتاب."
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://whc.unesco.org/en/story-abu-simbel/",
-        "name": "UNESCO World Heritage Centre — Working Together: Abu Simbel",
-        "what": "تماثيل رمسيس الثاني الأربعة بارتفاع 21 مترًا والنحت في القرن الثالث عشر قبل الميلاد؛ خطر الغرق بسبب السد العالي؛ نداء 8 مارس 1960؛ نحو ثلاثين دولة شكّلت لجانًا وطنية؛ خطة التفكيك والنقل وإعادة التركيب؛ تسجيل آثار النوبة في التراث العالمي منذ 1979."
-      },
-      {
-        "url": "https://whc.unesco.org/en/activities/172/",
-        "name": "UNESCO — International Campaign to Save the Monuments of Nubia",
-        "what": "قرار بناء السد العالي 1954، طلب مصر والسودان 1959، انتهاء الحملة في 10 مارس 1980؛ وحملة 1982 لإنشاء متحف النوبة والمتحف القومي للحضارة."
-      },
-      {
-        "url": "https://whc.unesco.org/en/activities/173/",
-        "name": "UNESCO — The Rescue of Nubian Monuments and Sites",
-        "what": "قائمة المعابد والمعالم المنقولة ومواقعها الجديدة: فيلة إلى أجيليكا، بيت الوالي وكلابشة، دكة والمحرقة والسبوع، عمادة ودير ومقبرة بنّوت، وأبو سمبل في موقعها الأصلي ولكن 60 مترًا فوقه؛ وارتفاع الماء نحو خمسين مترًا."
-      }
-    ]
-  },
-  {
-    "id": "206e365b-d2d6-42c3-a2d6-63514c78ce0e",
-    "slug": "grand-egyptian-museum",
-    "date": "2026-12-17T13:17:07.112452+00:00",
-    "category": "openings",
-    "verified": "checked",
-    "featured": false,
-    "cover": "assets/img/stories/grand-egyptian-museum.jpg",
-    "coverCaption": "مدخل المتحف المصري الكبير عند هضبة الجيزة.",
-    "coverCredit": "الصورة: Mohamed abdelzaher، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز.",
-    "author": "",
-    "title": "المتحف المصري الكبير: 117 فدانًا بجوار الأهرام، ومشروع أخذ ثلاثة وثلاثين عامًا",
-    "deck": "افتُتح في 1 نوفمبر 2025 بعد أكثر من عشرين عامًا من البناء. الجدول الزمني نفسه هو الخبر: قرار 1992، مسابقة 2003، بناء 2005، ترميم 2010، افتتاح 2025.",
-    "body": [
-      {
-        "t": "p",
-        "x": "أنا معماري، ومتحف بهذا الحجم مش مجرد مبنى بيفرحني. بيفرحني إن حد صممه وبناه واستنى عشرين سنة لحد ما الناس تدخله [2]."
-      },
-      {
-        "t": "p",
-        "x": "المتحف المصري الكبير فتح أبوابه في 1 نوفمبر 2025. أول ما تقف قدامه، الرقم اللي في دماغك مش عدد القاعات، بل الوقت: 1992 قرار الموقع، 2002 حجر الأساس، 2003 مسابقة التصميم، وبعدها بناء وترميم وافتتاح [1]."
-      },
-      {
-        "t": "img",
-        "alt": "السلّم العظيم داخل المتحف.",
-        "src": "assets/img/stories/grand-egyptian-museum-2.jpg",
-        "credit": "الصورة: Richard Mortel from Riyadh, Saudi Arabia، رخصة CC BY 2.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "الموقع قبل المبنى"
-      },
-      {
-        "t": "p",
-        "x": "117 فدانًا جنب أهرامات الجيزة [1]. القرار ده مش تفصيلة في المشروع، ده المشروع نفسه. المتحف مش بيحكي عن الحضارة المصرية وهو قاعد في مكان بعيد عنها؛ هو قاعد جنبها."
-      },
-      {
-        "t": "img",
-        "alt": "قاعة العرض الرئيسية قبل الافتتاح الكامل.",
-        "src": "assets/img/stories/grand-egyptian-museum-3.jpg",
-        "credit": "الصورة: Habib M'henni، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وأنا شايف إن ده أصعب قرار في المشروع كله. أي مبنى جنب الأهرامات هيتقارن بيها، فإما تسكت وتختفي، أو تحاول تنافس. الاتنين غلط."
-      },
-      {
-        "t": "h2",
-        "x": "مين صممه"
-      },
-      {
-        "t": "img",
-        "alt": "قاعة داخل المتحف.",
-        "src": "assets/img/stories/grand-egyptian-museum-4.jpg",
-        "credit": "الصورة: Dr Korom، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "سنة 2003 فاز المكتب الأيرلندي هينيغان بينغ بالمسابقة الدولية لتصميم المتحف [1]. والبناء بدأ بين 2005 و2008، وافتُتح مركز الترميم سنة 2010 [1]."
-      },
-      {
-        "t": "p",
-        "x": "لاحظ الترتيب: الترميم قبل العرض. ده ترتيب صح. متحف من غير مركز ترميم هو مخزن كبير بشكل جميل."
-      },
-      {
-        "t": "img",
-        "alt": "تمثال رمسيس الثاني في القاعة الكبرى.",
-        "src": "assets/img/stories/grand-egyptian-museum-5.jpg",
-        "credit": "الصورة: Holger Uwe Schmitt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "h2",
-        "x": "اللي دخل الأول"
-      },
-      {
-        "t": "p",
-        "x": "في 2018 استقر تمثال رمسيس الثاني في القاعة الكبرى، وكان أول قطعة تحتل قلب المتحف [1]. التمثال ده كان واقف سنين في ميدان باسمه وسط القاهرة قبل ما ينتقل [2]."
-      },
-      {
-        "t": "img",
-        "alt": "المتحف من الخارج.",
-        "src": "assets/img/stories/grand-egyptian-museum-6.jpg",
-        "credit": "الصورة: NAHEDISMAEIL66، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز."
-      },
-      {
-        "t": "p",
-        "x": "وبعدها الفتح على دفعات: السلّم العظيم جزئيًا في 2023، القاعات الرئيسية جزئيًا في 2024، وبعدها الافتتاح الكامل [1]. وأنا بحب الحكاية دي، لأنها بتقول إن المتحف مش حدث واحد، بل مشروع بيكبر قدام الناس."
-      },
-      {
-        "t": "h2",
-        "x": "اللي جوه"
-      },
-      {
-        "t": "p",
-        "x": "الثقل الأكبر هو كنوز مقبرة توت عنخ آمون، المكتشفة في 1922: القناع الذهبي والعرش والتابوت وآلاف القطع [2]. المتحف بيقدّم نفسه كأكبر متحف في العالم مخصص للحضارة المصرية القديمة، من عصور ما قبل التاريخ لنهاية العصرين اليوناني والروماني [1]."
-      },
-      {
-        "t": "h2",
-        "x": "رأيي"
-      },
-      {
-        "t": "p",
-        "x": "العشرين سنة اللي خدها المشروع مكانتش بناء متصل. العمل اتعطّل بسبب 2011 والجائحة والحروب اللي حوالينا [2]. وده أهم درس معماري في الحكاية: المشاريع الكبيرة مش بتتأخر لأن التصميم صعب، بتتأخر لأن الدنيا حوالين الموقع بتتغير."
-      },
-      {
-        "t": "p",
-        "x": "ولو سألتني، المتحف ده هيتقيّم بعد سنين مش بعد أسبوع. المهم مش صورة الافتتاح، المهم هل الناس هترجعله تاني."
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://gem.eg/about/museum-story/",
-        "name": "المتحف المصري الكبير — الموقع الرسمي: قصة المتحف",
-        "what": "الجدول الزمني الرسمي: تخصيص 117 فدانًا سنة 1992، حجر الأساس 2002، فوز هينيغان بينغ بالمسابقة 2003، البناء 2005-2008، مركز الترميم 2010، تمثال رمسيس الثاني 2018، السلّم العظيم 2023، القاعات 2024، الافتتاح 1 نوفمبر 2025؛ ووصف المتحف كأكبر متحف مخصص للحضارة المصرية القديمة."
-      },
-      {
-        "url": "https://www.reuters.com/world/africa/egypt-opens-colossal-new-antiquities-museum-after-two-decade-wait-2025-11-01/",
-        "name": "Reuters — افتتاح المتحف المصري الكبير",
-        "what": "الافتتاح في 1 نوفمبر 2025 بعد أكثر من عشرين عامًا من البناء، وتعطّل العمل بسبب أحداث 2011 والجائحة والحروب في الدول المجاورة؛ كنوز توت عنخ آمون والقناع الذهبي والعرش والتابوت؛ وانتقال تمثال رمسيس الثاني من ميدانه وسط القاهرة إلى بهو المتحف."
-      }
-    ]
-  },
-  {
     "id": "1a4cf0d7-c4ba-43cf-8759-29f15a325248",
     "slug": "pharaonic",
     "date": "2026-12-15T23:46:04.64743+00:00",
     "category": "heritage",
     "verified": "checked",
-    "featured": true,
+    "featured": false,
     "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/c1797378186420-cover.jpg",
     "coverCaption": "",
     "coverCredit": "الصورة: شركة DEZN",
@@ -1950,242 +2738,6 @@ window.RZ_DATA = {
         "url": "https://www.archpaper.com/2026/12/kengo-kuma-kai-water-culture-house-copenhagen/",
         "name": "The Architect's Newspaper",
         "what": "«Kengo Kuma's KAI Water Culture House opens in Copenhagen with ten indoor and outdoor pools»، 15 ديسمبر 2026. مسابقة 2015 والوفاق المدني على السباحة، ومعاني الاسم (kaj/البحر والصدفة واللقاء)، و403 نوافذ و«كوموريبي»، وماصّات الصوت خلف الطوب، والمضخات الحرارية (عشرة آبار، 820 قدمًا)، وتصريحا إيكيغوتشي وسورين هيالمر تومسن وبيتر ليبوناتي بروك، وفكرة مياه البحر الملغاة، و«رفاهية عامة بأسعار بلدية»، والأنشطة البحرية في يوم الافتتاح."
-      }
-    ]
-  },
-  {
-    "id": "4fbfc118-bbcb-4a65-be94-5564f31a7def",
-    "slug": "saqqara-tombs-top-discoveries-2026",
-    "date": "2026-12-14T07:00:00+00:00",
-    "category": "heritage",
-    "verified": "checked",
-    "featured": true,
-    "cover": "assets/img/saqqara.webp",
-    "coverCaption": "مجمع هرم زوسر في سقارة. المقبرتان موضوع الخبر في الجبانة نفسها.",
-    "coverCredit": "الصورة: Vyacheslav Argenberg، رخصة CC BY 4.0، عبر ويكيميديا كومنز.",
-    "author": "أحمد رضا",
-    "title": "«سابو» و«بتاحشبسس»: مقبرتان في سقارة بين أهم عشر اكتشافات في 2026",
-    "deck": "مقبرتان لاثنين من كبار موظفي الأسرة الخامسة في سقارة، أحدهما أول مسؤول من غير العائلة الملكية يتزوج أميرة. والحفر يعيد إليهما ما لم تحفظه الكتب: تخطيط المقبرة كما بُنيت.",
-    "body": [
-      {
-        "t": "p",
-        "x": "في أوائل ديسمبر 2026، أدرجت مجلة «Archaeology» الأمريكية مقبرتي سابو وبتاح شبسس في جبانة سقارة ضمن أهم عشر اكتشافات أثرية في العالم لعام 2026، ووضعت صورة موقع المقبرتين على غلاف عدد يناير/فبراير 2027. وأعلنت وزارة السياحة والآثار المصرية الاختيار في بيان نقلته صحف مصرية في التاسع والعاشر من ديسمبر، وأشارت فيه أيضًا إلى أن نقشًا جداريًا يجسد ملامح سابو ظهر على غلاف النسخة التشيكية من «ناشيونال جيوغرافيك» لشهر ديسمبر 2026."
-      },
-      {
-        "t": "p",
-        "x": "الاختيار ليس اكتشافًا جديدًا. البعثة التشيكية التابعة للمعهد التشيكي لعلم المصريات بجامعة تشارلز، برئاسة ميروسلاف بارتا، كانت قد أعلنت إعادة اكتشاف المقبرتين في أكتوبر 2026، بعد زيارة وزير السياحة والآثار شريف فتحي للموقع. لكن القائمة السنوية، التي ضمت هذا العام مواقع من هيركولانيوم إلى كوازولو ناتال وألاسكا، أعادت الخبر إلى الواجهة، ووضعت الجبانة المصرية في صدارة الاهتمام الدولي مرة أخرى."
-      },
-      {
-        "t": "p",
-        "x": "كتب مادة العدد جاريت لوبيل، والتقط صوره بيتر كوشاريك، ونشرت المجلة إلى جانب اختيار سقارة تسعة اكتشافات أخرى بينها لفائف هيركولانيوم وأقدم سهام مسمومة في كوازولو ناتال ونقوش مايانية في شولتون، غواتيمالا وسفينة قديمة قرب كيكوفا التركية."
-      },
-      {
-        "t": "h2",
-        "x": "مقبرتان عادتا إلى الضوء"
-      },
-      {
-        "t": "p",
-        "x": "كشف المقبرتين أول مرة عالم الآثار الفرنسي أوغست مارييت، مؤسس مصلحة الآثار المصرية، بين عامي 1858 و1860. تختلف الروايات في العدد الذي سجله مارييت: بيان الوزارة في أكتوبر يتحدث عن نحو 160 مقبرة من عصر الدولة القديمة، بينما تذكر مجلة «Archaeology» نحو 150. لكن الروايات تتفق على أن عمله لم يكن كاملًا. اقتصر الحفر على أجزاء من المقابر، هي مقاصير القرابين والسراديب وبعض حجرات الدفن، دون استكمال بقية العناصر المعمارية أو توثيقها توثيقًا شاملًا، ثم غطتها الرمال واختفت معالمها."
-      },
-      {
-        "t": "p",
-        "x": "ظلت مواقع المقابر مجهولة أكثر من قرن ونصف. تقول ريناتا لاندجرافوفا، مديرة المعهد التشيكي لعلم المصريات، إن الخرائط القديمة كانت تشير إلى مواقعها إشارة خاطئة، وإنها «كان لا بد أن تُكتشف من جديد حرفيًا». وهذا ما فعلته البعثة التشيكية: أعادت تحديد موقع مقبرة بتاح شبسس بالاستعانة بصور الأقمار الصناعية والمسح الميداني، ثم وصلت إلى حجرة الدفن."
-      },
-      {
-        "t": "h2",
-        "x": "رجلان في خدمة بتاح"
-      },
-      {
-        "t": "p",
-        "x": "المقبرتان لأب وابنه: سابو وبتاح شبسس، وقد خدما ملوك الأسرة الخامسة، التي يؤرخ لها علماء الآثار بنحو 2465 إلى 2323 قبل الميلاد، بوصفهما كاهنين للإله بتاح، معبود منطقة منف، إلى جانب مناصب إدارية ودينية أخرى رفيعة. ويحدد بيان الوزارة مسار بتاح شبسس: خدم في عهد أربعة ملوك، هم ساحورع ونفر إير كارع ورع نفر أف ونيوسر رع، أي أنه ظل في موقعه عبر انتقال العرش أكثر من مرة."
-      },
-      {
-        "t": "p",
-        "x": "هذه التفاصيل كانت معروفة قبل الحفر، لكن ما لم يكن معروفًا هو المقابر نفسها. يقول بارتا في حديثه لمجلة «Archaeology»: «كثير من أصحاب هذه المقابر دخلوا كتب التاريخ المصري دون أن نفهم دورهم فهمًا كاملًا، وكثير منهم أساسي لفهم فترات محورية كانت فيها الدولة المصرية تشهد تغيرًا سريعًا. كنا نعرف أسماءهم وألقابهم، لكن معلوماتنا عن عمارة مقابرهم وتاريخها كانت محدودة جدًا»."
-      },
-      {
-        "t": "h2",
-        "x": "ما تقوله الجدران"
-      },
-      {
-        "t": "p",
-        "x": "تبلغ أبعاد مقبرة سابو 54 مترًا طولًا و28 مترًا عرضًا، ويقدر ارتفاعها الأصلي بنحو خمسة أمتار. تقع شمال مقبرة ابنه، وتتميز واجهاتها الخارجية بزخارف معمارية تحاكي واجهات القصور الملكية. وفي مقصورة القرابين نقوش بارزة بحالة حفظ جيدة، تصور سابو وابنه بتاح شبسس وهما يشرفان على مواكب حاملي القرابين. وتصف مجلة «Artnews» هذه الواجهات بأنها انعكاس للمكانة العالية التي بلغها صاحب المقبرة، وهو تفسير للمعنى لا وصف للحجر."
-      },
-      {
-        "t": "p",
-        "x": "مقبرة بتاح شبسس أكبر مساحة: تمتد على أكثر من 900 متر مربع، وتضم حجرة للقرابين ومدخلًا مزينًا بنقوش تصور مواكب حاملي القرابين ومشاهد ذبح الأضاحي. ويصل الحفر إلى حجرة الدفن عبر ممر هابط ضخم من الجهة الشرقية. ويقول محمد مجاهد، نائب رئيس البعثة، إن النقوش الجدارية في المقبرتين تتميز بحالة حفظ استثنائية وإتقان فني يضاهي نظيره في المقابر الملكية، وتضم مشاهد لأفراد الأسرة ومواكب القرابين ومشاهد من الحياة اليومية والدينية."
-      },
-      {
-        "t": "p",
-        "x": "هنا يصبح الأمر أكثر من جمال: مقبرة موظف كبير بزخارف استعارها من واجهات القصور الملكية، ونقوش تنافس نقوش الملوك، سؤال عن الحدود بين ما هو ملكي وما هو خاص في الدولة القديمة. البعثة لم تنشر بعد دراسة كاملة تجيب عن هذا السؤال، لكن بيان الوزارة نفسه يقرأ الزخارف الملكية على مقبرة غير ملكية بوصفها تعبيرًا عن المكانة: كبار الموظفين كانوا يبنون لأنفسهم حضورًا بصريًا يقترب من حضور الملك."
-      },
-      {
-        "t": "h2",
-        "x": "مقصورة لم يرها مارييت"
-      },
-      {
-        "t": "p",
-        "x": "أبرز نتائج الحفر، بحسب بارتا، لم تكن مقبرة الأب أو الابن، بل مقصورة قرابين إيخت نفرت، زوجة سابو. المقصورة لم يرها مارييت ولم يوثقها، ووصفها بيان الوزارة بأنها «كانت قد أفلتت من اهتمامه» خلال حفائره الأولى."
-      },
-      {
-        "t": "p",
-        "x": "داخل المقصورة باب وهمي يحمل مناظر لإيخت نفرت مع زوجها وابنيهما بتاح شبسس ورع نفر. ويأتي اسم الابن الثاني في بيان الوزارة «رع نفر»، وتكتبه مجلة «Archaeology» «رانفرف»، وهو اختلاف في نقل الاسم لا في هوية الشخص. ويقول بارتا إن هذه المناظر تضيف معلومات جديدة عن أفراد الأسرة وعلاقاتهم، وهي بالضبط ما لا تحفظه النصوص الإدارية: من كان ابن من، ومن جلس إلى جانب من على جدار المقبرة."
-      },
-      {
-        "t": "h2",
-        "x": "الجسد والتابوت والعمر"
-      },
-      {
-        "t": "p",
-        "x": "في حجرة الدفن، عثر الفريق على تابوت من الحجر الجيري يضم رفات بتاح شبسس. الحجرة سُرقت في العصور القديمة، وفقدت الحلي والمقتنيات الثمينة التي كانت تضمها، كما يقول مجاهد، لكن المومياء نفسها ظلت محفوظة، ووصفتها لاندجرافوفا بأنها شبه سليمة. تولى فريق من علماء الأنثروبولوجيا المصريين فحصها."
-      },
-      {
-        "t": "p",
-        "x": "نتيجة الفحص أن بتاح شبسس توفي عن عمر تجاوز الستين، وهو ما يتوافق مع المعلومات الواردة في نقوش سيرته الذاتية، ويعد عمرًا متقدمًا بمقاييس تلك الفترة. وتذهب رواية الوزارة في بيانها في ديسمبر، وتنقلها عنها صحف مصرية، إلى أن النقوش تشير إلى نحو الثمانين، وهو الرقم نفسه الذي تذكره مجلة «Archaeology». والفارق بين الرقمين ليس تناقضًا بقدر ما هو اختلاف في نوع الدليل: عظام تقول أكثر من ستين، ونص يقول ثمانين. وكلا الرقمين استثنائي بمقاييس تلك الفترة، كما تصفه المصادر."
-      },
-      {
-        "t": "p",
-        "x": "أما المومياء نفسها فقيمتها أبعد من عمر صاحبها. تقول لاندجرافوفا إن فحصها يقدم معلومات مهمة عن التحنيط في عصر الدولة القديمة، وهو موضوع كانت معلوماتنا عنه «مجتزأة» حتى الآن. ويربط بارتا بين هذا وبين ما يسميه ابتكارات في عملية التحنيط ظهرت في نتائج عمل البعثة في السنوات الأخيرة، ولم تنشر تفاصيلها العلمية بعد."
-      },
-      {
-        "t": "h2",
-        "x": "أميرة من خارج العائلة الملكية"
-      },
-      {
-        "t": "p",
-        "x": "تشير السجلات الباقية، بحسب الوزارة، إلى أن بتاح شبسس كان أول مسؤول من خارج العائلة المالكة يتزوج أميرة مصرية، هي خع ماعت ابنة الملك أوسركاف، مؤسس الأسرة الخامسة، الذي حكم في حدود 2465 إلى 2458 قبل الميلاد. وأضافت تغطية عربية اسمًا ملكيًا آخر إلى اسمها، بينما يثبت بيان الوزارة والروايات الإنجليزية اسم خع ماعت وحده."
-      },
-      {
-        "t": "p",
-        "x": "هذا الزواج هو مفتاح قراءة المقبرتين معًا. أب وابن في منصب واحد تقريبًا، وابن يدخل العائلة الملكية بالزواج، ثم مقبرة ابن بمساحة 900 متر مربع وواجهات على طراز القصور. يقرأ بارتا هذا بأنه «بدايات توريث المناصب في مصر»، ويضيف أن الرجلين كانا «أول من مارس الضغط (اللوبي) في التاريخ، في وقت كانت فيه مصالح الجماعات تنمو داخل إدارة الدولة». العبارة الأخيرة تفسير لا اكتشاف: بيان الوزارة لا يقدم دليلًا ماديًا على «اللوبي»، لكنه يقدم ما يجعل السؤال مشروعًا، وهو عائلة واحدة تحتكر مناصب عليا عبر جيلين وتربط نفسها بالعرش."
-      },
-      {
-        "t": "h2",
-        "x": "سقارة التي لم تُغلق ملفاتها"
-      },
-      {
-        "t": "p",
-        "x": "تقع سقارة على بعد نحو 32 كيلومترًا (20 ميلًا) جنوب القاهرة، وكانت الجبانة الرئيسية لمدينة منف، التي تأسست نحو 3100 قبل الميلاد وهُجرت في القرن السابع الميلادي. فيها هرم زوسر المدرج، وهرم أوناس الذي يحوي أقدم نماذج معروفة لنصوص الأهرام، وهرم بيبي الثاني، ومقابر نبلاء مثل مريروكا وبتاح حتب وتي. وفي يوليو 2026 أعلنت بعثة مصرية اكتشاف ثلاث مقابر منحوتة في الصخر تعود إلى الأسرة الثامنة عشرة في جبانة البوباستيون بسقارة."
-      },
-      {
-        "t": "p",
-        "x": "للبعثة التشيكية تاريخ طويل في المنطقة. يشرح المعهد أن العمل بدأ في أبوصير ضمن امتياز مُنح لتشيكوسلوفاكيا مقابل مشاركتها في إنقاذ آثار النوبة عند بناء السد العالي، وأنه أصبح اليوم أكبر امتياز غير مصري في حقول الأهرام. وتستخدم البعثة صور الأقمار الصناعية والمسح ثلاثي الأبعاد منذ سنوات، كما تستخدم شبكات عصبية في بعض التحليلات، وهي أدوات لعبت دورًا في إعادة تحديد موقع مقبرة ضاعت خرائطها."
-      },
-      {
-        "t": "p",
-        "x": "ويقول عمرو الطيب، مدير عام منطقة سقارة الأثرية، إن الكشف من أهم ما أنجزته البعثة التشيكية في عقود عملها بالمنطقة."
-      },
-      {
-        "t": "p",
-        "x": "وفي 27 أكتوبر 2026، بعد يوم من زيارة الوزير، نظّمت السفارة التشيكية بالقاهرة ومعهد علم المصريات أول يوم لعلم المصريات التشيكي في القاهرة، عرض فيه الباحثون نتائجهم على جمهور من علماء الآثار والطلاب والصحافة، وضمّ معرضًا لصور كوشاريك من موقع الحفر."
-      },
-      {
-        "t": "h2",
-        "x": "ما أضافه الاختيار وما لم يضفه"
-      },
-      {
-        "t": "p",
-        "x": "هنأ وزير السياحة والآثار شريف فتحي البعثة على الاختيار، وربطه بالتعاون الأثري الممتد بين مصر والتشيك وبما وصفه، في تصريح نقلته «المصري اليوم»، بأنه «ما لا تزال تزخر به مصر من كنوز أثرية». لكن قيمة الاختيار، في جوهره، تقدير دولي لعمل حفر وتوثيق، لا أنه كشف جديد. فالمقبرتان معروفتان منذ أكتوبر، وما نُشر عنهما حتى الآن بيانات صحفية وتغطية إعلامية، لا تقارير حفر كاملة. الأسئلة المفتوحة كثيرة: النص الكامل لنقوش المقبرتين، وتقرير الأنثروبولوجيا، ونتائج الترميم الجارية، والتفاصيل التي جعلت بارتا يتحدث عن «ابتكارات في التحنيط» دون أن ينشرها."
-      },
-      {
-        "t": "p",
-        "x": "وثمة تفاصيل لا تزال غير محسومة في الروايات المتاحة: عدد مقابر مارييت بين 150 و160، وعمر بتاح شبسس بين «أكثر من ستين» و«نحو ثمانين»، واسم الأميرة الذي يظهر أحيانًا بصيغة مزدوجة. هذه الفروق لا تقلل من قيمة الكشف، لكنها تذكّر بأن ما يصل إلى القارئ في اليوم الأول من أي اكتشاف كبير هو صورة أولية، تُصحح لاحقًا في التقارير العلمية."
-      },
-      {
-        "t": "p",
-        "x": "ما يبقى مؤكدًا أن المقبرتين تعيدان إلى الواجهة سؤالًا قديمًا في دراسة الدولة القديمة: كيف تحول موظفون وكهنة، لا ملوك، إلى طبقة تملك الأرض والنقوش والذاكرة. في سقارة، حيث يقوم هرم زوسر المدرج، لا يزال الحفر يعيد كتابة الفصل الذي يتحدث عن الذين بنوا بجانب الملوك."
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://archaeology.org/issues/january-february-2027/collection/ancient-egyptian-politicos/top-10-discoveries-of-2026/",
-        "name": "Archaeology Magazine",
-        "what": "«Ancient Egyptian Politicos»، بقلم جاريت لوبيل، عدد يناير/فبراير 2027. المصدر الأساسي لتأريخ الأسرة الخامسة (نحو 2465–2323 ق.م)، وعدد المقابر المفقودة (نحو 150)، وتصريحات ميروسلاف بارتا، ووصف النقوش والمومياء، وعمر نحو 80 عامًا، وزواج بتاح شبسس من خع ماعت ابنة أوسركاف (حكم نحو 2465–2458 ق.م)، وعبارة «أول من مارس الضغط في التاريخ»."
-      },
-      {
-        "url": "https://archaeology.org/collection/top-10-discoveries-of-2026/",
-        "name": "Archaeology Magazine",
-        "what": "«Top 10 Discoveries of 2026» (صفحة القائمة الكاملة). قائمة الاكتشافات العشرة كاملة (هيركولانيوم، كوازولو ناتال، شولتون، كيكوفا، آشور، سيفرتبه، ألاسكا وغيرها)، وصورة الغلاف، ومصور البعثة بيتر كوشاريك."
-      },
-      {
-        "url": "https://archaeology.org/news/2026/10/28/old-kingdom-tombs-investigated-in-saqqara/",
-        "name": "Archaeology Magazine",
-        "what": "«Old Kingdom Tombs Investigated in Saqqara»، 28 أكتوبر 2026. نحو 160 مقبرة لمارييت، وأبعاد مقبرة سابو، والباب الوهمي وأسماء الابن الثاني (رانفرف)، وسرقة حجرة الدفن، وعمر يتجاوز الستين."
-      },
-      {
-        "url": "https://cegu.ff.cuni.cz/en/czech-archaeologists-rediscover-the-tombs-of-sabu-and-ptahshepses-at-saqqara/",
-        "name": "المعهد التشيكي لعلم المصريات، جامعة تشارلز",
-        "what": "نشر بيان وزارة السياحة والآثار، 27 أكتوبر 2026. المصدر المرجعي لبيان الوزارة: مارييت 1858–1860، ونحو 160 مقبرة، ومقاصير القرابين والسراديب، وأبعاد المقبرتين (54×28 م، نحو 5 م، أكثر من 900 م²)، وزخارف واجهات القصور الملكية، ومقصورة إيخت نفرت والباب الوهمي، وأسماء الملوك الأربعة، والتابوت الجيري، وسرقة الحجرة، وفحص الأنثروبولوجيا، وتصريحات شريف فتحي وهشام الليثي وبارتا."
-      },
-      {
-        "url": "https://www.almasryalyoum.com/news/details/4393651",
-        "name": "المصري اليوم (بالعربية)",
-        "what": "«اكتشاف أثري جديد في سقارة.. مقبرة بتاح شبسس تكشف أسرارًا عمرها 4 آلاف عام»، 26 أكتوبر 2026. الأسماء العربية الرسمية (سابو، بتاح شبسس، إيخت نفرت، رع نفر، خع ماعت، ساحورع، نفر إير كارع، رع نفر أف، نيوسر رع)، والتفاصيل المعمارية، وتصريح محمد عبد البديع ومحمد مجاهد."
-      },
-      {
-        "url": "https://www.masrawy.com/news/news_egypt/details/2026/10/26/3069074/",
-        "name": "مصراوي",
-        "what": "«السياحة: اكتشاف مقصورة قرابين وحجرة دفن بتابوت أثري في سقارة»، 26 أكتوبر 2026. تفصيل أن حفائر مارييت اقتصرت على مقاصير القرابين والسراديب وبعض حجرات الدفن، وتصريح الوزير عن خطط البعثة."
-      },
-      {
-        "url": "https://see.news/tourism-minister-inspects-saqqara-digs-as-czech-mission-unearths-old-kingdom-high-priests-tombs",
-        "name": "SEE News (Sada Elbalad English)",
-        "what": "«Tourism Minister Inspects Saqqara Digs...»، 26 أكتوبر 2026. وصف زخارف واجهات القصور الملكية والنقوش البارزة، وتصريح محمد مجاهد عن سرقة الحلي وبقاء الرفات."
-      },
-      {
-        "url": "https://www.egyptindependent.com/new-archaeological-discovery-in-saqqara-unveils-4000-year-old-secrets/",
-        "name": "Egypt Independent (ترجمة عن المصري اليوم)",
-        "what": "27 أكتوبر 2026. زيارة الوزير يوم الاثنين 26 أكتوبر، والكشف الأول عن مقصورة إيخت نفرت وحجرة دفن بتاح شبسس."
-      },
-      {
-        "url": "https://www.arabnews.com/middle-east/rediscovered-saqqara-tombs-named-among-top-archaeological-finds-of-2026-3015994",
-        "name": "Arab News",
-        "what": "«Rediscovered Saqqara tombs named among top archaeological finds of 2026»، 10 ديسمبر 2026. معالم سقارة الأخرى (هرم زوسر، هرم أوناس ونصوص الأهرام، هرم بيبي الثاني، مقابر مريروكا وبتاح حتب وتي) نقلًا عن ممدوح الدماطي، واكتشاف ثلاث مقابر من الأسرة الثامنة عشرة في البوباستيون في يوليو 2026، وتصريح عمرو الطيب، والرقمان 60 و80."
-      },
-      {
-        "url": "https://www.almasryalyoum.com/news/details/4434028",
-        "name": "المصري اليوم (بالعربية)",
-        "what": "«سابو وبتاح شبسس ضمن أهم 10 اكتشافات أثرية في العالم 2026»، 10 ديسمبر 2026. بيان الوزارة عن الاختيار، وغلافا المجلة و«ناشيونال جيوغرافيك» التشيكية، وتصريح شريف فتحي المنقول في المتن، ونحو 150 مقبرة، وعمر 80 عامًا."
-      },
-      {
-        "url": "https://www.egypttoday.com/Article/4/151116/Archaeology-Magazine-Names-Saqqara%E2%80%99s-Tombs-of-Sabu-and-Ptahshepses-Among",
-        "name": "Egypt Today",
-        "what": "«Archaeology Magazine Names Saqqara's Tombs...»، 14 ديسمبر 2026. غلاف العدد، واختيار المقبرتين ضمن العشرة، وعمر نحو 80."
-      },
-      {
-        "url": "https://cairoscene.com/News/Saqqara-Tombs-Named-Among-Top-10-Archaeological-Finds-of-2026",
-        "name": "Cairo Scene",
-        "what": "«Saqqara Tombs Named Among Top 10 Archaeological Finds of 2026»، 11 ديسمبر 2026. نحو 150 مقبرة، والعمر نحو 80، وغلافا المجلة و«ناشيونال جيوغرافيك»."
-      },
-      {
-        "url": "https://egyptian-gazette.com/entertainment/saqqara-tombs-named-among-top-archaeological-discoveries-of-2026/",
-        "name": "Egyptian Gazette",
-        "what": "«Saqqara tombs named among top archaeological discoveries of 2026»، 9 ديسمبر 2026. تأكيد الأرقام نفسها وتصريح محمد مجاهد عن النقوش والعمر."
-      },
-      {
-        "url": "https://www.artnews.com/art-news/news/archeologists-rediscover-tombs-of-sabu-ptahshepses-saqqara-1234804467/",
-        "name": "ARTnews",
-        "what": "«Czech Archaeologists Re-Excavate Long-Lost Tombs of Ancient Egyptian High Officials»، 2 نوفمبر 2026. موقع سقارة (نحو 20 ميلًا جنوب القاهرة)، ومنف (تأسست نحو 3100 ق.م وهُجرت في القرن السابع الميلادي)، وقراءة واجهات القصور الملكية بوصفها انعكاسًا للمكانة، ونحو 160 مقبرة، وتصريح هشام الليثي."
-      },
-      {
-        "url": "https://cairo.czechcentres.gov.cz/en/blog/2026/10/day-of-czech-egyptology-cairo",
-        "name": "المركز التشيكي بالقاهرة",
-        "what": "حوار مع ريناتا لاندجرافوفا، مديرة المعهد التشيكي لعلم المصريات، 27 أكتوبر 2026. الخرائط الخاطئة التي استدعت إعادة الاكتشاف، والمومياء «شبه السليمة»، وأهمية الفحص لفهم التحنيط في الدولة القديمة، وتاريخ امتياز أبوصير وأكبر امتياز غير مصري في حقول الأهرام، واستخدام الأقمار الصناعية والمسح ثلاثي الأبعاد والشبكات العصبية، ويوم علم المصريات التشيكي الأول بالقاهرة ومعرض صور كوشاريك."
-      },
-      {
-        "url": "https://www.jpost.com/archaeology/article-913349",
-        "name": "The Jerusalem Post",
-        "what": "«Ancient Egyptian official's tomb rediscovered in Saqqara with an untouched mummy»، 31 أكتوبر 2026. تابوت الحجر الجيري وممر الدفن الشرقي، وتصريح محمد عبد البديع عن الملوك الأربعة، وعمر يتجاوز الستين."
-      },
-      {
-        "url": "https://theegyptfiles.com/sabu-ptahshepses-tombs-rediscovered-saqqara/",
-        "name": "The Egypt Files",
-        "what": "«Czech team says it has rediscovered the lost Saqqara tombs of Sabu and Ptahshepses»، 31 أكتوبر 2026. ملاحظة أن بيان الوزارة لا يقدم تفصيلًا عن دليل «توريث المناصب واللوبي»، وأن اسم الابن الثاني يُكتب رانفرف/رع نفر."
-      },
-      {
-        "url": "https://theegyptfiles.com/saqqara-ptahshepses-tomb-czech-mission-offering-chapel/",
-        "name": "The Egypt Files",
-        "what": "«Saqara: Czech mission reports a first-time offering chapel...»، 27 أكتوبر 2026. تفصيل أن حفائر مارييت شملت مقاصير القرابين والسراديب وبعض حجرات الدفن، واستمرار الحفائر للكشف عن بقية مقابر الجبانة."
       }
     ]
   },

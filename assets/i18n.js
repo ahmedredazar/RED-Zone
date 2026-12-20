@@ -35,8 +35,6 @@ window.RZ_I18N = {
     'home.lead': 'الخبر الرئيسي',
     'home.all': 'كل الأخبار',
     'meta.reading': 'قراءة',
-    'meta.min': 'دقائق',
-    'meta.minOne': 'دقيقة',
     'badge.checked': 'المصادر مُتحقَّق منها',
     'badge.pending': 'بانتظار التحقق من المصدر الأساسي',
     'article.sources': 'المصادر',
