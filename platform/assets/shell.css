@@ -378,3 +378,15 @@ body.app {
   #ai-drawer[hidden] { display: flex !important; }
   .side__close { display: none; }
 }
+
+/* the old sheet tints its own accents; the shell owns them now */
+html[data-surface="paper"] .stage { --accent: #0a0a0a; }
+html[data-surface="paper"] body.app { background: var(--page); color: var(--fg); }
+.stage .composer::before,
+.stage .composer::after { border-color: var(--dim); opacity: .5; }
+.stage .suggest .dot { background: var(--dim); }
+.stage .turn--ask .turn__who { color: var(--dim); }
+
+@media (min-width: 901px) {
+  #ai-drawer-open { display: none; }
+}
