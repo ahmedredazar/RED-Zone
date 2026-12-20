@@ -28,6 +28,13 @@ NAV = [
     ("contact.html", "nav.contact", "contact", None),
 ]
 
+# The platform link sits at the end of the nav with a literal label: its name is
+# a product name and does not translate, so it carries no data-i18n key. It lives
+# here so a rebuild regenerates it instead of dropping it.
+EXTRA_NAV = [
+    ("https://ahmedredazar.github.io/RED-Zone/platform/index.html", "ai", "DEZN AI"),
+]
+
 
 def nav_html():
     out = []
@@ -36,6 +43,8 @@ def nav_html():
         if kind == "cat":
             attrs += ' data-nav-cat="%s"' % cat
         out.append('<a href="%s"%s data-i18n="%s"></a>' % (href, attrs, key))
+    for href, key, label in EXTRA_NAV:
+        out.append('<a href="%s" data-nav="%s">%s</a>' % (href, key, label))
     return "\n        ".join(out)
 
 
