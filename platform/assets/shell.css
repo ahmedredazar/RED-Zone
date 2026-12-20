@@ -418,26 +418,26 @@ body.app { padding: 0; }
   .stage__log .turn__acts .act { width: auto; padding: 4px 10px; font-size: 12px; white-space: nowrap; }
 }
 
-/* ---- phone: controls sized to match the 17px reading column ------------- */
+/* ---- phone: controls sized to match the compact reading column ---------- */
 @media (max-width: 900px) {
-  .composer { padding: 12px 13px 10px; }
-  .composer textarea { font-size: 1.0625rem; line-height: 1.6; padding: 4px 2px; }
-  .composer textarea::placeholder { font-size: 1.0625rem; }
-  .tool { font-size: .8125rem; height: 32px; padding: 0 10px; gap: 5px; }
-  .tool svg { width: 15px; height: 15px; }
-  .composer__send { width: 38px; height: 38px; }
-  .composer__send svg { width: 18px; height: 18px; }
-  .suggest button { font-size: .8125rem; padding: 7px 13px; }
-  .top button { font-size: .8125rem; height: 32px; padding: 0 11px; }
-  .top__title { font-size: .6875rem; }
-  .stage__log .turn__acts .act { font-size: .8125rem; padding: 6px 12px; }
-  .side__hist .hist__item { font-size: .875rem; }
-  .hist__empty { font-size: .8125rem; }
-  .side__sub, .side__group { font-size: .75rem; }
-  .side__tg-box { font-size: .8125rem; }
-  .side__mark { font-size: .9375rem; }
-  .side__tg-code { font-size: 1rem; }
-  .stage__greet p { font-size: .9375rem; }
-  .stage__fine { font-size: .75rem; }
-  .link-note { font-size: .8125rem; }
+  .composer { padding: 10px 12px 8px; }
+  .composer textarea { font-size: .9375rem; line-height: 1.55; padding: 4px 2px; }
+  .composer textarea::placeholder { font-size: .9375rem; }
+  .tool { font-size: .75rem; height: 30px; padding: 0 9px; gap: 5px; }
+  .tool svg { width: 14px; height: 14px; }
+  .composer__send { width: 34px; height: 34px; }
+  .composer__send svg { width: 17px; height: 17px; }
+  .suggest button { font-size: .75rem; padding: 6px 11px; }
+  .top button { font-size: .75rem; height: 30px; padding: 0 10px; }
+  .top__title { font-size: .625rem; }
+  .stage__log .turn__acts .act { font-size: .75rem; padding: 5px 11px; }
+  .side__hist .hist__item { font-size: .8125rem; }
+  .hist__empty { font-size: .75rem; }
+  .side__sub, .side__group { font-size: .6875rem; }
+  .side__tg-box { font-size: .75rem; }
+  .side__mark { font-size: .875rem; }
+  .side__tg-code { font-size: .9375rem; }
+  .stage__greet p { font-size: .875rem; }
+  .stage__fine { font-size: .6875rem; }
+  .link-note { font-size: .75rem; }
 }
