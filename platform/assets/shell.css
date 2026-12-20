@@ -393,3 +393,11 @@ html[data-surface="paper"] body.app { background: var(--page); color: var(--fg);
 
 /* the old sheet padded the body to clear a rail that no longer exists */
 body.app { padding: 0; }
+
+/* equal-or-higher specificity than the old sheet's paper theme */
+:root[data-surface="paper"] .stage { --accent: #0a0a0a; --bg: var(--page); --surface: var(--panel); --ink: var(--fg); --ink-2: var(--fg-2); --line: var(--hair); }
+:root[data-surface="paper"] body.app { background: var(--page); color: var(--fg); }
+:root[data-surface="paper"] .stage .suggest .dot,
+:root[data-surface="paper"] .stage .composer::before,
+:root[data-surface="paper"] .stage .composer::after { border-color: var(--dim); background: var(--dim); }
+:root[data-surface="paper"] .stage__greet h1 { color: var(--fg); }
