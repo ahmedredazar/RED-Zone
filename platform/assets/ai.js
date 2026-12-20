@@ -561,6 +561,7 @@
       .replace(/\^\{?2\}?/g, '²').replace(/\^\{?3\}?/g, '³')
       .replace(/\\[a-zA-Z]+/g, ' ')
       .replace(/[{}]/g, '')
+      .replace(/&lt;br\s*\/?&gt;/gi, '<br>')
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
       .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
