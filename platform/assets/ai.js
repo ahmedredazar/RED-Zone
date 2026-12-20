@@ -556,7 +556,8 @@
     var esc = src.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     /* a heading or a rule glued to the end of a table is still a heading or a rule:
        give each one its own block, and drop bare --- separators */
-    esc = esc.replace(/\n(#{2,4}\s)/g, '\n\n$1');
+    esc = esc.replace(/(^|\n)[ \t\u200e\u200f]*(#{2,4}\s)/g, '\n\n$2');
+    esc = esc.replace(/\n{3,}/g, '\n\n');
     esc = esc.replace(/\n[ \t]*(?:-{3,}|\*{3,}|_{3,})[ \t]*(?=\n|$)/g, '\n\n');
     var frag = document.createDocumentFragment();
     esc.split(/\n{2,}/).forEach(function (block) {
@@ -571,7 +572,8 @@
         frag.appendChild(pre);
         return;
       }
-      var h = block.match(/^(#{2,4})\s+(.*)$/);
+      var h = block.replace(/^[\s\u200e\u200f]+/, '').match(/^(#{1,4})\s+(.*)$/);
+      if (h && h[1].length === 1) h = null;
       if (h) {
         var head = el(h[1].length === 2 ? 'h3' : 'h4');
         head.innerHTML = inline(h[2]);
