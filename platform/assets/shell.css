@@ -403,3 +403,10 @@ body.app { padding: 0; }
 /* history rows: full-width, start-aligned, one clean active bar */
 .side__hist .hist__item { display: block; width: 100%; text-align: start; }
 .side__hist .hist__item.is-on { background: var(--panel); color: var(--fg); box-shadow: inset -2px 0 0 var(--fg); }
+
+/* phone: the composer sits over the log, so the log needs room under its last line */
+@media (max-width: 900px) {
+  .stage.is-chat .stage__log { padding-bottom: 210px; }
+  .stage__log .turn__tools,
+  .stage__log .turn__actions { flex-wrap: wrap; max-width: 100%; }
+}
