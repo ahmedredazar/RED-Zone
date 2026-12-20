@@ -543,6 +543,15 @@
         if (!/[\\^_=+\/0-9a-zA-Z]/.test(body)) return m;
         return mathHtml(body, false);
       })
+      /* LaTeX the model forgot to wrap in dollars: keep it readable instead of
+         showing \cdot and \frac to a visitor */
+      .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, '($1)/($2)')
+      .replace(/\\text\{([^{}]+)\}/g, '$1')
+      .replace(/\\cdot/g, '·').replace(/\\times/g, '×').replace(/\\approx/g, '≈')
+      .replace(/\\lambda/g, 'λ').replace(/\\mu/g, 'μ').replace(/\\rho/g, 'ρ')
+      .replace(/\^\{?2\}?/g, '²').replace(/\^\{?3\}?/g, '³')
+      .replace(/\\[a-zA-Z]+/g, ' ')
+      .replace(/[{}]/g, '')
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>')
       .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
