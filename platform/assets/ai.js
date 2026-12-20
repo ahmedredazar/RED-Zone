@@ -45,15 +45,27 @@
     });
   }
 
+  /* a PDF or DOCX is read as base64 and sent as a document, not shrunk */
+  function readDoc(file) {
+    return new Promise(function (resolve) {
+      if (file.size > 6 * 1024 * 1024) { resolve({ error: 'big', name: file.name }); return; }
+      var fr = new FileReader();
+      fr.onload = function () {
+        resolve({ data: String(fr.result), name: file.name, mime: file.type || (/\.pdf$/i.test(file.name) ? 'application/pdf' : 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'), doc: true });
+      };
+      fr.onerror = function () { resolve(null); };
+      fr.readAsDataURL(file);
+    });
+  }
+
   function renderAttached() {
     attached.innerHTML = '';
     if (!pending.length) { attached.hidden = true; return; }
     attached.hidden = false;
     pending.forEach(function (item, idx) {
-      var wrap = el('div', 'thumb');
-      var img = new Image();
-      img.src = item.data;
-      img.alt = item.name || '';
+      var wrap = el('div', 'thumb' + (item.doc ? ' thumb--doc' : ''));
+      var img = item.doc ? el('span', 'thumb__name', item.name || 'ملف') : new Image();
+      if (!item.doc) { img.src = item.data; img.alt = item.name || ''; }
       var x = el('button', 'thumb__x', '×');
       x.type = 'button';
       x.setAttribute('aria-label', 'شيل الصورة');
@@ -640,7 +652,7 @@
     input.focus();
   }
 
-  function askTurn(q, shots) {
+  function askTurn(q, shots, docs) {
     var t0 = turn('ask', T.you);
     var text = t0.querySelector('.turn__text');
     var ed = el('button', 'turn__edit', T.edit);
@@ -648,6 +660,11 @@
     ed.addEventListener('click', function () { editPrompt(t0); });
     t0.appendChild(ed);
     if (q) text.appendChild(el('p', null, q));
+    if (docs && docs.length) {
+      var dl = el('div', 'turn__docs');
+      docs.forEach(function (d) { dl.appendChild(el('span', 'turn__doc', d.name)); });
+      text.appendChild(dl);
+    }
     if (shots && shots.length) {
       var strip = el('div', 'turn__shots');
       shots.forEach(function (src) {
@@ -874,11 +891,12 @@
     }
     if (!imageMode && history.length > 11) history = history.slice(-10);
 
-    var shots = pending.map(function (p) { return p.data; });
+    var docs = pending.filter(function (p) { return p.doc; }).map(function (p) { return { name: p.name, mime: p.mime, data: p.data }; });
+    var shots = pending.filter(function (p) { return !p.doc; }).map(function (p) { return p.data; });
     pending = [];
     renderAttached();
     stage.classList.add('is-chat');
-    if (!confirmed) askTurn(q, shots);
+    if (!confirmed) askTurn(q, shots, docs);
     input.value = '';
     grow();
 
@@ -909,6 +927,7 @@
       visitor: visitor(),
       prompt: q,
       images: wantsImage ? [] : shots,
+      files: wantsImage ? [] : docs,
       messages: wantsImage ? [] : history.concat([{ role: 'user', content: q }])
     };
 
@@ -1309,8 +1328,14 @@
     fileInput.addEventListener('change', function () {
       var files = Array.prototype.slice.call(fileInput.files || []).slice(0, 3 - pending.length);
       fileInput.value = '';
-      Promise.all(files.map(shrink)).then(function (items) {
-        items.forEach(function (it) { if (it) pending.push(it); });
+      Promise.all(files.map(function (f) {
+        return /pdf$|wordprocessingml|^application\/msword$|\.docx$/i.test(f.type + ' ' + f.name) ? readDoc(f) : shrink(f);
+      })).then(function (items) {
+        items.forEach(function (it) {
+          if (!it) return;
+          if (it.error === 'big') { setNote('الملف أكبر من ٦ ميجا. ابعت نسخة أصغر.', true); return; }
+          pending.push(it);
+        });
         renderAttached();
         input.focus();
       });

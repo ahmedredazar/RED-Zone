@@ -755,3 +755,9 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 .drawer__tg-box a{color:var(--ink)}
 .drawer__tg-code{font-family:ui-monospace,Menlo,monospace;font-size:16px;letter-spacing:.08em;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;text-align:center}
 .drawer__tg-box button{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:12px;cursor:pointer}
+
+/* document chips and names */
+.thumb--doc{display:flex;align-items:center;justify-content:center;padding:6px 8px;min-width:120px;height:auto}
+.thumb__name{font-size:12px;line-height:1.4;color:var(--ink);word-break:break-all}
+.turn__docs{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.turn__doc{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--dim)}
