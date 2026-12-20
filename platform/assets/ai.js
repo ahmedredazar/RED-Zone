@@ -594,7 +594,12 @@
         var l = src[i];
         if ((l.match(/\|/g) || []).length >= 2) {
           var run = [];
-          while (i < src.length && (src[i].match(/\|/g) || []).length >= 2) { run.push(src[i]); i++; }
+          while (i < src.length) {
+            if ((src[i].match(/\|/g) || []).length >= 2) { run.push(src[i]); i++; continue; }
+            /* a blank line between rows is still the same table */
+            if (!src[i].trim() && run.length && i + 1 < src.length && (src[i + 1].match(/\|/g) || []).length >= 2) { i++; continue; }
+            break;
+          }
           i--;
           var rows = run
             .filter(function (x) { return !/^\s*[\s|:\-]+$/.test(x); })
