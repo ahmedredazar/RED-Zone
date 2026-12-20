@@ -459,6 +459,8 @@
     usedUp: 'وصلت لحد الاستخدام بتاعك النهارده. بكره يرجع تاني.',
     siteUp: 'خلص رصيد النهارده على الموقع كله، بيتجدد بكره.',
     net: 'النت قطع. جرب تاني.',
+    finishing: 'بكمّل الرد…',
+    partial: 'الرد وصل ناقص — ابعت «كمّل» وأنا أكمل من مكانه.',
     drawing: 'بجهز الصورة…',
     imageCap: 'صورة مولّدة',
     askPicture: 'أعملك صورة لده؟',
@@ -527,6 +529,13 @@
   }
 
   function inline(text) {
+    /* anything the block parser could not turn into an element must not print as
+       markup: hashes, pipe edges and stray table rules are stripped here */
+    text = text
+      .replace(/^[ \t]*#{1,6}[ \t]*/gm, '')
+      .replace(/^[ \t]*\|[ \t]*/gm, '')
+      .replace(/[ \t]*\|[ \t]*$/gm, '')
+      .replace(/^[ \t]*\|?[ \t]*:?-{3,}:?[ \t]*\|?[ \t]*$/gm, '');
     return text
       .replace(/`([^`]+)`/g, function (m, body) {
         var t = body.trim();
@@ -565,7 +574,11 @@
     var esc = src.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     /* a heading or a rule glued to the end of a table is still a heading or a rule:
        give each one its own block, and drop bare --- separators */
-    esc = esc.replace(/(^|\n)[ \t\u200e\u200f]*(#{2,4}\s)/g, '\n\n$2');
+    esc = esc.replace(/(^|\n)[ \t\u200e\u200f]*(#{1,6}\s)/g, '\n\n$2');
+    /* a table glued to a list or a paragraph is still a table: put a blank line
+       before the first row and after the last one */
+    esc = esc.replace(/\n(?=[ \t]*\|[^\n]*\|[ \t]*(?:\n|$))/g, '\n\n');
+    esc = esc.replace(/([ \t]*\|[^\n]*\|[ \t]*)\n(?![ \t]*\|)/g, '$1\n\n');
     esc = esc.replace(/\n{3,}/g, '\n\n');
     esc = esc.replace(/\n[ \t]*(?:-{3,}|\*{3,}|_{3,})[ \t]*(?=\n|$)/g, '\n\n');
     var frag = document.createDocumentFragment();
@@ -989,6 +1002,7 @@
       messages: wantsImage ? [] : history.concat([{ role: 'user', content: q }])
     };
 
+    var answer = '';
     fetch(FN, {
       signal: ctrl.signal,
       method: 'POST',
@@ -1046,7 +1060,6 @@
       var reader = r.body.getReader();
       var dec = new TextDecoder();
       var buf = '';
-      var answer = '';
       var done = false;
 
       function pump() {
@@ -1099,18 +1112,74 @@
         });
       }
 
+      /* the stream can die mid-answer: a provider closing early, a proxy timing
+         out, a phone dropping the socket. Rather than leave half a sentence on
+         screen, the same request is replayed once and the finished answer is
+         rendered in full; only if that also fails does the visitor see a note. */
+      var replayed = false;
+      function replay() {
+        if (replayed) return Promise.resolve(false);
+        replayed = true;
+        setNote(T.finishing || 'بكمّل الرد…', false);
+        var a = authLoad();
+        return fetch(FN, {
+          method: 'POST',
+          headers: { apikey: FN_KEY, Authorization: 'Bearer ' + ((a && a.token) || FN_KEY), 'Content-Type': 'application/json' },
+          body: JSON.stringify(body)
+        }).then(function (r) {
+          if (!r.ok) return null;
+          return r.text();
+        }).then(function (raw) {
+          if (!raw) return false;
+          var out = '', final = null;
+          raw.split('\n\n').forEach(function (chunk) {
+            chunk = chunk.trim();
+            if (chunk.indexOf('data:') !== 0) return;
+            var pl;
+            try { pl = JSON.parse(chunk.slice(5).trim()); } catch (e) { return; }
+            if (pl.delta) out += pl.delta;
+            if (pl.done) { final = pl; if (pl.text) out = pl.text; }
+          });
+          if (!out) return false;
+          textEl.innerHTML = '';
+          textEl.appendChild(markdown(out));
+          if (final) extras(wait.querySelector('.turn__text') || wait, final);
+          answerActs(wait, out);
+          if (!wantsImage) {
+            history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: out }]);
+            saveHistory();
+            remember('user', q, shots);
+            remember('assistant', out);
+          }
+          setNote('', false);
+          unlock();
+          scrollDown();
+          return true;
+        }).catch(function () { return false; });
+      }
+
       return pump().then(function () {
         if (done) return;
-        textEl.innerHTML = '';
-        if (answer) {
+        if (!answer) return replay().then(function (ok) { if (!ok) { textEl.innerHTML = ''; noteTurn(T.net); unlock(); } });
+        return replay().then(function (ok) {
+          if (ok) return;
+          /* the replay failed too: keep what arrived rather than losing it */
+          textEl.innerHTML = '';
           textEl.appendChild(markdown(answer));
           if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
-        } else {
-          noteTurn(T.net);
-        }
-        unlock();
+          setNote(T.partial || 'الرد وصل ناقص — ابعت «كمّل» وأنا أكمل من مكانه.', true);
+          unlock();
+        });
       });
     }).catch(function () {
+      if (answer) {
+        return replay().then(function (ok) {
+          if (ok) return;
+          if (wait.parentNode) wait.parentNode.removeChild(wait);
+          noteTurn(T.net);
+          unlock();
+        });
+      }
       if (wait.parentNode) wait.parentNode.removeChild(wait);
       noteTurn(T.net);
       unlock();
