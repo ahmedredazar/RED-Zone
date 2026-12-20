@@ -136,7 +136,45 @@
     var q = (document.getElementById('ai-search') || {}).value || '';
     q = q.trim().toLowerCase();
     list.innerHTML = '';
+    /* history is grouped by date: today, yesterday, this week, then older */
+    function bucket(ts) {
+      var d = new Date(ts || 0);
+      var now = new Date();
+      var day = 864e5;
+      var startOf = function (x) { return new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime(); };
+      var diff = (startOf(now) - startOf(d)) / day;
+      if (diff <= 0) return 'النهارده';
+      if (diff === 1) return 'إمبارح';
+      if (diff < 7) return 'آخر ٧ أيام';
+      if (diff < 30) return 'آخر ٣٠ يوم';
+      return 'أقدم';
+    }
+    var order = ['النهارده', 'إمبارح', 'آخر ٧ أيام', 'آخر ٣٠ يوم', 'أقدم'];
     var groups = [{ id: null, name: 'بدون مشروع' }].concat(db.projects);
+    if (!db.projects.length) {
+      /* no projects yet: the list is a date-grouped history, the way a tool sorts it */
+      var mine = db.convs.filter(function (c) {
+        if (q) {
+          if ((c.title || '').toLowerCase().indexOf(q) >= 0) return true;
+          return c.messages.some(function (m) { return (m.content || '').toLowerCase().indexOf(q) >= 0; });
+        }
+        return true;
+      }).sort(function (a, b) { return b.updatedAt - a.updatedAt; });
+      if (!mine.length) { list.appendChild(el('p', 'hist__empty', q ? 'مفيش نتايج' : 'لسه مفيش محادثات')); return; }
+      order.forEach(function (name) {
+        var items = mine.filter(function (c) { return bucket(c.updatedAt) === name; });
+        if (!items.length) return;
+        list.appendChild(el('div', 'hist__group', name));
+        items.forEach(function (c) {
+          var row = el('button', 'hist__item' + (c.id === db.current ? ' is-on' : ''), c.title || 'محادثة جديدة');
+          row.type = 'button';
+          row.title = c.title || '';
+          row.addEventListener('click', function () { openConv(c.id); });
+          list.appendChild(row);
+        });
+      });
+      return;
+    }
     groups.forEach(function (g) {
       var items = db.convs.filter(function (c) {
         if ((c.projectId || null) !== g.id) return false;
@@ -222,7 +260,9 @@
     var b = document.getElementById('ai-account');
     if (!b) return;
     var a = authLoad();
-    b.textContent = a && a.email ? a.email.split('@')[0] : 'دخول';
+    b.textContent = a && a.email ? 'خروج من الحساب' : 'دخول';
+    var who = document.getElementById('ai-who');
+    if (who) who.textContent = a && a.email ? a.email : (a && a.token ? 'حساب مسجل' : 'زائر');
     b.classList.toggle('is-in', !!(a && a.token));
     b.title = a && a.email ? a.email + ' — اضغط للخروج' : 'دخول بإيميلك';
   }
@@ -1309,6 +1349,18 @@
     tgCall('status').then(function (r) {
       if (r && r.linked) { tgRefresh(); }
       else tgStart();
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rail]'), function (b) {
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-rail');
+      if (k === 'new') return;
+      if (k === 'history') { openDrawer(); return; }
+      if (k === 'tools') { if (toolsBtn) toolsBtn.click(); return; }
+      if (k === 'profile') { if (accountBtn) accountBtn.click(); return; }
+      if (k === 'settings') { setNote('الإعدادات بتيجي قريب.', true); return; }
+      setNote('القسم ده لسه تحت الإنشاء.', true);
     });
   });
 
