@@ -930,6 +930,7 @@
       prompt: q,
       images: wantsImage ? [] : shots,
       files: wantsImage ? [] : docs,
+      owner: (authLoad() || {}).userId || '',
       messages: wantsImage ? [] : history.concat([{ role: 'user', content: q }])
     };
 
