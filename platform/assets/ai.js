@@ -546,6 +546,8 @@
         return '<code dir="ltr">' + t + '</code>';
       })
       .replace(/\\\(([\s\S]+?)\\\)/g, function (m, body) { return mathHtml(body, false); })
+      /* display maths that landed inside a sentence still renders, inline */
+      .replace(/\$\$([\s\S]{1,300}?)\$\$/g, function (m, body) { return mathHtml(body.trim(), false); })
       /* a bare dollar in Arabic prose is a dollar: only pairs with no space inside and
          something maths-looking between them become formulas */
       .replace(/\$(?!\s)([^$\n]{1,120}?)(?<!\s)\$/g, function (m, body) {
