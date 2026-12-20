@@ -554,6 +554,10 @@
 
   function markdown(src) {
     var esc = src.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    /* a heading or a rule glued to the end of a table is still a heading or a rule:
+       give each one its own block, and drop bare --- separators */
+    esc = esc.replace(/\n(#{2,4}\s)/g, '\n\n$1');
+    esc = esc.replace(/\n[ \t]*(?:-{3,}|\*{3,}|_{3,})[ \t]*(?=\n|$)/g, '\n\n');
     var frag = document.createDocumentFragment();
     esc.split(/\n{2,}/).forEach(function (block) {
       var fence = block.match(/^```([a-z]*)\n([\s\S]*?)\n?```$/);
