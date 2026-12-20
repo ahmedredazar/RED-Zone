@@ -1029,7 +1029,7 @@
                 });
                 textEl.appendChild(el('p', 'link-note', T.linkNote));
               }
-              extras(wait, payload);
+              extras(wait.querySelector('.turn__text') || wait, payload);
               answerActs(wait, answer);
               if (!wantsImage) { history = history.concat([{ role: 'user', content: q }, { role: 'assistant', content: answer }]); saveHistory(); }
               if (!wantsImage) { remember('user', q, shots); remember('assistant', answer); }
