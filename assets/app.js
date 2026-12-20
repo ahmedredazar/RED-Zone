@@ -51,12 +51,6 @@
     return (body || []).map(function (b) { return b && b.x ? plain(b.x) : ''; }).join(' ');
   }
 
-  function readingTime(post) {
-    var w = words(post.title) + words(post.deck) + words(bodyText(post.body));
-    var m = Math.max(1, Math.round(w / 170));
-    return m + ' ' + (m === 1 ? t('meta.minOne') : t('meta.min'));
-  }
-
   /* ---------------- markdown body ----------------
      A story body is markdown, stored as one string. The source is escaped
      before anything else, so the only tags that reach the page are the ones
@@ -386,8 +380,6 @@
       m.appendChild(el('span', { class: 'dot' }));
     }
     m.appendChild(el('span', { text: fmtDate(post.date) }));
-    m.appendChild(el('span', { class: 'dot' }));
-    m.appendChild(el('span', { text: readingTime(post) }));
     var badge = withBadge ? badgeFor(post) : null;
     if (badge) {
       m.appendChild(el('span', { class: 'dot' }));
