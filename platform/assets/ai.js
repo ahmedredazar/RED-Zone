@@ -582,8 +582,54 @@
     esc = esc.replace(/([ \t]*\|[^\n]*\|[ \t]*)\n(?![ \t]*\|)/g, '$1\n\n');
     esc = esc.replace(/\n{3,}/g, '\n\n');
     esc = esc.replace(/\n[ \t]*(?:-{3,}|\*{3,}|_{3,})[ \t]*(?=\n|$)/g, '\n\n');
+
+    /* tables are lifted out line by line before anything is split into blocks, so
+       a table with blank lines around it, a missing edge pipe, or a row glued to a
+       sentence still becomes a real table */
+    var tables = [];
+    (function () {
+      var src = esc.split('\n');
+      var kept = [];
+      for (var i = 0; i < src.length; i++) {
+        var l = src[i];
+        if ((l.match(/\|/g) || []).length >= 2) {
+          var run = [];
+          while (i < src.length && (src[i].match(/\|/g) || []).length >= 2) { run.push(src[i]); i++; }
+          i--;
+          var rows = run
+            .filter(function (x) { return !/^\s*[\s|:\-]+$/.test(x); })
+            .map(function (x) {
+              return x.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map(function (c) { return c.trim(); });
+            });
+          if (rows.length > 1) { tables.push(rows); kept.push('\u0001T' + (tables.length - 1) + '\u0001'); continue; }
+          kept = kept.concat(run);
+          continue;
+        }
+        kept.push(l);
+      }
+      esc = kept.join('\n');
+    })();
+
+    function buildTable(rows) {
+      var table = el('table', 'md-table');
+      rows.forEach(function (row, ri) {
+        var tr = el('tr');
+        row.forEach(function (cell) {
+          var c = el(ri === 0 ? 'th' : 'td');
+          c.innerHTML = inline(String(cell || ''));
+          tr.appendChild(c);
+        });
+        table.appendChild(tr);
+      });
+      var wrap = el('div', 'md-table-wrap');
+      wrap.appendChild(table);
+      return wrap;
+    }
+
     var frag = document.createDocumentFragment();
     esc.split(/\n{2,}/).forEach(function (block) {
+      var tok = block.trim().match(/^\u0001T(\d+)\u0001$/);
+      if (tok && tables[Number(tok[1])]) { frag.appendChild(buildTable(tables[Number(tok[1])])); return; }
       var fence = block.match(/^```([a-z]*)\n([\s\S]*?)\n?```$/);
       if (fence) {
         var pre = el('pre');
