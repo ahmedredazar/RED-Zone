@@ -640,9 +640,13 @@
         frag.appendChild(list);
         return;
       }
-      /* a pipe table becomes a real table */
-      if (/^\s*\|.*\|\s*$/.test(lines[0]) && lines.length > 1) {
-        var rows = lines.filter(function (l) { return /\s*\|/.test(l) && !/^\s*\|?[\s:-]+\|/.test(l); });
+      /* a pipe table becomes a real table, whether or not the model put a pipe
+         at the start and end of every row */
+      var piped = lines.filter(function (l) { return (l.match(/\|/g) || []).length >= 2; });
+      if (piped.length >= 2 && piped.length >= lines.filter(function (l) { return l.trim(); }).length - 1) {
+        var rows = lines.filter(function (l) {
+          return (l.match(/\|/g) || []).length >= 2 && !/^\s*[\s|:\-]+$/.test(l);
+        });
         if (rows.length > 1) {
           var table = el('table', 'md-table');
           rows.forEach(function (row, ri) {
