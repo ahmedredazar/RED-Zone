@@ -651,7 +651,7 @@ body.app:has(.stage:not([data-surface="night"])) { background: #F6F2EA; }
 /* tables and equations in an answer */
 .md-table-wrap{overflow-x:auto;margin:0 0 1em;border:1px solid var(--line);border-radius:4px}
 .md-table{border-collapse:collapse;width:100%;font-size:14.5px}
-.md-table th,.md-table td{padding:8px 12px;text-align:start;border-bottom:1px solid var(--line-2)}
+.md-table th,.md-table td{padding:8px 12px;text-align:start;border-bottom:1px solid var(--line-2);overflow-wrap:normal;word-break:normal;hyphens:auto}
 .md-table th{font-weight:600;color:var(--ink);background:rgba(255,255,255,.03)}
 .md-table tr:last-child td{border-bottom:none}
 .stage:not([data-surface="night"]) .md-table th{background:rgba(21,18,14,.04)}
