@@ -409,6 +409,8 @@
     picsHead: 'صور من ويكيميديا كومنز',
     picsNote: 'صور بحقوق حرة من ويكيميديا كومنز، مش من عملي.',
     picFallback: 'صورة',
+    fileCta: 'نزّل الملف',
+    fileNote: 'لينك صالح ٧ أيام.',
     you: 'سؤالك',
     bot: 'DEZN',
     placeholder: 'اكتب أي حاجة…',
@@ -1112,7 +1114,22 @@
     return box;
   }
 
+  function fileBlock(f) {
+    var box = el('div', 'files');
+    var a = el('a', 'files__btn');
+    a.href = f.url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.setAttribute('download', f.name || '');
+    a.textContent = T.fileCta;
+    box.appendChild(a);
+    box.appendChild(el('span', 'files__meta', (f.name || 'ملف') + ' · ' + Math.round((f.bytes || 0) / 1024) + ' كيلوبايت'));
+    box.appendChild(el('span', 'files__note', T.fileNote));
+    return box;
+  }
+
   function extras(parent, payload) {
+    if (payload && payload.file && payload.file.url) parent.appendChild(fileBlock(payload.file));
     if (payload && payload.sources && payload.sources.length) parent.appendChild(sourcesBlock(payload.sources));
     if (payload && payload.images && payload.images.length) parent.appendChild(picsBlock(payload.images));
   }
