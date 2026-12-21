@@ -2,53 +2,103 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/projects.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/practices.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/library.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/practice.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/project.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/contact.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/founder.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/read.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/search.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=gyeongbokgung-palace-sold-off</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=topkapi-palace-four-courtyards</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=meenakshi-temple-gopuram</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=wat-arun-prang-of-dawn</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=shwedagon-pagoda-zoning-law</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=budapest-parliament-danube-facade</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=sagrada-familia-unfinished-by-design</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=po-i-kalyan-minaret-that-survived-genghis</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=petronas-towers-tube-in-tube</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=kinkakuji-gold-that-purifies</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=herculaneum-carbonised-wood</loc>
