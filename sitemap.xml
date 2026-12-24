@@ -55,6 +55,7 @@
   <url>
   <url>
   <url>
+  <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=big-sant-anselmo-rome</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
@@ -682,6 +683,41 @@
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=lincoln-cathedral-earthquake-gothic</loc>
     <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=toledo-cathedral-five-naves</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=dome-of-the-rock-oldest-islamic-building</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=strasbourg-cathedral-steinbach-family</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=santiago-compostela-tomb-of-an-apostle</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=milan-cathedral-six-centuries</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=stephansdom-vienna-fire-1945</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=gdansk-main-town-rebuilt-brick</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
