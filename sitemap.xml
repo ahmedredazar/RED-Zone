@@ -59,6 +59,7 @@
   <url>
   <url>
   <url>
+  <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=big-sant-anselmo-rome</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
@@ -786,6 +787,41 @@
   <url>
     <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=trakai-island-castle-lake-galve</loc>
     <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=monreale-cathedral-norman-mosaics</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=chartres-cathedral-five-predecessors</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=malbork-castle-largest-brick-fortress</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=kairouan-great-mosque-model</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=salisbury-cathedral-spire-unity</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=ulm-minster-tallest-church-tower</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedredazar.github.io/RED-Zone/article.html?slug=prague-castle-largest-ancient-castle</loc>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
