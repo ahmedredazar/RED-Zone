@@ -10,6 +10,1766 @@
 window.RZ_DATA = {
   posts: [
   {
+    "id": "2eaaae92-35be-4dc6-a008-dba8bcc8fb71",
+    "slug": "nidaros-cathedral-northernmost-medieval",
+    "date": "2026-12-28T05:32:46.197923+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/nidaros-cathedral-northernmost-medieval/nidaros-cathedral-northernmost-medieval-cover.jpg",
+    "coverCaption": "الواجهة الغربية للكاتدرائية.",
+    "coverCredit": "الصورة: Municipal Archives of Trondheim from Trondheim, Norway، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كاتدرائية نيداروس»: أقصى كاتدرائية قروسطية شمالًا، وبنائها خد 230 سنة",
+    "deck": "في تروندهيم في النرويج، فوق قبر الملك أولاف التاني. بنائها من 1070 لـ1300، وإعادة بنائها الكبيرة خلصت 2001.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nidaros_Cathedral",
+        "name": "Wikipedia — Nidaros Cathedral",
+        "what": "كاتدرائية كنيسة النرويج في تروندهيم؛ فوق قبر الملك أولاف التاني (995-1030)؛ تقديس ملوك النرويج؛ بناء 1070-1300 وإعادة بناء 1869-2001؛ حج وخدمات يومية؛ كاتدرائية أبرشية نيداروس 1152؛ كنيسة الدولة 1537؛ أقصى كاتدرائية قروسطية شمالًا."
+      }
+    ]
+  },
+  {
+    "id": "15715faf-7640-46d3-a518-b303089d92a1",
+    "slug": "carcassonne-double-wall-52-towers",
+    "date": "2026-12-28T05:32:22.317494+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/carcassonne-double-wall-52-towers/carcassonne-double-wall-52-towers-cover.jpg",
+    "coverCaption": "بوابة القلعة.",
+    "coverCredit": "الصورة: Johan Allard، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سيتي دو كاركاسون»: 3 كيلومتر سور مزدوج و52 برج، اتصلّحت في القرن الـ19",
+    "deck": "قلعة قروسطية على تلة على ضفة نهر أود. اليونسكو سجّلتها 1997، والترميم على إيد ڤيوليه-لو-دوك.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne",
+        "name": "Wikipedia — Cité de Carcassonne",
+        "what": "قلعة قروسطية في كاركاسون في أوكسيتاني؛ ترميم آخر القرن 19 على إيد ڤيوليه-لو-دوك؛ يونسكو 1997؛ أصل گالو-روماني؛ سور مزدوج 3 كم و52 برج؛ 2500 سنة؛ تحصين روماني في القرن 3 ووصف «كاستيلّوم» 333؛ 34-40 برج أصلي بين 18 و30 متر وارتفاع 14 متر."
+      }
+    ]
+  },
+  {
+    "id": "b018f70d-0ed2-4fa0-b278-99dc66fda20e",
+    "slug": "tikal-yax-mutal-rainforest-capital",
+    "date": "2026-12-28T05:31:59.746829+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/tikal-yax-mutal-rainforest-capital/tikal-yax-mutal-rainforest-capital-cover.jpg",
+    "coverCaption": "معبد تيكال الأول.",
+    "coverCredit": "الصورة: Greg Willis from Denver, CO, usa، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تيكال»: عاصمة مايا في قلب الغابة، وبيوت النخبة اتحرقت في آخر عمرها",
+    "deck": "مدينة مايا في پيتين في جواتيمالا، وأعلاها في العصر الكلاسيكي بين 200 و900. واليونسكو سجّلتها 1979.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tikal",
+        "name": "Wikipedia — Tikal",
+        "what": "أطلال مدينة مايا (ياش موتال المحتمل) في غابة پيتين في جواتيمالا؛ من أكبر مواقع المايا؛ حديقة تيكال الوطنية تراث عالمي 1979؛ عمارة ضخمة من القرن 4 ق.م وذروة 200-900؛ سيطرة سياسية واقتصادية وعسكرية؛ سلالة من تيوتيهواكان في القرن 4م؛ بعد العصر الكلاسيكي المتأخر توقف النصب الكبيرة وحرق قصور النخبة."
+      }
+    ]
+  },
+  {
+    "id": "f6ee307c-d671-492b-8b18-563a8b8761b3",
+    "slug": "kutubiyya-minaret-77-metres",
+    "date": "2026-12-28T05:30:50.543406+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/kutubiyya-minaret-77-metres/kutubiyya-minaret-77-metres-cover.jpg",
+    "coverCaption": "المأذنة من الساحة.",
+    "coverCredit": "الصورة: Samuel Romero، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جامع الكتبية»: مأذنة 77 متر في مراكش، ومنها اتولدت الجيرالدا",
+    "deck": "أسّسه عبد المؤمن 1147 بعد ما خد مراكش من المرابطين، والنسخة التانية اتبنت حوالي 1158، والمأذنة خلصت حوالي 1195.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kutubiyya_Mosque",
+        "name": "Wikipedia — Kutubiyya Mosque",
+        "what": "أكبر جامع في مراكش؛ أسّسه عبد المؤمن 1147؛ النسخة التانية حوالي 1158 والمأذنة حوالي 1195؛ مثال على العمارة الموحدية؛ المأذنة 77 م بأنماط أقواس هندسية؛ ألهمت الجيرالدا وبرج الحسن؛ الاسم من «كُتُبيين» بيّاعي الكتب."
+      }
+    ]
+  },
+  {
+    "id": "6e9efaae-1fd2-4608-83c8-991776a8da51",
+    "slug": "blue-mosque-six-minarets-iznik",
+    "date": "2026-12-28T05:30:22.592609+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/blue-mosque-six-minarets-iznik/blue-mosque-six-minarets-iznik-cover.jpg",
+    "coverCaption": "الصحن وقت الغروب.",
+    "coverCredit": "الصورة: Benh LIEU SONG (Flickr)، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«الجامع الأزرق»: ست مآذن، وقاشاني إزنيق، وسياسة اتغطّت بالحجر",
+    "deck": "أحمد الأول أمر بيه 1609 وخلص 1617، بعد معاهدة اعتُبرت ضربة لهيبة الدولة العثمانية. والمآذن ستة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul",
+        "name": "Wikipedia — Blue Mosque, Istanbul",
+        "what": "جامع عثماني إمبراطوري في إسطنبول؛ أمر به أحمد الأول ونُفّذ 1609-1617؛ جنب الهيپودروم وقبالة آيا صوفيا؛ قبة مركزية وأربع أنصاف قباب وفناء وست مآذن؛ قاشاني إزنيق وأنماط زرقاء؛ الكُلّية فيها مقبرة أحمد الأول ومدرسة؛ أول جامع إمبراطوري منذ سليم التاني (ت 1574)."
+      }
+    ]
+  },
+  {
+    "id": "578d9bb8-7f52-42f9-9429-0cbbe4056e74",
+    "slug": "york-minster-east-window-glass",
+    "date": "2026-12-28T05:30:00.69891+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/york-minster-east-window-glass/york-minster-east-window-glass-cover.jpg",
+    "coverCaption": "الكاتدرائية وسور المدينة.",
+    "coverCredit": "الصورة: IanDWheatley، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«يورك مينستر»: أكبر مساحة زجاج ملوّن قروسطي في العالم، ونافذة بـ5 أجزاء",
+    "deck": "اتقدّست 1472، وأغلب المبنى اتبنى بين 1220 و1472. وفيها زجاج العصور الوسطى شبه كامل، وده نادر في أوروبا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/York_Minster",
+        "name": "Wikipedia — York Minster",
+        "what": "كاتدرائية أنجليكانية في يورك؛ مقر رئيس أساقفة يورك؛ تقديس 1472؛ أول ذكر لكنيسة 627؛ البناء 1220-1472؛ قوطي إنجليزي مبكر ومزخرف وعمودي؛ حفاظ على أغلب الزجاج القروسطي؛ النافذة الشرقية أكبر مساحة زجاج ملوّن قروسطي؛ نافذة الأخوات الخمس."
+      }
+    ]
+  },
+  {
+    "id": "27c13c32-1453-4767-8313-8726dcf7844a",
+    "slug": "todaiji-great-buddha-hall-steel",
+    "date": "2026-12-28T05:28:11.343463+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/todaiji-great-buddha-hall-steel/todaiji-great-buddha-hall-steel-cover.jpg",
+    "coverCaption": "قاعة بوذا الكبير من بره.",
+    "coverCredit": "الصورة: Arian Zwegers from Brussels, Belgium، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«توداي-جي»: قاعة بوذا الكبير اتصلّحت بهيكل صلب في السبعينات",
+    "deck": "المعبد اتفتح سنة 752، وقاعة بوذا الكبير اتعمّرت 1709، وقربت تقع في آخر القرن الـ19، وخلص شكلها الحالي 1980.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji",
+        "name": "Wikipedia — Tōdai-ji",
+        "what": "مجمّع معبد بوذي في نارا؛ تأسيس 738 وافتتاح 752؛ محاولة تقليد معابد تانگ؛ إعادة بناء بدأت 1181 بإشراف الراهب تشوگن؛ قاعة بوذا الكبير 1709 وقربت تقع آخر القرن 19؛ ترميم 1904-1913 وهيكل صلب 1974-1980؛ أضخم تمثال برونزي لبوذا ڤايروكانا؛ مقر طايفة كيگون؛ تراث عالمي."
+      }
+    ]
+  },
+  {
+    "id": "8b0cda7a-2ff0-4588-bffe-792366a78ab1",
+    "slug": "forbidden-city-9999-rooms",
+    "date": "2026-12-28T05:27:50.256885+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/forbidden-city-9999-rooms/forbidden-city-9999-rooms-cover.jpg",
+    "coverCaption": "قاعة الانسجام الأعلى.",
+    "coverCredit": "الصورة: Pete Stewart from Perth, Australia، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«المدينة المحرّمة»: 9999 أوضة في الكتالوج، و8886 في الحقيقة",
+    "deck": "قصر 24 إمبراطور من مينج وتشينج، ومركز الحكم من 1420 لـ1924. مساحته 72 هكتار، وبيتبني في 14 سنة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Forbidden_City",
+        "name": "Wikipedia — Forbidden City",
+        "what": "مجمّع القصر الإمبراطوري في بيچينگ؛ مقر 24 إمبراطور مينج وتشينج ومركز السلطة 1420-1924؛ بناء 1406-1420؛ يونسكو 1987؛ أكبر قصر ملكي محفوظ؛ 9999 أوضة في الرواية و8886 فعليًا؛ 72 هكتار؛ متحف القصر منذ 1925."
+      }
+    ]
+  },
+  {
+    "id": "f78f9507-fcdb-44cb-bf1a-48c273ff2938",
+    "slug": "seville-cathedral-largest-gothic",
+    "date": "2026-12-28T05:27:24.875097+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/seville-cathedral-largest-gothic/seville-cathedral-largest-gothic-cover.jpg",
+    "coverCaption": "الكاتدرائية والجيرالدا من المدينة.",
+    "coverCredit": "الصورة: tamara semina، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كاتدرائية إشبيلية»: أكبر كاتدرائية قوطية في العالم، وفيها قبر كولومبوس",
+    "deck": "طولها 126 متر وعرضها 76، وسقف صحنها 36 متر. والجيرالدا 104.5 متر، وكانت مأذنة جامع قبل كده.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Seville_Cathedral",
+        "name": "Wikipedia — Seville Cathedral",
+        "what": "كاتدرائية كاتوليكية في إشبيلية؛ يونسكو 1987 مع الألكازار وأرشيف الهند؛ أكبر كاتدرائية قوطية وأحد أكبر الكنائس؛ الطول 126 م والعرض 76 م وارتفاع الصحن 36 م؛ الجيرالدا 104.5 م؛ تعميد الأمير خوان 1478؛ رفات فرناندو التالت وألفونسو الحكيم وپيدرو القاسي؛ قبر كولومبوس وابنه دييگو."
+      }
+    ]
+  },
+  {
+    "id": "65dacd37-a58d-4de2-9e9c-c82775c18b2b",
+    "slug": "parthenon-treasury-turned-mosque",
+    "date": "2026-12-28T05:27:01.144403+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/parthenon-treasury-turned-mosque/parthenon-treasury-turned-mosque-cover.jpg",
+    "coverCaption": "أعمدة الپارثينون من بره.",
+    "coverCredit": "الصورة: Giles Laurent، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«الپارثينون»: معبد اتغيّر دينه تلات مرات، وانفجر وهو مخزن ذخيرة",
+    "deck": "اتبنى 447-438 قبل الميلاد شكر للآلهة بعد انتصار اليونان على الفرس، وبقى كنيسة، وبعدها جامع، وبعدها انفجر سنة 1687.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Parthenon",
+        "name": "Wikipedia — Parthenon",
+        "what": "معبد على الأكروپوليس الأثيني مكرّس لأثينا؛ بدأ 447 ق.م وخلص 438 والنحت لحد 432؛ خزانة العصبة الديلية؛ كنيسة مسيحية في آخر القرن 6م؛ جامع بعد الفتح العثماني؛ انفجار مخزن الذخيرة في حصار 1687."
+      }
+    ]
+  },
+  {
+    "id": "e429666a-0575-4d8d-89a6-c492feb35d62",
+    "slug": "san-gimignano-tower-houses",
+    "date": "2026-12-27T05:17:50.680942+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/san-gimignano-tower-houses/san-gimignano-tower-houses-cover.jpg",
+    "coverCaption": "أبراج البلدة من ناحية التلة.",
+    "coverCredit": "الصورة: Fabio Poggi، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سان جيمينيانو»: مدينة أبراج من القرون الوسطى، واللي فضل منها 12 برج",
+    "deck": "بلدة صغيرة على تلة في توسكانا، وفيها أبراج بيوت من العصور الوسطى. واليونسكو سجّلتها، والسيلويت هو الأثر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/San_Gimignano",
+        "name": "Wikipedia — San Gimignano",
+        "what": "بلدة صغيرة مسورة على تلة في مقاطعة سيينا في توسكانا؛ معروفة ببيوت الأبراج والحفاظ على حوالي دستة منها؛ السيلويت مع التلة والأسوار؛ أمثلة رومانسكية وقوطية داخل السور."
+      }
+    ]
+  },
+  {
+    "id": "fa9d7536-34aa-4028-8029-355afa2ee1e4",
+    "slug": "lake-bled-island-bronze-age",
+    "date": "2026-12-27T05:15:18.219317+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/lake-bled-island-bronze-age/lake-bled-island-bronze-age-cover.jpg",
+    "coverCaption": "البحيرة والجزيرة.",
+    "coverCredit": "الصورة: James Southorn from Grove Park, UK، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بحيرة بلد» في سلوفينيا: جزيرة في النص، ودهب من العصر البرونزي على الشط",
+    "deck": "بحيرة في جبال الألب الجوليانية، طولها 2120 متر وعمقها 29.5. وفيها جزيرة صغيرة، وقصر بلد من سنة 1004 فوق الشط الشمالي.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lake_Bled",
+        "name": "Wikipedia — Lake Bled",
+        "what": "بحيرة في جبال الألب الجوليانية في شمال غرب سلوفينيا؛ أصل جليدي وتكتوني، 2120×1380 م وعمق 29.5 م، فيها جزيرة صغيرة؛ مركز عبادة في العصر البرونزي ودهب مطعّم من القرن 13-12 ق.م؛ قصر بلد من 1004 (هنري التاني) على الشط الشمالي وفيه متحف؛ كنيسة انتقال العذراء في الجزيرة؛ بطولات العالم للتجديف 1966 و1979 و1989 و2011."
+      }
+    ]
+  },
+  {
+    "id": "ac2747e9-89cd-45d8-b9a8-7f1930bb21e0",
+    "slug": "sarajevo-city-hall-vijecnica-library-fire",
+    "date": "2026-12-27T05:14:56.081275+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/sarajevo-city-hall-vijecnica-library-fire/sarajevo-city-hall-vijecnica-library-fire-cover.jpg",
+    "coverCaption": "المبنى من بره.",
+    "coverCredit": "الصورة: Österreichisches Außenministerium، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ڤييتشنيتسا» في سراييڤو: بلدية اتحوّلت مكتبة، ومكتبة اتحرقت في الحصار",
+    "deck": "صمّمها كاريل پاريگ 1891 على طراز موريسكي، وافتتحت 1896. وبقت مكتبة وطنية، وفي 25 أغسطس 1992 احترقت بالكامل.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Vije%C4%87nica",
+        "name": "Wikipedia — Vijećnica (Sarajevo City Hall)",
+        "what": "بلدية سراييڤو؛ تصميم كاريل پاريگ 1891 وإيقافه بعد انتقادات الوزير كالاي؛ إكمال ألكسندر ڤيتّيك (توفي 1894) وتشيريل إيڤكوڤيتش؛ بناء 1892-1894 بتكلفة 984 ألف كرونة؛ افتتاح 20 أبريل 1896؛ الطراز الموريسكي المتجدّد؛ استقبال فرانز فرديناند 28 يونيو 1914؛ مكتبة وطنية 1949؛ حرق 25 أغسطس 1992؛ الترميم 1996-2012؛ إعادة الافتتاح 17 يوليو 2014."
+      }
+    ]
+  },
+  {
+    "id": "c6a3e455-391b-4ff1-9748-101a552c603f",
+    "slug": "yasawi-mausoleum-timur-turkestan",
+    "date": "2026-12-27T05:14:33.473134+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/yasawi-mausoleum-timur-turkestan/yasawi-mausoleum-timur-turkestan-cover.jpg",
+    "coverCaption": "الضريح من بره.",
+    "coverCredit": "الصورة: upyernoz from Haverford, USA، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ضريح خوجة أحمد يسوي»: تيمور أمر بيه 1389، وموته وقّف البناء 1405",
+    "deck": "أكبر بناء تيموري فضل ناقص، وبقى النموذج اللي منه خرج الطراز التيموري كله. واليونسكو سجّلته 2003 كأول موقع في كازاخستان.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi",
+        "name": "Wikipedia — Mausoleum of Khoja Ahmed Yasawi",
+        "what": "ضريح في تركستان في جنوب كازاخستان؛ أمر به تيمور 1389 بديلًا لضريح من القرن 12 لخوجة أحمد يسوي (1093-1166)؛ البناء توقف بموت تيمور 1405؛ من أحسن المباني التيمورية المحفوظة رغم نقصه؛ بداية الطراز التيموري بالقاشاني المزجّج وحلول القباب؛ حجّاج من آسيا الوسطى؛ يونسكو 2003 أول موقع في كازاخستان."
+      }
+    ]
+  },
+  {
+    "id": "3e6bf069-df90-4b1d-84a7-786e3a9f379e",
+    "slug": "belgrade-fortress-kalemegdan-confluence",
+    "date": "2026-12-27T05:13:19.869544+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/belgrade-fortress-kalemegdan-confluence/belgrade-fortress-kalemegdan-confluence-cover.jpg",
+    "coverCaption": "القلعة من ناحية النهر.",
+    "coverCredit": "الصورة: Bybbisch94, Christian Gebhardt، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة بلگراد»: حجر على ملتقى نهرين، ومدينة كانت كلها جوه سورها",
+    "deck": "أقدم جزء من بلگراد، على حرف ارتفاعه 125 متر عند التقاء الساڤا بالدانوب. وفيها قلعة عالية وبلدة سفلى وحديقة كاليمگدان.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Belgrade_Fortress",
+        "name": "Wikipedia — Belgrade Fortress",
+        "what": "نصب ثقافي في بلگراد يتكوّن من القلعة القديمة (البلدة العالية والسفلى) وحديقة كاليمگدان على ملتقى الساڤا والدانوب؛ حرف بارتفاع 125.5 م؛ أول ذكر سينگيدونوم القرن 3 ق.م؛ معسكر الفيلق الرابع فلاڤياي؛ تدمير 378-441؛ حماية بعد الحرب العالمية التانية ونصب استثنائي 1979؛ أكتر من مليوني زائر سنويًا."
+      }
+    ]
+  },
+  {
+    "id": "8e991109-e424-4dec-a55e-c1e44d564df2",
+    "slug": "alexander-nevsky-sofia-volume",
+    "date": "2026-12-27T05:12:56.391163+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/alexander-nevsky-sofia-volume/alexander-nevsky-sofia-volume-cover.jpg",
+    "coverCaption": "الكاتدرائية من بره.",
+    "coverCredit": "الصورة: Делфина، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«إسكندر نيفسكي» في صوفيا: كاتدرائية بتاخد 5000 مصلّي، ومقدمتها للجنود الروس",
+    "deck": "اتخططت 1879 وحجر الأساس 1882، ومعظم البناء بين 1904 و1912. القبة المطلية بالدهب 45 متر، والجرس 53.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/St._Alexander_Nevsky_Cathedral,_Sofia",
+        "name": "Wikipedia — St. Alexander Nevsky Cathedral, Sofia",
+        "what": "كاتدرائية أرثوذكسية بلغارية بيزنطية جديدة في صوفيا؛ من أكبر مباني الكنائس المسيحية بالحجم (3170 م²، 5000 مصلّي)؛ تكريمًا لجنود الحرب الروسية العثمانية 1877-78؛ حجر الأساس 1882 ومعظم البناء 1904-1912؛ تصميم پوميرانتسيڤ؛ رخام ميونخ وبوابات فيينا وفسيفساء البندقية؛ القبة 45 م والجرس 53 م و12 جرسًا."
+      }
+    ]
+  },
+  {
+    "id": "8fe5b2db-f5df-47a8-8ecf-0f33a60cadb4",
+    "slug": "vilnius-cathedral-square-neoclassical",
+    "date": "2026-12-27T05:12:34.815885+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/vilnius-cathedral-square-neoclassical/vilnius-cathedral-square-neoclassical-cover.jpg",
+    "coverCaption": "الكاتدرائية من الميدان.",
+    "coverCredit": "الصورة: Brian Toward from London, United Kingdom، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كاتدرائية فيلنيوس»: كنيسة على الميدان، ومنها بيخرج رئيس ليتوانيا",
+    "deck": "مقر أساقفة فيلنيوس من القرن الـ14، وشكلها الكلاسيكي الجديد من تصميم گوتشيڤيتشيوس في آخر القرن الـ18. وفيها قبور ملوك ليتوانيا وبولندا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Vilnius_Cathedral",
+        "name": "Wikipedia — Vilnius Cathedral",
+        "what": "الكاتدرائية الكاتوليكية لأبرشية فيلنيوس وبازيليكا صغرى؛ مقر الأساقفة من القرن 14؛ الشكل الكلاسيكي الجديد من إعادة بناء گوتشيڤيتشيوس في آخر القرن 18؛ كنيسة القديس كازيمير الباروكية 1623-1636؛ تنصيب الگيديمينيديين؛ أول كاتدرائية موثّقة 1387-1388؛ حريق 1419؛ قبور ملوك ليتوانيا وبولندا."
+      }
+    ]
+  },
+  {
+    "id": "9f048f62-dec3-45c9-bcd1-e03b00bc4ace",
+    "slug": "kizhi-pogost-wood-without-nails",
+    "date": "2026-12-27T05:10:01.957337+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/kizhi-pogost-wood-without-nails/kizhi-pogost-wood-without-nails-cover.jpg",
+    "coverCaption": "الكنائس الخشبية من ناحية البحيرة.",
+    "coverCredit": "الصورة: Александровы АГ، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كيژي پوگوست»: 22 قبة خشب على جزيرة في بحيرة، ومفيش مسمار واحد",
+    "deck": "كنيستين خشب وجرسونة جوه سور، على جزيرة في بحيرة أونيگا في كاريليا. واليونسكو سجّلتها 1990.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kizhi_Pogost",
+        "name": "Wikipedia — Kizhi Pogost",
+        "what": "موقع تاريخي من القرن 17 على جزيرة كيژي في بحيرة أونيگا في كاريليا في روسيا؛ المساحة داخل السور فيها كنيستين خشب كبيرتين (التجلي بـ22 قبة والشفاعة بـ9 قباب) وجرسونة؛ مشهور بجماله وطول عمره مع بنائه بالخشب بالكامل؛ يونسكو 1990."
+      }
+    ]
+  },
+  {
+    "id": "e14992b9-3439-4d5d-a71b-d670469762f0",
+    "slug": "suleymaniye-mosque-sinan-third-hill",
+    "date": "2026-12-27T05:09:36.218395+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/suleymaniye-mosque-sinan-third-hill/suleymaniye-mosque-sinan-third-hill-cover.jpg",
+    "coverCaption": "قاعة الصلاة من جوه.",
+    "coverCredit": "الصورة: Martin Falbisoner، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جامع السليمانية»: سِنان بناه على تالت تلة في إسطنبول، وخلّصه في سبع سنين",
+    "deck": "الأمر من سليمان القانوني، وحجر الأساس 1550، والافتتاح 1557. والمجمع كمّل شغل بعده سنين، والمكان بقى علامة في سما المدينة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque",
+        "name": "Wikipedia — Süleymaniye Mosque",
+        "what": "جامع إمبراطوري عثماني على التلة التالتة في إسطنبول؛ أمر به سليمان القانوني (1520-1566)؛ تصميم مِمار سِنان؛ حجر الأساس 1550 والافتتاح 1557 واستمرار العمل بعده؛ من أشهر معالم إسطنبول."
+      }
+    ]
+  },
+  {
+    "id": "ef1715ad-fe0f-4202-94ef-b4ef1d8846c3",
+    "slug": "siena-cathedral-black-death-halt",
+    "date": "2026-12-27T05:08:57.316091+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/siena-cathedral-black-death-halt/siena-cathedral-black-death-halt-cover.jpg",
+    "coverCaption": "الواجهة والقبة من بره.",
+    "coverCredit": "الصورة: José Luiz، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دومو سيينا»: كاتدرائية كانت هتبقى الأكبر في إيطاليا، والطاعون وقّفها",
+    "deck": "اتوسّعت من أول القرن الـ13 لحد 1348، لما الطاعون الأسود وقّف البناء. والجزء الناقص لسه باين لحد النهارده.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Siena_Cathedral",
+        "name": "Wikipedia — Siena Cathedral",
+        "what": "كنيسة قروسطية في سيينا مكرّسة لانتقال العذراء؛ من بنائها في أول القرن 13 وهي في قلب هوية سيينا؛ توسّع مستمر حتى توقف البناء بالطاعون الأسود 1348؛ مطالب المواطنين بأن تكون من أكبر كنائس العالم."
+      }
+    ]
+  },
+  {
+    "id": "f8fa6f73-6d3b-49a2-8acb-dbe4ddd4f8d1",
+    "slug": "jeronimos-monastery-manueline",
+    "date": "2026-12-26T05:41:00.209539+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/jeronimos-monastery-manueline/jeronimos-monastery-manueline-cover.jpg",
+    "coverCaption": "واجهة الدير.",
+    "coverCredit": "الصورة: Maza from Paris, France، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دير جيرونيموس»: دير بحري في لشبونة، اتبنى من فلوس تجارة الهند",
+    "deck": "اتبنى في أول القرن الـ16 عند نقطة انطلاق ڤاسكو دا جاما، واتأمّم سنة 1833. وحجره بيحكي إمبراطورية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery",
+        "name": "Wikipedia — Jerónimos Monastery",
+        "what": "دير سابق لرهبان القديس جيروم في بيليم بلشبونة جنب نهر تاجة؛ مدفن سلالة أفيز في القرن 16؛ التأميم بمرسوم 28 ديسمبر 1833 ونقل الملكية لريال كازا پيا دي لشبوا؛ من أبرز أمثلة الطراز المانويلين؛ بناؤه في أول القرن 16 عند نقطة انطلاق ڤاسكو دا جاما."
+      }
+    ]
+  },
+  {
+    "id": "3d0b52b1-e053-438d-ba6a-9915d45217b4",
+    "slug": "peles-castle-neo-renaissance-carpathians",
+    "date": "2026-12-26T05:40:19.673581+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/peles-castle-neo-renaissance-carpathians/peles-castle-neo-renaissance-carpathians-cover.jpg",
+    "coverCaption": "قاعة جوه القلعة.",
+    "coverCredit": "الصورة: Mister No، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة بيليش»: قصر نهضوي جديد في جبال الكارپات، بناه ملك روماني بفلوسه",
+    "deck": "اتبنى بين 1873 و1914، وافتتح 1883. والملك كارول الأول اختار مكان على طريق قروسطي بين ترانسلڤانيا والأفلاق.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pele%C8%99_Castle",
+        "name": "Wikipedia — Peleș Castle",
+        "what": "قصر نهضوي جديد في النطاق الملكي في سينايا في جبال الكارپات؛ على طريق قروسطي بين ترانسلڤانيا والأفلاق؛ البناء 1873-1914 والافتتاح 1883؛ بناه الملك كارول الأول؛ المجمع: بيليش وبيليشور وفويشور؛ 48 كم من براشوڤ و124 من بوخاريست."
+      }
+    ]
+  },
+  {
+    "id": "8d087e16-765c-4b4b-8401-fb441ffe13d2",
+    "slug": "amsterdam-royal-palace-city-hall",
+    "date": "2026-12-26T05:39:54.267814+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/amsterdam-royal-palace-city-hall/amsterdam-royal-palace-city-hall-cover.jpg",
+    "coverCaption": "القصر من ناحية ساحة دام.",
+    "coverCredit": "الصورة: Fred Romero from Paris, France، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قصر أمستردام»: اتبنى مجلس مدينة، وبقى قصر ملكي سنة 1808 بالعافية",
+    "deck": "المبنى من نص القرن السبعتاشر، وواقف على ساحة دام. واللي حوّله لقصر مش قرار هولندي، ده قرار نابوليون.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_Amsterdam",
+        "name": "Wikipedia — Royal Palace of Amsterdam",
+        "what": "واحد من تلات قصور تحت تصرف الملك بقانون من البرلمان؛ موقعه على الناحية الغربية من ساحة دام؛ بناؤه في نص القرن 17 كمجلس مدينة؛ تحوله لقصر ملكي 1808 في عهد نابوليون؛ المجلس القديم جنب بنك الصرف."
+      }
+    ]
+  },
+  {
+    "id": "edb4a2e5-b3eb-4bd6-a47b-6199148a95ae",
+    "slug": "prague-castle-largest-ancient-castle",
+    "date": "2026-12-26T05:33:28.194173+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/prague-castle-largest-ancient-castle/prague-castle-largest-ancient-castle-cover.jpg",
+    "coverCaption": "القلعة والكاتدرائية من ناحية الساحة.",
+    "coverCredit": "الصورة: Paul Korecky، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة پراگ»: أكبر قلعة قديمة في العالم، وفيها جوهرة مخبّية في أوضة سرية",
+    "deck": "مساحتها قريبة من 70 ألف متر، وطولها 570 متر. وهي مقر رئيس التشيك، ومكان سلطة من القرن التاسع.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Prague_Castle",
+        "name": "Wikipedia — Prague Castle",
+        "what": "مقر رئيس التشيك ومكان عمله؛ البناء في القرن التاسع ومقر ملوك بوهيميا وأباطرة الرومانية المقدسة ورؤساء تشيكوسلوفاكيا؛ جواهر التاج البوهيمي في أوضة مخبّية؛ جينيس: أكبر قلعة قديمة في العالم بمساحة تقرب من 70 ألف متر وطول 570 مترا وعرض 130؛ 2.59 مليون زائر في 2024؛ بداية التاريخ 870 بكنيسة العذراء مريم؛ كاتدرائية القديس ڤيتوس جوه المجمع."
+      }
+    ]
+  },
+  {
+    "id": "8be769e4-ef6b-4029-b8a7-61220fc0c6bf",
+    "slug": "ulm-minster-tallest-church-tower",
+    "date": "2026-12-26T05:32:24.816376+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/ulm-minster-tallest-church-tower/ulm-minster-tallest-church-tower-cover.jpg",
+    "coverCaption": "البرج من قريب.",
+    "coverCredit": "الصورة: Paul Colin Hennig firstdorsal.eu، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أولم مينستر»: أعلى برج كنيسة في العالم، ومش كاتدرائية خالص",
+    "deck": "برجها 161.53 متر، وخلص سنة 1890، وكان ساعتها رابع أعلى مبنى في العالم. والاسم «كاتدرائية» غلط، لأنها ما كانتش أبرشية أبدًا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ulm_Minster",
+        "name": "Wikipedia — Ulm Minster",
+        "what": "كنيسة قوطية للكنيسة الإنجيلية في أولم في بادن-ڤورتمبرگ؛ تاني أعلى مبنى كنيسة في العالم ببرج 161.53 مترا؛ رابع أعلى مبنى في العالم عند اكتمال الأبراج 1890؛ ليست كاتدرائية لأنها لم تكن مقر أسقف؛ الصحن والأقبية والأرچن."
+      }
+    ]
+  },
+  {
+    "id": "bd3f9982-d381-43bd-a666-735f2277adb2",
+    "slug": "salisbury-cathedral-spire-unity",
+    "date": "2026-12-26T05:31:51.62238+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/salisbury-cathedral-spire-unity/salisbury-cathedral-spire-unity-cover.jpg",
+    "coverCaption": "البرج والقمة من ناحية الساحة.",
+    "coverCredit": "الصورة: Rob Farrow، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ساليسبري»: كاتدرائية اتبنت في 38 سنة، وبرجها أعلى برج في إنجلترا",
+    "deck": "بين 1220 و1258، والبرج خلص بحلول 1330. والسرعة دي هي اللي خلّاها أنضف مثال على القوطي الإنجليزي المبكر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral",
+        "name": "Wikipedia — Salisbury Cathedral",
+        "what": "الاسم الرسمي والموقع في ساليسبري؛ من أهم أمثلة القوطي الإنجليزي المبكر؛ البناء بين 1220 و1258 في حوالي 38 سنة ووحدته غير المعتادة؛ البرج والقمة بحلول 1330 والقمة 123 مترا وهي الأعلى في إنجلترا."
+      }
+    ]
+  },
+  {
+    "id": "37e43129-e28a-4354-854c-8aaa6a14fa99",
+    "slug": "kairouan-great-mosque-model",
+    "date": "2026-12-26T05:31:29.121468+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/kairouan-great-mosque-model/kairouan-great-mosque-model-cover.jpg",
+    "coverCaption": "قبة الجامع من جوه.",
+    "coverCredit": "الصورة: IssamBarhoumi، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جامع القيروان»: واحد من أقدم مساجد الدنيا، وكل مسجد في المغرب اتأثر بيه",
+    "deck": "عقبة بن نافع أسسه سنة 670، ومساحته أكتر من 9000 متر. والمئذنة اللي فيه بقت موديل لكل شمال أفريقيا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan",
+        "name": "Wikipedia — Great Mosque of Kairouan",
+        "what": "مسجد في القيروان في تونس وهي موقع تراث عالمي؛ من أكبر المعالم الإسلامية في شمال أفريقيا؛ تأسيس عقبة بن نافع سنة 50 هجرية 670-671 وقت تأسيس المدينة؛ مساحة أكتر من 9000 متر مربع؛ من أقدم أماكن العبادة في العالم الإسلامي وموديل للمساجد بعده؛ المئذنة المربعة."
+      }
+    ]
+  },
+  {
+    "id": "d4e4460b-b775-459f-bbf4-abf6943f4364",
+    "slug": "malbork-castle-largest-brick-fortress",
+    "date": "2026-12-26T05:30:09.165642+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/malbork-castle-largest-brick-fortress/malbork-castle-largest-brick-fortress-cover.jpg",
+    "coverCaption": "القلعة من ناحية النهر.",
+    "coverCredit": "الصورة: Mario061073، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مالبورك»: أكبر قلعة في العالم بالمساحة، وبنوها رهبان محاربون",
+    "deck": "فرسان التيوتون بنوها في القرن الـ13 ووسّعوها في الـ14. وهي أكبر قلعة في العالم بالمساحة الأرضية، وموقع تراث عالمي.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Malbork_Castle",
+        "name": "Wikipedia — Malbork Castle",
+        "what": "مجمع قلاع قوطية بالطوب في مالبورك في پولندا؛ بناه فرسان التيوتون في القرن 13 وتوسّع في القرن 14؛ أكبر قلعة في العالم بالمساحة الأرضية؛ موقع تراث عالمي؛ اسم مارينبورگ؛ تقسيمه لقلعة عليا ووسطى وسفلى."
+      }
+    ]
+  },
+  {
+    "id": "0c06596e-ccef-43c4-bad1-09b135e03575",
+    "slug": "chartres-cathedral-five-predecessors",
+    "date": "2026-12-26T05:29:41.005788+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/chartres-cathedral-five-predecessors/chartres-cathedral-five-predecessors-cover.jpg",
+    "coverCaption": "الواجهة الغربية بالتفاصيل.",
+    "coverCredit": "الصورة: Gzen92، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«شارتر»: كاتدرائية قايمة على خمس كاتدرائيات قبلها، وأقدم حاجة فيها مش المبنى",
+    "deck": "اتبنت بين 1194 و1220، والموقع نفسه مستخدم من القرن الرابع. واللي خلّاها مشهورة إنها فضلت شبه زي ما كانت.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+        "name": "Wikipedia — Chartres Cathedral",
+        "what": "كاتدرائية كاتوليكية في شارتر ومقر أسقفها؛ البناء في الأغلب بين 1194 و1220؛ الموقع يحمل آثار خمس كاتدرائيات من القرن الرابع؛ الزجاج المعشّق والمتاهة والنحت في الواجهة الغربية."
+      }
+    ]
+  },
+  {
+    "id": "5378cc62-c0cd-4365-9fa4-610d2f2d26f4",
+    "slug": "monreale-cathedral-norman-mosaics",
+    "date": "2026-12-26T05:29:02.564658+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/monreale-cathedral-norman-mosaics/monreale-cathedral-norman-mosaics-cover.jpg",
+    "coverCaption": "واجهة الكاتدرائية من بره.",
+    "coverCredit": "الصورة: José Luiz، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مونريالي»: كنيسة نورماندية في صقلية، حيطانها كلها فسيفساء دهب",
+    "deck": "وليام التاني بدأها سنة 1174، ومكرّسة لميلاد العذراء. وفسيفساءها من أكبر اللي اتعمل في العالم المسيحي.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Monreale_Cathedral",
+        "name": "Wikipedia — Monreale Cathedral",
+        "what": "كنيسة كاتوليكية في مونريالي في صقلية؛ من أعظم أمثلة العمارة النورماندية؛ بداية البناء 1174 على يد وليام التاني وتكريسها لميلاد العذراء؛ رفعها لمرتبة كاتدرائية مطرانية بمرسوم لوتشيوس التالت؛ الفسيفساء والدير الداخلي."
+      }
+    ]
+  },
+  {
+    "id": "38dec248-0bf3-44a4-abd6-2a713641ce1f",
+    "slug": "trakai-island-castle-lake-galve",
+    "date": "2026-12-25T05:37:49.423415+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/trakai-island-castle-lake-galve/trakai-island-castle-lake-galve-cover.jpg",
+    "coverCaption": "القلعة من ناحية البحيرة.",
+    "coverCredit": "الصورة: Mojmir Churavy، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة تراكاي»: قلعة على جزيرة في بحيرة، اتبنت في القرن الـ14 واتبنيت تاني في الستينات",
+    "deck": "كِستوتيس بدأها، وابنه ڤيتاوتاس خلّصها حوالي 1409 ومات جواها سنة 1430. والسوفييت كانوا ضد إعادة بنائها.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Trakai_Island_Castle",
+        "name": "Wikipedia — Trakai Island Castle",
+        "what": "قلعة على جزيرة في بحيرة گالڤي في تراكاي؛ بداية البناء الحجري في القرن 14 على يد كِستوتيس؛ إكمال الأعمال الكبيرة حوالي 1409 على يد ڤيتاوتاس الكبير ووفاته في القلعة 1430؛ مركز من مراكز دوقية ليتوانيا الكبرى والأهمية الاستراتيجية؛ إعادة البناء في الخمسينات والستينات بمبادرة ليتوانية ومقاومة السلطات السوفييتية؛ متحف تاريخ تراكاي؛ المرحلة الأولى على أكبر جزيرة في البحيرة."
+      }
+    ]
+  },
+  {
+    "id": "195c52a0-4d72-442a-bed7-0ef73babcdb3",
+    "slug": "buda-castle-rebuilt-simplified-baroque",
+    "date": "2026-12-25T05:37:24.545103+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/buda-castle-rebuilt-simplified-baroque/buda-castle-rebuilt-simplified-baroque-cover.jpg",
+    "coverCaption": "القصر من ناحية نهر الدانوب بالليل.",
+    "coverCredit": "الصورة: hpgruesen، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة بودا»: قصر ملكي اتدمر في 1945، واتبنى تاني بشكل مبسّط في العهد الشيوعي",
+    "deck": "أول قصر على التلة خلص سنة 1265، والقصر الباروكي اللي بنشوفه اتبنى بين 1749 و1769. وبعد الحرب اتبنى تاني بنسخة أبسط.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Buda_Castle",
+        "name": "Wikipedia — Buda Castle",
+        "what": "مجمع القلعة والقصر التاريخي لملوك المجر؛ الاكتمال الأول 1265 والقصر الباروكي 1749-1769؛ الضرر في حصار بوداپست وإعادة البناء بالباروك المبسّط في العهد الشيوعي؛ معرض المجر الوطني ومتحف تاريخ بوداپست ومكتبة سيشيني؛ موقع القصر على تلة القلعة وأسوار حي القلعة ويونسكو 1987؛ أول سكن ملكي لبيلا الرابع 1247-1265؛ العهد العثماني ومخزن البارود وحصار 1529 والاحتلال 1541؛ حيطان الكورتينا ناحية الدانوب."
+      }
+    ]
+  },
+  {
+    "id": "9a12efe5-a6c1-4657-bfc7-be9f32116362",
+    "slug": "alcazar-seville-mudejar-palace",
+    "date": "2026-12-25T05:36:29.639631+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/alcazar-seville-mudejar-palace/alcazar-seville-mudejar-palace-cover.jpg",
+    "coverCaption": "حدائق القصر.",
+    "coverCredit": "الصورة: Martinvl، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قصر إشبيليا»: قصر ملكي لسه بيتستخدم، ومبني على قلعة إسلامية",
+    "deck": "بدأ في القرن العاشر تحت الأمويين، وبنى فيه بنو عباد والموحدون، وبعد 1248 كمّل عليه القشتاليون. ولسه سكن رسمي للعيلة المالكة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_Seville",
+        "name": "Wikipedia — Alcázar of Seville",
+        "what": "قصر ملكي تاريخي في إشبيليا وأحد المساكن الرسمية للعيلة المالكة؛ موقع القلعة الإسلامية من القرن 10 تحت الأمويين وتطويرها على يد العباديين والموحدين؛ إعادة البناء بعد الفتح القشتالي 1248؛ قصر بيدرو الأول على طراز المُدَجَّن في الستينات من القرن 14؛ أمثلة المُدَجَّن والطرز القوطية والنهضوية؛ استخدام الأدوار العليا كسكن ملكي؛ الجنانين."
+      }
+    ]
+  },
+  {
+    "id": "0d7e609e-ed16-44eb-b51d-9a1d03665e1b",
+    "slug": "palermo-cathedral-styles-in-one-wall",
+    "date": "2026-12-25T05:36:06.371057+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/palermo-cathedral-styles-in-one-wall/palermo-cathedral-styles-in-one-wall-cover.jpg",
+    "coverCaption": "قبة الكاتدرائية من بره.",
+    "coverCredit": "الصورة: José Luiz، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كاتدرائية پاليرمو»: مبنى واحد فيه نورماندي وعربي وقوطي وباروك",
+    "deck": "اتبنيت 1185 على أرض كنيسة بيزنطية أقدم، واتغيّرت لحد القرن التمنتاشر. والنتيجة إن اللي بتشوفه سجل حكم مش تصميم.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Palermo_Cathedral",
+        "name": "Wikipedia — Palermo Cathedral",
+        "what": "كنيسة أبرشية پاليرمو ومكرّسة لانتقال العذراء؛ تنوع الطرز بسبب الإضافات والتعديلات والترميمات وآخرها في القرن 18؛ البناء 1185 على يد والتر أوفاميل على مساحة بازيليكا بيزنطية؛ القباب والفسيفساء والتأثيرات الإسلامية في صقلية."
+      }
+    ]
+  },
+  {
+    "id": "2e0e0cc2-5388-4968-bed6-77972c02fd26",
+    "slug": "kyiv-pechersk-lavra-caves-and-printing",
+    "date": "2026-12-25T05:27:58.232332+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/kyiv-pechersk-lavra-caves-and-printing/kyiv-pechersk-lavra-caves-and-printing-cover.jpg",
+    "coverCaption": "كنائس اللاڤرا وقبابها الدهبية.",
+    "coverCredit": "الصورة: Jorge Láscar from Australia، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«لاڤرا كييف»: دير بدأ في كهوف، وطلع منه أول مطبعة كبيرة في أوكرانيا",
+    "deck": "دير الكهوف اللي بقى مركز للمسيحية الأرثوذكسية في شرق أوروبا. والطباعة كانت جزء من شغله، مش حاجة جانبية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kyiv_Pechersk_Lavra",
+        "name": "Wikipedia — Kyiv Pechersk Lavra",
+        "what": "دير كبير في المسيحية الشرقية ومنه اسم منطقة پيتشرسكي في كييف؛ التأسيس كدير كهوف في القرن 11 ومركز بارز للأرثوذكسية في شرق أوروبا؛ مطبعة الدير ودورها المبكر في الطباعة في أوكرانيا؛ الكهوف والممرات؛ موقع تراث عالمي مع كاتدرائية القديسة صوفيا."
+      }
+    ]
+  },
+  {
+    "id": "f99a1d50-821f-4b11-b71f-2fe1dff43830",
+    "slug": "tallinn-old-town-medieval-plan",
+    "date": "2026-12-25T05:27:37.351047+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/tallinn-old-town-medieval-plan/tallinn-old-town-medieval-plan-cover.jpg",
+    "coverCaption": "شارع في البلدة القديمة.",
+    "coverCredit": "الصورة: Eric Fischer، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تالين القديمة»: مدينة محافظة على مخطط من القرن الـ13، وحروب ما غيّرتهوش",
+    "deck": "مساحتها 113 هكتار، وأغلب مبانيها من القرنين 13 و16. واليونسكو سجّلتها 1997 لأن المخطط نفسه هو الأثر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tallinn_Old_Town",
+        "name": "Wikipedia — Tallinn Old Town",
+        "what": "أقدم جزء من تالين والحفاظ على الهيكل القروسطي والهانزي؛ نموذج لمخطط من القرن 13؛ اليونسكو 1997؛ مساحة 113 هكتارا ومنطقة عازلة 2253؛ أسوار تالين؛ بناء أغلب المباني بين القرنين 13 و16؛ الاحتلال الألماني 1941-1944."
+      }
+    ]
+  },
+  {
+    "id": "444ea9ef-7d14-4393-94ec-543106dbf443",
+    "slug": "rila-monastery-mountain-fortress",
+    "date": "2026-12-25T05:26:47.919982+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/rila-monastery-mountain-fortress/rila-monastery-mountain-fortress-cover.jpg",
+    "coverCaption": "الدير وأروقته من ناحية الفناء.",
+    "coverCredit": "الصورة: karel291، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دير ريلا»: أكبر دير أرثوذكسي في بلغاريا، اتبنى في وادي على ارتفاع 1147 متر",
+    "deck": "على بعد 117 كيلومتر من صوفيا، جوه محمية طبيعية. والمكان اللي بدأه ناسك واحد في القرن العاشر بقى قلعة ثقافية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rila_Monastery",
+        "name": "Wikipedia — Rila Monastery",
+        "what": "أكبر وأشهر دير أرثوذكسي في بلغاريا؛ موقعه في جبال ريلا على 117 كم من صوفيا وادي ريلسكا وارتفاع 1147 مترا داخل محمية طبيعية؛ اسمه من مؤسسه القديس إيوان الريلي (876-946)؛ مطبعة الدير ودورها في الطباعة؛ التخطيط حول فناء مركزي والأروقة الخشبية."
+      }
+    ]
+  },
+  {
+    "id": "1726de52-1a29-4c74-a3b4-80ed81628754",
+    "slug": "bruges-belfry-watchtower-and-archive",
+    "date": "2026-12-25T05:25:46.600358+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bruges-belfry-watchtower-and-archive/bruges-belfry-watchtower-and-archive-cover.jpg",
+    "coverCaption": "البرج بالليل من ناحية السوق.",
+    "coverCredit": "الصورة: Acediscovery، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برج أجراس بروج»: كان خزانة المدينة ومرقب حريق في نفس الوقت",
+    "deck": "اتضاف للسوق حوالي 1240، وبعد حريق 1280 اتبنى نصه العلوي من جديد. والأرشيف اللي جواه ضاع في نفس الحريق للأبد.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Belfry_of_Bruges",
+        "name": "Wikipedia — Belfry of Bruges",
+        "what": "برج أجراس قروسطي في وسط بروج؛ خزانة المدينة والأرشيف البلدي ومرقب الحرائق؛ إضافته للسوق نحو 1240 في فترة صناعة الصوف الفلمنكية؛ حريق 1280 وإعادة بناء النص العلوي وضياع الأرشيف؛ المرحلة العلوية ثمانية الأضلاع."
+      }
+    ]
+  },
+  {
+    "id": "452ba379-2bb1-4ddc-b638-c5bcb3cb59e2",
+    "slug": "stockholm-city-hall-nobel-banquet",
+    "date": "2026-12-25T05:25:21.106914+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/stockholm-city-hall-nobel-banquet/stockholm-city-hall-nobel-banquet-cover.jpg",
+    "coverCaption": "المبنى من ناحية الميه.",
+    "coverCredit": "الصورة: Jorge Láscar from Melbourne, Australia، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ستوكهولم سيتي هول»: مبنى بلدية بيقعد فيه عشاء نوبل كل سنة",
+    "deck": "اتبنى على أرض مطحنة قديمة، وفيه قاعات احتفال وقاعات شغل. واللي خلّاه مشهور عالميًا مش العمارة، ده عشاء واحد في السنة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+        "name": "Wikipedia — Stockholm City Hall",
+        "what": "مقر بلدية ستوكهولم على الطرف الشرقي من كونغسهولمن بجانب ريدرفياردن؛ مكاتب وقاعات مؤتمرات وقاعات احتفال؛ مكان عشاء نوبل؛ قرار المجلس 1907 بالبناء في موقع مطحنة إلدكڤارن والمسابقة المعمارية."
+      }
+    ]
+  },
+  {
+    "id": "1ef37613-693f-4797-8bc2-f8e81b831263",
+    "slug": "helsinki-cathedral-tribute-to-a-tsar",
+    "date": "2026-12-25T05:24:58.274632+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/helsinki-cathedral-tribute-to-a-tsar/helsinki-cathedral-tribute-to-a-tsar-cover.jpg",
+    "coverCaption": "الكاتدرائية من ناحية ساحة السنات.",
+    "coverCredit": "الصورة: Ranerana، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«هلسنكي»: كاتدرائية اتبنت تكريمًا لقيصر روسي، وغيّرت اسمها بعد الاستقلال",
+    "deck": "بُنيت بين 1830 و1852 كتحية لدوق فنلندا الكبير، الإمبراطور نيكولاي الأول. ولحد 1917 كان اسمها كنيسة القديس نيقولا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Cathedral",
+        "name": "Wikipedia — Helsinki Cathedral",
+        "what": "كاتدرائية أبرشية هلسنكي اللوثرية في كرونونهاكا على ساحة السنات؛ البناء 1830-1852 تكريما للإمبراطور نيكولاي الأول؛ اسم كنيسة القديس نيقولا حتى استقلال فنلندا 1917؛ مكانتها كمعلم رئيسي في المدينة."
+      }
+    ]
+  },
+  {
+    "id": "728dd1db-d6c5-4727-ab56-50e9c83a7828",
+    "slug": "westminster-abbey-coronations-and-burials",
+    "date": "2026-12-24T05:23:52.671342+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/westminster-abbey-coronations-and-burials/westminster-abbey-coronations-and-burials-cover.jpg",
+    "coverCaption": "الكنيسة من ناحية الشارع.",
+    "coverCredit": "الصورة: Dieglop، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«وستمنستر»: كنيسة اتوّج فيها 40 ملك من 1066، واندفن فيها 18",
+    "deck": "مبنى واحد شاف تتويج 40 ملك بريطاني، وجنازات 18، و16 جواز ملكي. وده اللي خلّاه أهم مبنى سياسي في إنجلترا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Westminster_Abbey",
+        "name": "Wikipedia — Westminster Abbey",
+        "what": "الاسم الرسمي والموقع في وستمنستر بلندن؛ تتويج 40 ملكا من 1066 وقبور 18 ملكا و16 جوازا ملكيا من 1100؛ دير بندكتيني بحلول نص القرن 10؛ مبنى إدوارد المعترف في الأربعينات من القرن 11 ودفنه فيه؛ بداية المبنى الحالي 1245 بأمر هنري التالت؛ حل الدير 1559 والكنيسة الملكية الخاصة."
+      }
+    ]
+  },
+  {
+    "id": "855a8ebd-d667-4dfb-a5b5-675654f6e5ac",
+    "slug": "st-vitus-cathedral-prague-castle",
+    "date": "2026-12-24T05:23:26.010568+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/st-vitus-cathedral-prague-castle/st-vitus-cathedral-prague-castle-cover.jpg",
+    "coverCaption": "الصحن المركزي.",
+    "coverCredit": "الصورة: Ray Swi-hymn from Sijhih-Taipei, Taiwan، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«القديس ڤيتوس»: أكبر كنيسة في التشيك، ومبنى جوّه قلعة، وملك الدولة",
+    "deck": "جوا قلعة پراگ، وفيها قبور ملوك بوهيميا وأباطرة الرومانية المقدسة. وطولها 124 متر، ومِلكها الحكومة التشيكية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/St._Vitus_Cathedral",
+        "name": "Wikipedia — St. Vitus Cathedral",
+        "what": "الاسم الرسمي ومقر أسقف پراگ والتكريس للقديس ڤيتوس حتى 1997؛ مثال بارز للقوطية وأكبر وأهم كنيسة في التشيك؛ داخل قلعة پراگ وقبور ملوك بوهيميا وأباطرة الرومانية المقدسة؛ ملكية الحكومة التشيكية كجزء من مجمع القلعة؛ الأبعاد 124 في 60 مترا."
+      }
+    ]
+  },
+  {
+    "id": "06926174-5aec-4158-b682-7e3d6cd30f74",
+    "slug": "canterbury-cathedral-becket-pilgrims",
+    "date": "2026-12-24T05:22:49.579057+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/canterbury-cathedral-becket-pilgrims/canterbury-cathedral-becket-pilgrims-cover.jpg",
+    "coverCaption": "الصحن المركزي.",
+    "coverCredit": "الصورة: MMKaresz، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كانتربري»: كنيسة اتوسّعت عشان تستقبل حجاج راجل اتقتل جواها",
+    "deck": "أسقف اتقتل في الكاتدرائية سنة 1170، وبعدها بنى المهندسين امتداد شرقي ضخم عشان يستقبل الزحمة. والعمارة هنا اتبنت على دم.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Canterbury_Cathedral",
+        "name": "Wikipedia — Canterbury Cathedral",
+        "what": "كنيسة رئيس أساقفة كانتربري والقائد الرمزي للأنجليكانية؛ كانتربري في كِنت وموقع تراث عالمي والاسم الرسمي؛ التأسيس 597 وإعادة البناء 1070-1077؛ توسيع الطرف الشرقي في أول القرن 12؛ إعادة البناء القوطي بعد حريق 1174 والامتدادات الشرقية لحجاج ضريح توماس بيكيت؛ قتل بيكيت في الكاتدرائية 1170."
+      }
+    ]
+  },
+  {
+    "id": "3d39cfce-d51a-4a97-908d-98bd46e28c6c",
+    "slug": "gdansk-main-town-rebuilt-brick",
+    "date": "2026-12-24T05:16:54.19182+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/gdansk-main-town-rebuilt-brick/gdansk-main-town-rebuilt-brick-cover.jpg",
+    "coverCaption": "ساحة المدينة القديمة.",
+    "coverCredit": "الصورة: Bybbisch94، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جدانسك»: مدينة أعادت بناء نفسها بالطوب، واللي بتشوفه مش قديم زي ما بتفتكر",
+    "deck": "المدينة القديمة اتحوّلت لأنقاض في 1945، واتبنيت تاني بنفس الشكل. واللي بيمشي فيها النهارده بيمشي في قرار سياسي.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk",
+        "name": "Wikipedia — Gdańsk",
+        "what": "موقع المدينة على البلطيق وعاصمة پوميرانيا و486 ألف نسمة والميناء الرئيسي؛ مصب موتلاڤا وخليج جدانسك وتري سيتي 1.5 مليون؛ أول ذكر 997 وسلالتا پياست وسامبوريد والتنقل بين پولندا والتيوتونيين؛ حقوق المدينة القديمة نحو 1377 والمدينة الجديدة 1380؛ العلاقات التجارية مع بروج ونوڤگورود ولشبونة وإشبيليا؛ 1945 والهجرة والطرد والتوطين؛ البوابة الخضراء وبيت آرتوس ونافورة نيپتون وكنيسة السيدة مريم؛ تضامن في التمانينات."
+      }
+    ]
+  },
+  {
+    "id": "ea5c8c9f-e2e1-41a3-8203-88992e38a125",
+    "slug": "stephansdom-vienna-fire-1945",
+    "date": "2026-12-24T05:16:29.442198+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/stephansdom-vienna-fire-1945/stephansdom-vienna-fire-1945-cover.jpg",
+    "coverCaption": "الواجهة والبرج من ناحية الساحة.",
+    "coverCredit": "الصورة: Pedro Szekely from Los Angeles, USA، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«شتيفانسدوم»: سقفها وقع سنة 1945، والقبو اللي تحته نجّى المنبر",
+    "deck": "الكنيسة اللي في نص ڤيينا اتبنت على أنقاض كنيستين، وسقفها الملوّن بقى رمز المدينة. والنار اللي ضربتها في 1945 هي اللي حكايتها.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna",
+        "name": "Wikipedia — St. Stephen's Cathedral, Vienna",
+        "what": "كنيسة الأم لأبرشية ڤيينا ومقر الأسقف؛ الشكل الروماني والقوطي في عهد الدوق رودولف الرابع (1339-1365)؛ المبنى على أنقاض كنيستين أولهم اتدشّنت 1147؛ السقف الملوّن و256 درجة؛ أمر القائد الألماني في أبريل 1945 والنار في 12 أبريل وسقوط السقف؛ أقفاص الطوب حوالين المنبر وقبر فريدريك التالت؛ ضياع كورس الكورال 1487؛ المنبر الحجري ونسبته لأنطون پيلگرام ثم نيكلاس جيرهارت ڤان لايدن."
+      }
+    ]
+  },
+  {
+    "id": "2ecfc856-585d-48cc-bf26-4a8bc7bc631c",
+    "slug": "milan-cathedral-six-centuries",
+    "date": "2026-12-24T05:15:56.00734+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/milan-cathedral-six-centuries/milan-cathedral-six-centuries-cover.jpg",
+    "coverCaption": "الصحن المركزي جوه الدومو.",
+    "coverCredit": "الصورة: Darafsh، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دومو ميلانو»: بدأوا 1386 وخلّصوا التفاصيل 1965، يعني 579 سنة",
+    "deck": "أكبر كنيسة في إيطاليا، وبنوها بالطوب في الأول، وبعدين جابوا مهندس فرنسي يغيّر الخطة. والمدونينا فضلت آخر حاجة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Milan_Cathedral",
+        "name": "Wikipedia — Milan Cathedral",
+        "what": "مقر أسقف ميلانو وأكبر كنيسة في إيطاليا؛ البداية 1386 بأسقف أنطونيو دا سالوتسو؛ خطة الطوب اللومباردي لأورسينيغو والمهندس الفرنسي نيكولا دي بونافانتور 1389؛ توقف البناء ومقابر 1424 وشبابيك الحنية في السبعينات من القرن 15؛ تغطية السقف 1682؛ برج المدونينا 1762 على 108.5 متر؛ اكتمال التفاصيل 1965."
+      }
+    ]
+  },
+  {
+    "id": "1e53eba4-b0bb-4895-b4c1-b182eec05226",
+    "slug": "santiago-compostela-tomb-of-an-apostle",
+    "date": "2026-12-24T05:15:38.005382+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/santiago-compostela-tomb-of-an-apostle/santiago-compostela-tomb-of-an-apostle-cover.jpg",
+    "coverCaption": "برج الكاتدرائية من ناحية الساحة.",
+    "coverCredit": "الصورة: amaianos from Galicia، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سانتياغو دي كومپوستيلا»: كنيسة اتبنت فوق قبر، والبخور فيها بيطير بسرعة 80 كم/س",
+    "deck": "المبنى جرانيت، ومخططه زي كنيسة في تولوز. واللي بيخلّيه مختلف إنه واحد من أربع كنائس في العالم مبنية فوق قبر رسول.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral",
+        "name": "Wikipedia — Santiago de Compostela Cathedral",
+        "what": "موقع التراث العالمي في جاليسيا؛ القبر المنسوب للقديس يعقوب الكبير؛ من أربع كنائس في العالم فوق قبر رسول مع سانت پيترو وتشيناي وإزمير؛ البناء بالجرانيت ومخطط سان سيرنين في تولوز؛ توقف البناء عدة مرات؛ الواجهة الباروكية؛ البوتافوميرو بسرعة 80 كم/س؛ تاريخ الحج."
+      }
+    ]
+  },
+  {
+    "id": "c3f8cceb-1ef0-4071-8ace-976259250d3c",
+    "slug": "strasbourg-cathedral-steinbach-family",
+    "date": "2026-12-24T05:15:00.155779+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/strasbourg-cathedral-steinbach-family/strasbourg-cathedral-steinbach-family-cover.jpg",
+    "coverCaption": "الواجهة والبرج من ناحية الساحة.",
+    "coverCredit": "الصورة: W. Bulach، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ستراسبورغ»: تلات أجيال من عيلة واحدة بنوا واجهتها، والرواق الروماني لسه جواها",
+    "deck": "الأب إرڤين شتاينباخ بدأ الشغل سنة 1277، وبعده ابنه وحفيده. والنتيجة مبنى فيه روماني وقوطي شعاعي في نفس الحجر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Strasbourg_Cathedral",
+        "name": "Wikipedia — Strasbourg Cathedral",
+        "what": "كاتدرائية كاتوليكية في ستراسبورغ بالألزاس؛ أجزاء رومانية كبيرة ومن أحسن أمثلة القوطية الشعاعية؛ إرڤين فون شتاينباخ من 1277 حتى 1318 ثم يوهانس وجيرلاخ؛ الساعة الفلكية والزجاج المعشّق والوردة."
+      }
+    ]
+  },
+  {
+    "id": "30d7c333-163d-4a41-87f9-54988dc62ba7",
+    "slug": "dome-of-the-rock-oldest-islamic-building",
+    "date": "2026-12-24T05:14:04.558947+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/dome-of-the-rock-oldest-islamic-building/dome-of-the-rock-oldest-islamic-building-cover.jpg",
+    "coverCaption": "القبة والصخرة من ناحية الساحة.",
+    "coverCredit": "الصورة: Viktória Nižninská، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قبة الصخرة»: أقدم مبنى إسلامي باقي في العالم، واتبنى في وقت فتنة",
+    "deck": "عبد الملك بن مروان بناها بين 691 و692، وفيها أقدم نقوش بتعلن الإسلام. والمبنى ثماني، وفوق صخرة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Dome_of_the_Rock",
+        "name": "Wikipedia — Dome of the Rock",
+        "what": "مشهد إسلامي ثماني في قلب مجموعة الأقصى على جبل الهيكل في القدس؛ أقدم عمل باقي من العمارة الإسلامية وأقدم مبنى ديني أثري بأمر حاكم مسلم وأقدم نقوش تعلن الإسلام؛ البناء الأموي بأمر عبد الملك بن مروان بين 691 و692 في الفتنة التانية؛ الصخرة والإسراء والمعراج وموقع الذبيحة والهيكل التاني."
+      }
+    ]
+  },
+  {
+    "id": "cd3d29b8-a3c1-4e3b-9515-824b3a09f855",
+    "slug": "toledo-cathedral-five-naves",
+    "date": "2026-12-24T05:13:36.653514+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/toledo-cathedral-five-naves/toledo-cathedral-five-naves-cover.jpg",
+    "coverCaption": "المذبح الرئيسي جوه الكاتدرائية.",
+    "coverCredit": "الصورة: Fernando، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كاتدرائية توليدو»: خمس أروقة عشان تشيل جامع قديم، ومكانة «پریماتية» من 1088",
+    "deck": "بدأت 1226 على موديل بورج، وخلصت أقبيتها سنة 1493. واللقب اللي فوقها أقدم من المبنى نفسه بمية سنة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Toledo_Cathedral",
+        "name": "Wikipedia — Toledo Cathedral",
+        "what": "مقر أبرشية توليدو؛ لقب پریماتية من 1088 بمنح من أوربان التاني؛ من تلات كاتدرائيات القرن 13 العالية في إسبانيا؛ البداية 1226 في عهد فرناندو التالت وأقبية الصحن 1493 في عهد الملوك الكاتوليك؛ موديل بورج ومخطط الخمس أروقة لتغطية مساحة الجامع القديم."
+      }
+    ]
+  },
+  {
+    "id": "a91bab8a-b20a-46b0-9aeb-733d5bd05b22",
+    "slug": "lincoln-cathedral-earthquake-gothic",
+    "date": "2026-12-23T06:07:25.231492+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/lincoln-cathedral-earthquake-gothic/lincoln-cathedral-earthquake-gothic-cover.jpg",
+    "coverCaption": "الواجهة الغربية بالبرجين.",
+    "coverCredit": "الصورة: Richard Croft، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«لينكولن»: كاتدرائية هدّها زلزال سنة 1185، فبقى عندها فرصة تتبني من أول وجديد",
+    "deck": "أقدم أجزائها من 1072، والزلزال خلّى المعماريين يجرّبوا طراز جديد. وفيها واحدة من أربع نسخ أصلية من الماجنا كارتا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lincoln_Cathedral",
+        "name": "Wikipedia — Lincoln Cathedral",
+        "what": "مقر أسقف لينكولن وكنيسة الأم للأبرشية وتصنيف الدرجة الأولى؛ بداية المبنى 1072 مع ريميغيوس دي فيكام ونقله للمقر من دورتشستر؛ الاكتمال 1092 والزلزال 1185؛ إعادة البناء بمراحل الطراز الإنجليزي المبكر والمزخرف والعمودي؛ نسخة من الماجنا كارتا في قلعة لينكولن؛ رابع أكبر كاتدرائية في المملكة المتحدة بحوالي 5000 متر مربع؛ اقتباس جون راسكن."
+      }
+    ]
+  },
+  {
+    "id": "dec851fc-cdfd-4580-9b6e-c3011ef5d23d",
+    "slug": "wroclaw-centennial-hall-concrete",
+    "date": "2026-12-23T06:07:04.367499+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/wroclaw-centennial-hall-concrete/wroclaw-centennial-hall-concrete-cover.jpg",
+    "coverCaption": "القاعة من ناحية الساحة.",
+    "coverCredit": "الصورة: Jar.ciurus، رخصة CC BY-SA 3.0 pl، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قاعة المئوية» في ڤروتسواف: أول مبنى خرسانة مسلحة يدخل قائمة التراث العالمي",
+    "deck": "مكس بيرج بناها بين 1911 و1913 على شكل وريقة رباعية، والقبة ستيل وزجاج. وبتشيل 7000 واحد في الفراغ الدائري.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Centennial_Hall_(Wroc%C5%82aw)",
+        "name": "Wikipedia — Centennial Hall (Wrocław)",
+        "what": "بناء القاعة بمخططات مكس بيرج 1911-1913 ووظيفتها المتعددة؛ مكانتها كمعلم في عمارة الخرسانة المسلحة؛ تسجيلها معلم تاريخي وطني في 20 أبريل 2005 مع جناح القباب الأربع والپرگولا والإگليكا؛ اليونسكو 2006؛ الشكل الوريقي المتماثل والفراغ الدائري لـ7000 شخص والقبة 23 مترا من الستيل والزجاج؛ إعلان فريدريك ڤيلهلم التالت في بريسلاو 10 مارس 1813 والذكرى المئوية."
+      }
+    ]
+  },
+  {
+    "id": "1ec16645-2772-4c2b-8fc8-42edb3373720",
+    "slug": "registan-samarkand-three-madrasas",
+    "date": "2026-12-23T05:36:14.663287+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/registan-samarkand-three-madrasas/registan-samarkand-three-madrasas-cover.jpg",
+    "coverCaption": "قبة ومئذنة في ريگستان.",
+    "coverCredit": "الصورة: Bgag، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ريگستان»: ساحة واحدة فيها تلات مدارس، وكل واحدة بتحكي سلالة مختلفة",
+    "deck": "الساحة كانت قلب الإمبراطورية التيمورية، وبعدها بقت سوق وجامعة وساحة إعدامات. والمدارس التلاتة اتقفلت على مدى 400 سنة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Registan",
+        "name": "Wikipedia — Registan",
+        "what": "ساحة عامة في سمرقند وقلب الإمبراطورية التيمورية ومركز تجاري وتعليمي واحتفالي؛ تلات مدارس: أولوغ بيك وشيردار وتيلاكاري في عهد السلالة الجانيدية؛ جامع الجمعة بعد الغزو المغولي وموقع انتفاضة السربدار 1365؛ الإعلانات الملكية بأنابيب جارچي والإعدامات العلنية؛ المقرنصات ومركز عصر النهضة التيموري."
+      }
+    ]
+  },
+  {
+    "id": "62c1b14a-abb1-41f3-9856-11a8e1d7d7d9",
+    "slug": "frauenkirche-dresden-rebuilt-from-rubble",
+    "date": "2026-12-23T05:35:46.612687+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/frauenkirche-dresden-rebuilt-from-rubble/frauenkirche-dresden-rebuilt-from-rubble-cover.jpg",
+    "coverCaption": "قبة الكنيسة.",
+    "coverCredit": "الصورة: Dietmar Rabich، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«فراونكيرشه»: كنيسة اتهدّت في 1945، وحجارتها قعدت 45 سنة في كومة في نص المدينة",
+    "deck": "اتبنيت في القرن التمنتاشر بقبة من أكبر قباب أوروبا، واتهدّت في قصف درسدن. ورجعت تتبني بين 1994 و2005.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden",
+        "name": "Wikipedia — Frauenkirche, Dresden",
+        "what": "كنيسة لوثرية في درسدن؛ تدميرها في قصف الحلفاء وإعادة بنائها 1994-2005؛ تالت مبنى في الموقع؛ الكنيسة الكاتوليكية الأولى وتحولها للپروتستانتية؛ مبنى الباروك في القرن 18 وحجر الأساس 26 أغسطس 1726 ونسخة إقرار أوجسبورج؛ من أكبر قباب أوروبا وبناؤها كإشارة لبقاء السكان پروتستانت؛ وقف إعادة البناء في شرق ألمانيا والحجارة 45 سنة؛ استخدام الحجارة الأصلية في إعادة البناء."
+      }
+    ]
+  },
+  {
+    "id": "64c17a58-2fe3-4215-9f54-ff9c34004451",
+    "slug": "zagreb-cathedral-bolle-neogothic",
+    "date": "2026-12-23T05:35:16.923743+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/zagreb-cathedral-bolle-neogothic/zagreb-cathedral-bolle-neogothic-cover.jpg",
+    "coverCaption": "الكاتدرائية من ناحية ساحة كاپتول.",
+    "coverCredit": "الصورة: Koreanovsky، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كاتدرائية زغرب»: زلزال 1880 هدّها، فمعماري ألماني بنى نسخة قوطية من أول وجديد",
+    "deck": "أصلها كنيسة من 1217، والزلزال خلّى نصّها أطلال. واللي بتشوفه النهارده مش ترميم، ده مبنى اتولد في القرن التسعتاشر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zagreb_Cathedral",
+        "name": "Wikipedia — Zagreb Cathedral",
+        "what": "موقعها في كاپتول واسمها الرسمي؛ أعلى مبنى ديني في كرواتيا وأضخم مبنى قوطي جنوب شرق الألب؛ الاكتمال 1217 على الطراز الروماني والضرر في الغزو التتاري 1242؛ إعادة البناء القوطي؛ زلزال 1880 وترميم هيرمان بولّيه والبرجان فوق 108 أمتار؛ رمزية المدينة وسجل الممتلكات الثقافية 2013."
+      }
+    ]
+  },
+  {
+    "id": "6a91b3ed-cc0c-4b64-88d5-8336fef271ff",
+    "slug": "dubrovnik-walls-1940-metres",
+    "date": "2026-12-23T05:34:44.981076+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/dubrovnik-walls-1940-metres/dubrovnik-walls-1940-metres-cover.jpg",
+    "coverCaption": "الأسوار فوق البحر في دبروڤنيك.",
+    "coverCredit": "الصورة: Bernard Gagnon، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أسوار دبروڤنيك»: 1940 متر حجر شالوا جمهورية، وبقوا تذكرة بيدفعها مليون زاير",
+    "deck": "الأسوار بُنيت في الأساس بين القرنين 13 و17، وارتفاعها بيوصل 25 متر. والمدينة اللي حمت جمهورية تجارية بقت بتحمي نفسها بالسياحة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik",
+        "name": "Wikipedia — Walls of Dubrovnik",
+        "what": "حصون المناطق الخارجية وقوانين 1272؛ بناء الأسوار بين القرنين 13 و17؛ 1940 مترا و25 مترا ارتفاعا؛ تلات أبراج دائرية و14 مربعا وخمسة حصون وتحصينان زاويان وقلعة القديس يوحنا؛ حصن بوكار؛ لاجئو إپيداوروم وراغوزا؛ اليونسكو وأكثر من 1.2 مليون زائر؛ حصار 1991-1992 والقصف."
+      }
+    ]
+  },
+  {
+    "id": "9aa33393-a926-4ee0-86f4-2c39ad9bfe9d",
+    "slug": "reims-cathedral-coronation-and-shells",
+    "date": "2026-12-23T05:34:12.867698+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/reims-cathedral-coronation-and-shells/reims-cathedral-coronation-and-shells-cover.jpg",
+    "coverCaption": "واجهة الكاتدرائية.",
+    "coverCredit": "الصورة: Tournasol7، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«رانس»: كاتدرائية تتويج ملوك فرنسا، اتدقّت بالمدفعية الألمانية سنة 1914",
+    "deck": "اتبنيت في القرنين 13 و14، واتوّج فيها ملوك فرنسا قرون. وفي 1914 وقفت في وش قذائف، ورجعت تتعمّر تاني.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Reims_Cathedral",
+        "name": "Wikipedia — Reims Cathedral",
+        "what": "مقر أبرشية رانس ومكان تتويج ملوك فرنسا؛ من أهم أعمال القوطية ومليون زائر سنويا ويونسكو 1991؛ التأسيس على يد نيكاسيوس في أول القرن الخامس وتعميد كلوڤيس على يد ريميغيوس؛ بناء المبنى الحالي في القرنين 13 و14؛ أضرار الثورة الفرنسية وترميم القرن 19؛ قصف 4 سبتمبر 1914 من 7 كيلومترات والترميم بعد الحرب؛ قانون 1905 وملكية الدولة؛ نقل تماثيل الواجهة من 1967 إلى قصر تو واستبدالها بنسخ؛ رمزية المصالحة الفرنسية-الألمانية."
+      }
+    ]
+  },
+  {
+    "id": "648081a0-6137-4167-843f-bb60e0235f30",
+    "slug": "pisa-tower-lean-that-made-it-famous",
+    "date": "2026-12-23T05:33:43.219493+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/pisa-tower-lean-that-made-it-famous/pisa-tower-lean-that-made-it-famous-cover.jpg",
+    "coverCaption": "البرج من ناحية ساحة الكاتدرائية.",
+    "coverCredit": "الصورة: PaestumPaestum، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برج پيزا»: الميلان مش عيب هندسي، ده اللي خلّاه أشهر مبنى في إيطاليا",
+    "deck": "بدأ يميل وهو بيتبني في القرن الـ12، ووصل 5.5 درجة سنة 1990. شغل بين 1993 و2001 رجّعه لـ3.97، والمبنى لسه مايل.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+        "name": "Wikipedia — Leaning Tower of Pisa",
+        "what": "كامبانيل كاتدرائية پيزا وميلان نحو أربع درجات بسبب أساس غير مستقر؛ المباني التلاتة في الساحة؛ 55.86 و56.67 مترا و2.44 متر سمك القاعدة و14,500 طن و296 أو 294 درجة؛ بداية الميلان في القرن 12 واكتمال البناء في القرن 14 ووصوله 5.5 درجة في 1990 وتثبيته 1993-2001 إلى 3.97؛ أكثر من 5 ملايين زائر سنويا؛ خلاف هوية المعماري وجوجليلمو وبونانو پيزانو؛ حكاية جاليليو 1589-1592."
+      }
+    ]
+  },
+  {
+    "id": "9e62359f-5c94-40ee-8d5f-5ef1d0a379df",
+    "slug": "st-peters-basilica-120-years-six-architects",
+    "date": "2026-12-23T05:32:46.459322+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/st-peters-basilica-120-years-six-architects/st-peters-basilica-120-years-six-architects-cover.jpg",
+    "coverCaption": "واجهة الكنيسة من ناحية الساحة.",
+    "coverCredit": "الصورة: Alvesgaspar، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سانت پيترو»: أكبر كنيسة في العالم، بنوها 120 سنة وستة معمارين",
+    "deck": "بدأت 1506 وخلصت 1626. واللي بيشوفها النهارده مش تصميم واحد، ده قرارات متناقضة حسمها الوقت.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
+        "name": "Wikipedia — St. Peter's Basilica",
+        "what": "موقعها في الڤاتيكان؛ تخطيط نيكولاس الخامس ويوليوس التاني لتحل محل كنيسة قسطنطين؛ البداية 18 أبريل 1506 والاكتمال 18 نوفمبر 1626؛ برامانتي وميكيلانجيلو وماديرنو وبرنيني؛ أكبر كنيسة في العالم بالقياس الداخلي؛ ليست الكنيسة الأم ولا كاتدرائية روما (لاتيرانو)؛ القبة وخط سما روما والساحة ذات الرواقين."
+      }
+    ]
+  },
+  {
+    "id": "86074319-814b-4f91-97e0-0c2911a540fa",
+    "slug": "st-marks-basilica-spolia-venice",
+    "date": "2026-12-23T05:32:25.065061+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/st-marks-basilica-spolia-venice/st-marks-basilica-spolia-venice-cover.jpg",
+    "coverCaption": "الكنيسة والكامبانيل من ناحية ساحة سان ماركو.",
+    "coverCredit": "الصورة: Didier Descouens، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سان ماركو»: كنيسة اتبنت من غنايم القسطنطينية، ومساحتها اتغيّرت عشان الذوق",
+    "deck": "المبنى الحالي بدأ حوالي 1063 وموديله كنيسة في القسطنطينية. واللي خلّاه كنيسة دولة مش الصلاة، ده الفلوس والسياسة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/St_Mark%27s_Basilica",
+        "name": "Wikipedia — St Mark's Basilica",
+        "what": "الكاتدرائية البطريركية ومقر البطريرك 1807 بدل سان پيترو دي كاستيلو؛ رفات القديس مرقس؛ موقعها في ساحة سان ماركو وارتباطها بقصر الدوج؛ تبعيتها للدوج قبل 1797؛ تالت كنيسة وبدايتها نحو 1063 وموديل كنيسة الرسل المقدسين؛ الطرز البيزنطي والروماني والإسلامي؛ الخيول البرونزية والفسيفساء الدهبية وإعادة عملها؛ نهب القسطنطينية 1204-1261."
+      }
+    ]
+  },
+  {
+    "id": "00b3429c-4b23-4850-b1aa-991ab41c486d",
+    "slug": "notre-dame-paris-saved-by-a-novel",
+    "date": "2026-12-22T11:34:31.219829+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/notre-dame-paris-saved-by-a-novel/notre-dame-paris-saved-by-a-novel-cover.jpg",
+    "coverCaption": "الواجهة الغربية للكاتدرائية.",
+    "coverCredit": "الصورة: P e z i، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«نوتردام»: كاتدرائية أنقذها كتاب، وبنتها الدولة في خمس سنين",
+    "deck": "بدأت 1163 وخلصت 1260، واتهدّت في الثورة، ورجعت بفضل رواية ڤيكتور هوجو. وفي 2019 ولعت، ورجعت تفتح ديسمبر 2024.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+        "name": "Wikipedia — Notre-Dame de Paris",
+        "what": "موقعها في جزيرة سيتي؛ القبو المضلّع والدعامات الطايرة والشبابيك الدائرية والزخرفة النحتية؛ تلات أرچن وأجراس ضخمة؛ البداية 1163 مع موريس دي سولي والاكتمال نحو 1260؛ تدنيس الثورة في التسعينات؛ تتويج نابوليون والجنازات؛ رواية هوجو 1831 والترميم 1844-1864 بڤيوليه-لو-دوك؛ ماجنيفيكات 1944؛ تنظيف الواجهة من 1963 وترميم 1991-2000؛ حريق أبريل 2019 وإعادة الفتح ديسمبر 2024."
+      }
+    ]
+  },
+  {
+    "id": "9f85301f-8a71-4117-bbc9-f1d3c5348e0b",
+    "slug": "trinity-college-long-room-deposit-law",
+    "date": "2026-12-22T11:33:58.58023+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/trinity-college-long-room-deposit-law/trinity-college-long-room-deposit-law-cover.jpg",
+    "coverCaption": "قاعة لونج رووم في مكتبة ترينيتي كوليدج.",
+    "coverCredit": "الصورة: Zairon، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«لونج رووم» في دبلن: أجمل قاعة كتب في العالم، والسبب قانون مش هندسة",
+    "deck": "المكتبة اللي بيسافر لها الناس عشان يشوفوا رفوفها عمرها 300 سنة، وقوتها مش في الخشب: في قانون بيجبر الناشرين يبعتوا كل كتاب.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Library_of_Trinity_College_Dublin",
+        "name": "Wikipedia — Library of Trinity College Dublin",
+        "what": "أكبر مكتبة في أيرلندا؛ الإيداع القانوني والحق على منشورات المملكة المتحدة؛ المكتبة القديمة ولونج رووم؛ كتاب كيلز 1661 وقيثارة برايان بورو وبيان 1916؛ توماس بره والبناء 1712-1732؛ عرض مجلد واحد وتغيير الصفحات وفاترينة 2020؛ مبنى 1967 لپول كوراليك وتسميته بيركلي 1978 وتغيير الاسم 2023 وبولاند 2024 والتصويت؛ كرة جايا 2023 وربطها بتحديث الحماية من الحريق بعد حريق نوتردام 2019."
+      }
+    ]
+  },
+  {
+    "id": "fdc7c531-1972-4a24-a664-e743fdb7cd78",
+    "slug": "neuschwanstein-castle-built-for-a-composer",
+    "date": "2026-12-22T11:33:03.864668+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/neuschwanstein-castle-built-for-a-composer/neuschwanstein-castle-built-for-a-composer-cover.jpg",
+    "coverCaption": "القلعة من ناحية الوادي.",
+    "coverCredit": "الصورة: Softeis، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«نويشڤانشتاين»: قلعة اتبنت لملحّن، وصاحبها مات قبل ما يسكنها",
+    "deck": "لودڤيج التاني دفع من فلوسه واستلف كتير عشان يبنيها. خلصت 1892، وهو مات 1886، ففتحوها للجمهور على طول.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+        "name": "Wikipedia — Neuschwanstein Castle",
+        "what": "موقع القلعة في شفابيا فوق شڤانجاو ومضيق پولات؛ أمر لودڤيج التاني كنُزلة وتكريما لڤاجنر؛ البناء 1869-1892 بمخططات ريدل والطراز الروماني الجديد؛ قاعة العرش وغرفة النوم وقاعة المنشدين؛ التمويل من ثروته الشخصية والاستلاف لا من المال العام؛ وفاته 1886 وفتحها للجمهور بعده؛ 61 مليون زائر و1.3 مليون سنويا و6000 يوميا في الصيف؛ زيارته لڤارتبورج وپييرفون؛ يونسكو 2025؛ 65 مترا وأعلى قلعة حسب جينيس."
+      }
+    ]
+  },
+  {
+    "id": "883144e2-9a50-42a5-8e79-e868958841e3",
+    "slug": "pena-palace-sintra-romantic-ruin",
+    "date": "2026-12-22T11:32:36.559611+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/pena-palace-sintra-romantic-ruin/pena-palace-sintra-romantic-ruin-cover.jpg",
+    "coverCaption": "القصر والقبة الحمرا من ناحية التلة.",
+    "coverCredit": "الصورة: CEphoto, Uwe Aranas، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قصر پينا»: دير اتهدّ بزلزال، فبقى قصر ألوانه بتقول إن الحكاية مش حقيقية",
+    "deck": "ملك اشترى الأطلال سنة 1838 وبنى فوقها قصر رومانسي. والألوان اللي الناس بتحبها كانت قرار ملك، مش قرار معماري.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pena_Palace",
+        "name": "Wikipedia — Pena Palace",
+        "what": "موقع القصر في سينترا والريڤييرا الپرتغالية وإطلالته؛ معلم وطني ومن تعبيرات الرومانسية ويونسكو وعجائب الپرتغال السبع واستخدامه في مناسبات الدولة؛ تشابيل السيدة پينا وحج جواو التاني 1493 ومانويل الأول والدير؛ 18 راهبا؛ الصاعقة وزلزال 1755؛ شراء فرديناند التاني 1838 للأطلال والأراضي وقلعة المغاربة؛ البناء 1842-1854 وشبه الاكتمال 1847 وتدخل الملك والملكة في الزخرفة؛ القلاع على الراين كمرجع."
+      }
+    ]
+  },
+  {
+    "id": "6537e266-aa3e-4c9a-ad0f-2e1a97d69562",
+    "slug": "cologne-cathedral-632-years-crane",
+    "date": "2026-12-22T11:31:16.01746+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/cologne-cathedral-632-years-crane/cologne-cathedral-632-years-crane-cover.jpg",
+    "coverCaption": "الكاتدرائية من ناحية نهر الراين.",
+    "coverCredit": "الصورة: Jörg Braukmann، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دوم كولونيا»: 632 سنة عشان يخلص، وونش فضل واقف على البرج 400 سنة",
+    "deck": "بدأوا 1248، وقفوا 300 سنة، ورجعوا في القرن التسعتاشر وخلصوا 1880. والونش اللي سابوه بقى علامة في سما المدينة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cologne_Cathedral",
+        "name": "Wikipedia — Cologne Cathedral",
+        "what": "مقر رئيس أساقفة كولونيا؛ يونسكو 1996؛ 6 ملايين زائر سنويا؛ 157 مترا وأعلى كنيسة ببرجين وأعلى كاتدرائية؛ البداية 1248 والتوقف نحو 1560 ووقفة العمل 1473 والونش 400 سنة؛ المحاولات من 1814 والتمويل في الأربعينات واكتشاف مخطط الواجهة؛ جمعية 1842 وتلثا التكلفة والدولة الپروسية؛ تسڤيرنر حتى 1861؛ مقبرة المجوس التلاتة؛ الاكتمال 1880 بعد 632 سنة؛ شبّاك جيرهارد ريختر 2007 بمساحة 113 مترا مربعا و11,500 قطعة و400 ألف يورو من تبرعات."
+      }
+    ]
+  },
+  {
+    "id": "39de1440-c3dd-44d8-904e-109546584bd8",
+    "slug": "taj-mahal-mausoleum-multinational-crew",
+    "date": "2026-12-22T11:30:51.084659+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/taj-mahal-mausoleum-multinational-crew/taj-mahal-mausoleum-multinational-crew-cover.jpg",
+    "coverCaption": "المبنى من ناحية الحديقة الرسمية.",
+    "coverCredit": "الصورة: Dhirad, picture edited by J. A. Knudsen، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تاج محل»: مقبرة اتبنت بـ20 ألف إيد ومهندسين من أربع بلاد",
+    "deck": "أمر بيها شاه جهان سنة 1631 عشان يدفن مراته. واللي خلّاها أشهر مبنى في الهند مش الرخام، ده اللي حواليه: 17 هكتار وميه وحديقة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+        "name": "Wikipedia — Taj Mahal",
+        "what": "الأمر من شاه جهان سنة 1631 لمقبرة ممتاز محل وقبر شاه جهان نفسه؛ الضفة اليمنى ليامونا في أجرا؛ 17 هكتارا والجامع وبيت الضيافة والحديقة والسور؛ إتمام المبنى 1648 وباقي المجموعة 1653 واحتفال 6 فبراير 1643؛ التكلفة 32 مليون روبية وما يعادلها؛ الرخام والتطعيم بالبيترا دورا والحجر الرملي الأحمر؛ 20 ألف عامل ومجلس المهندسين بأسمائهم؛ أربع مآذن فوق 40 مترا والقمر على النهائية؛ يونسكو 1983 وأكثر من خمسة ملايين زائر."
+      }
+    ]
+  },
+  {
+    "id": "e9d3fa24-6468-4c70-8a74-49e88c1fc556",
+    "slug": "el-capitolio-havana-kilometre-zero",
+    "date": "2026-12-22T05:31:45.668973+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/el-capitolio-havana-kilometre-zero/el-capitolio-havana-kilometre-zero-cover.jpg",
+    "coverCaption": "الواجهة الشرقية للمبنى بالليل.",
+    "coverCredit": "الصورة: Virtual-Pano، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«الكابيتوليو»: قبة هافانا اللي جت من پانتيون باريس، وألماظة في الأرض بيتقاس منها البلد",
+    "deck": "خمسة آلاف عامل، تلات سنين وتلات شهور وعشرين يوم، و17 مليون دولار. ولحد 1956 ما كانش في هافانا حاجة أعلى منه.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/El_Capitolio",
+        "name": "Wikipedia — El Capitolio",
+        "what": "الأمر من ماتشادو والبناء 1926-1929 وإشراف راينيري؛ أرض محطة سكة ڤيلانويفا؛ شركة پوردي وهندرسون؛ 207×91 متر وأكتر من 5000 عامل و3 سنين و3 شهور و20 يوم و17 مليون دولار؛ أطول مبنى لحد الخمسينات؛ القبة 92 مترا وتالت أعلى قبة ساعتها وإلهام پانتيون باريس؛ 55 درجة وتماثيل زانيللي 6.5 متر والبورتيكو 36 متر و12 عمود أيوني؛ تمثال الجمهورية وتصبيبه في روما و49 طنا و15 مترا؛ الألماظة عيار 25 والكيلومتر صفر وسرقة 1946 وعودتها 1947؛ صالة الخطوات الضايعة والفناءان؛ انتهاء الترميم 30 أغسطس 2019."
+      }
+    ]
+  },
+  {
+    "id": "5275e006-f18c-4f22-96a0-f92068ca0b5f",
+    "slug": "teatro-colon-acoustics-buenos-aires",
+    "date": "2026-12-22T05:31:19.247606+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/teatro-colon-acoustics-buenos-aires/teatro-colon-acoustics-buenos-aires-cover.jpg",
+    "coverCaption": "واجهة المسرح بالليل في بوينس آيرس.",
+    "coverCredit": "الصورة: Angiebri، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تيatro كولون»: مسرح خد 20 سنة يفتح، وأحسن حاجة فيه مش الدهب",
+    "deck": "أول مبنى كان 2500 كرسي، والتاني فتح سنة 1908 بعايدة. واللي بيرتّب المسارح في العالم مش السياح، اللي بيقودوا فيها.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Teatro_Col%C3%B3n",
+        "name": "Wikipedia — Teatro Colón",
+        "what": "تصنيف ناشيونال جيوغرافيك ضمن أحسن عشر دور أوبرا؛ استبيان بيرانيك: أحسن قاعة أوبرا وتانية للحفلات؛ المسرح الأول 1856-1857 وتصميم پيلجريني و2500 كرسي وجاليري الحداد وافتتاح 27 أبريل 1857 بلا ترافياتا والإغلاق 13 سبتمبر 1888؛ موقع محطة پارك ستيشن؛ حجر الأساس 1889 مع تامبوريني وميانّو؛ أزمة 1890 والتأخير؛ الافتتاح 25 مايو 1908 بعايدة ومانشيللي وباسي وكريستاني؛ سبعتاشر أوبرا في الموسم الأول وروفّو وشاليابين؛ الإغلاق 2006-2010 وإعادة الافتتاح 24 مايو 2010؛ معلم تاريخي وطني 1989؛ الفرق المقيمة والمعهد العالي ومركز التجريب."
+      }
+    ]
+  },
+  {
+    "id": "63502ff0-9f44-40f0-97cc-a914d17e67bf",
+    "slug": "saint-sophia-kyiv-four-birth-dates",
+    "date": "2026-12-22T05:29:09.788209+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/saint-sophia-kyiv-four-birth-dates/saint-sophia-kyiv-four-birth-dates-cover.jpg",
+    "coverCaption": "كاتدرائية صوفيا في كييف.",
+    "coverCredit": "الصورة: Rbrechko، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«صوفيا كييف»: كنيسة عمرها ألف سنة، ولسه الناس بتتخانق على تاريخ ميلادها",
+    "deck": "أربع تواريخ لميلاد واحد، وفسيفساء لسه بتلمع بعد 900 سنة. والخلاف هنا مش تفصيلة، الخلاف هو الحكاية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral,_Kyiv",
+        "name": "Wikipedia — Saint Sophia Cathedral, Kyiv",
+        "what": "البناء ككنيسة متروبوليتانية في عهد ياروسلاف الحكيم؛ فرضية بريجينسكي عن موقع معركة 1036؛ المصادر الأربعة للتواريخ 1037 و1017 و1018؛ نظرية نيكيتينكو 1011 والتدشين 1018 والجرافيتي؛ اعتماد اليونسكو والحكومة لتاريخ 1011 والذكرى الألف 2011؛ التصميم كمدفن لياروسلاف؛ الفسيفساء والجدران؛ المتحف والمحمية الوطنية؛ يونسكو 1990 وقرار 2013؛ نقل التبعية لوزارة الثقافة 2011."
+      }
+    ]
+  },
+  {
+    "id": "b8905744-5202-4c24-afae-1ae4429d8dd3",
+    "slug": "saint-basils-cathedral-nine-domes",
+    "date": "2026-12-22T05:28:44.140027+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/saint-basils-cathedral-nine-domes/saint-basils-cathedral-nine-domes-cover.jpg",
+    "coverCaption": "الكاتدرائية من ناحية ميدان الأحمر.",
+    "coverCredit": "الصورة: Юрий Д.К.، رخصة CC BY 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«فاسيلي المبارك»: تسع كنائس في مبنى واحد، وقباب اتلوّنت بعد 120 سنة",
+    "deck": "أمر القيصر بناها سنة 1555 عشان انتصارين، وخلّصها كمتحف سنة 1929. الحكاية مش اللون، الحكاية الوظيفة اللي اتغيّرت أربع مرات.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Saint_Basil%27s_Cathedral",
+        "name": "Wikipedia — Saint Basil's Cathedral",
+        "what": "البناء 1555-1561 بأمر إيفان الرابع وتخليد قازان وأستراخان؛ إكمال الألوان 1683؛ كنيسة الثالوث الأصلية والثمان تشابيل حوالين تاسع مركزي وتشابيل 1588 فوق قبر فاسيلي؛ تسع قباب؛ اقتباس شفيدكوفسكي؛ السوق بين بوابة فرول والبوساد؛ الكنائس الخشبية السبع وكنيسة 1554 على الخندق؛ بدعة تكريس كنيسة لانتصار والموقع بره الكرملين؛ رمز المدينة السماوية وموكب أحد السعف؛ 1928 قسم من متحف الدولة التاريخي والتأميم 1929؛ يونسكو 1990؛ عودة الصلاة 1997."
+      }
+    ]
+  },
+  {
+    "id": "1773743f-4d09-4aed-8086-022a3d61fe86",
+    "slug": "gyeongbokgung-palace-sold-off",
+    "date": "2026-12-21T05:39:30.419123+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/gyeongbokgung-palace-sold-off/gyeongbokgung-palace-sold-off-cover.jpg",
+    "coverCaption": "بوابة القصر.",
+    "coverCredit": "الصورة: Wombatjpw، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كيونغبوكغونغ»: قصر بـ500 مبنى، اتباع منه 460",
+    "deck": "أول قصر في عهد جوسون، اتحرق 1592، واتبنى تاني، وبعدها الاستعمار الياباني باع مبانيه واحدة واحدة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Gyeongbokgung",
+        "name": "Wikipedia — Gyeongbokgung",
+        "what": "قصر ملكي في سيول تأسس 1395 وأول قصور جوسون؛ ازدهاره في عهد سيجونغ وإنشاء الهانغول فيه؛ الاحتراق الكامل 1592 وتأخر الترميم لنقص التمويل؛ ترميمه في عهد غوجونغ؛ التدمير المنهجي في الاستعمار الياباني وبيع ونقل 500 مبنى وبقاء 40؛ جهود الترميم بعد 1945."
+      }
+    ]
+  },
+  {
+    "id": "82997ccb-87c5-4e26-b8c4-2a670e8bf3ac",
+    "slug": "topkapi-palace-four-courtyards",
+    "date": "2026-12-21T05:39:09.790617+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/topkapi-palace-four-courtyards/topkapi-palace-four-courtyards-cover.jpg",
+    "coverCaption": "الحوش والرواق.",
+    "coverCredit": "الصورة: Mark Ahsmann، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«توبكابي»: قصر كان بيحكم إمبراطورية، والحوش بتعمل فلتر",
+    "deck": "من 1459 لـ1853، مركز الحكم العثماني. أربع حوش بتتدرج من العام للخاص، والحريم في مكان منفصل.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Topkap%C4%B1_Palace",
+        "name": "Wikipedia — Topkapı Palace",
+        "what": "قصر في حي الفاتح بإسطنبول؛ مركز الحكم من الستينات من القرن 15 حتى 1853؛ بدء البناء 1459 بأمر محمد الفاتح بعد ست سنين من فتح القسطنطينية؛ اسم «القصر الجديد» ثم توبكابي في القرن 19؛ تجديدات بعد زلزال 1509 وحريق 1665؛ أربع حوش والحريم ومبنى المجلس."
+      }
+    ]
+  },
+  {
+    "id": "0c0abb36-11be-4f90-942e-907ad38fc00a",
+    "slug": "meenakshi-temple-gopuram",
+    "date": "2026-12-21T05:38:49.071796+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/meenakshi-temple-gopuram/meenakshi-temple-gopuram-cover.jpg",
+    "coverCaption": "برج المعبد.",
+    "coverCredit": "الصورة: by Ashok666، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ميناكشي»: معبد بيتبني ويتوسّع 600 سنة، والبرج هو الواجهة",
+    "deck": "المعبد من القرن 12، واتهدّ في القرن 14، واتبنى تاني، واتوسّع في القرنين 16 و17. والحكاية كلها في الأبراج.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
+        "name": "Wikipedia — Meenakshi Temple",
+        "what": "معبد في مادوراي على نهر فايجاي؛ الالتقاء بين الشيفية والشاكتية والفيشنافية؛ ذكره في نصوص تاميلية من القرن 6 و«بادال بيترا ستالام»؛ بناء بانديا في القرنين 12-13 وتدمير دلهي وإعادة بناء فيجاياناجار في القرن 14؛ توسع ناياكس في القرنين 16-17."
+      }
+    ]
+  },
+  {
+    "id": "722e2a6a-24b4-4991-94f8-301050bce406",
+    "slug": "wat-arun-prang-of-dawn",
+    "date": "2026-12-21T05:38:29.017474+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/wat-arun-prang-of-dawn/wat-arun-prang-of-dawn-cover.jpg",
+    "coverCaption": "البرج الرئيسي.",
+    "coverCredit": "الصورة: กสิณธร ราชโอรส، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«وات أرون»: برج من القرن التسعتاشر، واسمه من حصان الشمس",
+    "deck": "المعبد موجود من القرن السبعتاشر، بس البرج المميز اتبنى في أوائل التسعتاشر. والاسم مش من الفجر، من سايق عربة الشمس.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Wat_Arun",
+        "name": "Wikipedia — Wat Arun",
+        "what": "معبد في بانكوك على الضفة الغربية لتشاو فرايا؛ الاسم من الإله أرونا سايق عربة الشمس؛ البرانغ في أوائل القرن 19 في عهد راما الثاني والثالث؛ وجود المعبد من عصر أيوثايا باسم وات بانغ ماكوك؛ الخلط الهندي-البوذي-السيامي."
+      }
+    ]
+  },
+  {
+    "id": "7430c17a-87ae-4c93-893b-6852fb8b9577",
+    "slug": "shwedagon-pagoda-zoning-law",
+    "date": "2026-12-21T05:37:20.916938+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/shwedagon-pagoda-zoning-law/shwedagon-pagoda-zoning-law-cover.jpg",
+    "coverCaption": "الباغودا من الساحة.",
+    "coverCredit": "الصورة: Marcin Konsek، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«شويداغون»: الباغودا اللي منعت المدينة إنها تعلّى",
+    "deck": "112 متر دهب على تلة، وقانون تقسيم في يانغون بيمنع أي مبنى يعدّي 127 متر فوق سطح البحر عشان تفضل هي الأعلى.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Shwedagon_Pagoda",
+        "name": "Wikipedia — Shwedagon Pagoda",
+        "what": "باغودا في يانغون على تلة سينغوتارا 51 م وارتفاع 112 م؛ الرفات الأربعة؛ قوانين التقسيم بسقف 127 م فوق سطح البحر أي 75% من ارتفاع الباغودا؛ الرواية التقليدية لأكثر من 2500 سنة."
+      }
+    ]
+  },
+  {
+    "id": "098776e6-4565-4e54-a1d0-23c296be3066",
+    "slug": "budapest-parliament-danube-facade",
+    "date": "2026-12-21T05:36:59.590047+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/budapest-parliament-danube-facade/budapest-parliament-danube-facade-cover.jpg",
+    "coverCaption": "البرلمان من على الدانوب.",
+    "coverCredit": "الصورة: Vsatinet، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برلمان بودابست»: مبنى بيقف على النهر، وواجهته هي اللي بتشتغل",
+    "deck": "افتتح 1902، وأكبر مبنى في هنغاريا من ساعتها. والواجهة اللي على الدانوب هي القرار المعماري كله.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building",
+        "name": "Wikipedia — Hungarian Parliament Building",
+        "what": "تصميم إيمري شتايندل بأسلوب نيو-قوطي وافتتاح 1902 وأكبر مبنى في هنغاريا؛ الموقع على ساحة كوسوث والضفة الشرقية للدانوب؛ توحيد بودابست 1873 والقرار بعد سبع سنين؛ المسابقة الدولية ومخططات المنافسين في وزارة الزراعة ومحكمة العدل؛ التأثر بقاعة مدينة فيينا وكنيسة ماريا فوم زيغه."
+      }
+    ]
+  },
+  {
+    "id": "3068535e-41df-46cb-aeb7-f84ce0ac89dc",
+    "slug": "sagrada-familia-unfinished-by-design",
+    "date": "2026-12-21T05:36:38.973337+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/sagrada-familia-unfinished-by-design/sagrada-familia-unfinished-by-design-cover.jpg",
+    "coverCaption": "أبراج الكنيسة.",
+    "coverCredit": "الصورة: Michielverbeek، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ساغرادا فاميليا»: كاتدرائية لسه بتتبني بعد 140 سنة",
+    "deck": "غاودي مات وربع المشروع خلص. والكنيسة بقت أطول كنيسة في العالم، وهي لسه مبنى تحت الإنشاء.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+        "name": "Wikipedia — Sagrada Família",
+        "what": "أطول كنيسة في العالم وتكريسها 2010؛ اليونسكو 2005 لواجهة الميلاد والقبو؛ بداية البناء 1882 مع ديل فيار وتولي غاودي 1883؛ موته 1926 بأقل من ربع المشروع؛ التمويل بالتبرعات وتوقف الحرب الأهلية؛ حريق القبو 1936 وضياع جزء من المخططات."
+      }
+    ]
+  },
+  {
+    "id": "48f77b66-0008-4c24-a372-dc7c2dfd96c5",
+    "slug": "po-i-kalyan-minaret-that-survived-genghis",
+    "date": "2026-12-21T05:36:17.348896+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/po-i-kalyan-minaret-that-survived-genghis/po-i-kalyan-minaret-that-survived-genghis-cover.jpg",
+    "coverCaption": "بوابة المجمع.",
+    "coverCredit": "الصورة: Enric، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بوي كالان»: المنارة اللي فضلت واقفة لما جنكيز خان هدّ المدينة",
+    "deck": "1127 منارة، والمسجد اللي حواليها اتحرق مرتين. المنارة ما اتهدّتش، والسبب مش معروف.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Po-i-Kalyan",
+        "name": "Wikipedia — Po-i-Kalyan",
+        "what": "مجمع من جامع كالان ومنارة كالان ومدرسة مير عرب في بخارى؛ الحوش المربع والسوق والحمامات؛ أمر أرسلان خان 1121 وانتهاء المنارة 1127؛ تدمير جنكيز خان للجامع 1220 وبقاء المنارة؛ بناء الجامع 1515 والمدرسة 1535؛ من أكبر جوامع آسيا الوسطى."
+      }
+    ]
+  },
+  {
+    "id": "a3af898c-a3ac-4bb6-9c97-980e45d8ce7e",
+    "slug": "petronas-towers-tube-in-tube",
+    "date": "2026-12-21T05:35:55.736965+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/petronas-towers-tube-in-tube/petronas-towers-tube-in-tube-cover.jpg",
+    "coverCaption": "البرجان من تحت.",
+    "coverCredit": "الصورة: Gareth Wyn Jones، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برجا بتروناس»: 88 دور، وشكل المقطع هو اللي خلّى البرجين يقفوا",
+    "deck": "451.9 متر، وأطول برجين توأم في العالم. السر مش في الارتفاع، في إن المقطع مربع ودائري في نفس الوقت.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Petronas_Towers",
+        "name": "Wikipedia — Petronas Towers",
+        "what": "88 دورًا و451.9 م؛ أطول مباني العالم 1998-2004 وأطول برجين توأم؛ نظام تيوب إن تيوب لفضل الرحمن خان؛ خرسانة مسلحة وواجهة صلب وزجاج بزخارف إسلامية؛ الجسر بين الدورين 41 و42."
+      }
+    ]
+  },
+  {
+    "id": "ceadc8ba-cff6-498d-a2ef-3a1b237fd572",
+    "slug": "kinkakuji-gold-that-purifies",
+    "date": "2026-12-21T05:35:33.264275+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/kinkakuji-gold-that-purifies/kinkakuji-gold-that-purifies-cover.jpg",
+    "coverCaption": "الجناح الدهبي على البركة.",
+    "coverCredit": "الصورة: Anagoria، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كينكاكو-جي»: طبقتين دهب، والدهب هنا مش ترف",
+    "deck": "جناح في كيوتو مغطى بورق دهب سماكته نص ميكرون. والمعنى مش فخامة، المعنى تنقية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kinkaku-ji",
+        "name": "Wikipedia — Kinkaku-ji",
+        "what": "معبد زن في كيوتو واسمه الرسمي روكوان-جي؛ الطابقان العلويان بورق دهب 0.5 ميكرون؛ شراء يوشيميتسو للفيلا 1397 وتحويلها لمعبد؛ الجناح الأصلي 1399؛ حريق 1950 وإعادة البناء 1955؛ اليونسكو ضمن آثار كيوتو القديمة."
+      }
+    ]
+  },
+  {
     "id": "686af2b7-a034-4b86-ad9f-d709a5b5d393",
     "slug": "herculaneum-carbonised-wood",
     "date": "2026-12-20T05:31:39.338888+00:00",
