@@ -10,6 +10,226 @@
 window.RZ_DATA = {
   posts: [
   {
+    "id": "7154d6f8-aa13-4b64-9a5f-6e04577b655d",
+    "slug": "konark-sun-temple-chariot-wheel",
+    "date": "2026-12-29T05:34:50.041302+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/konark-sun-temple-chariot-wheel/konark-sun-temple-chariot-wheel-cover.jpg",
+    "coverCaption": "عجلة حجرية منحوتة.",
+    "coverCredit": "الصورة: Bernard Gagnon، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«معبد كونارك»: معبد على شكل عجلة، و61 متر اختفت في الهوا",
+    "deck": "معبد شمس من القرن الـ13 في أوديشا في الهند، على 35 كيلومتر من پوري. اللي فضل منه بيبان زي عربية حربية بـ30 متر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+        "name": "Wikipedia — Konark Sun Temple",
+        "what": "معبد شمس هندوسي من القرن 13 في كونارك في أوديشا، 35 كم شمال شرق پوري؛ منسوب لناراسينگا ديڤا الأول حوالي 1250؛ مكرّس لسوريا؛ الباقي بيبان زي عربية 30 متر بعجلات وحصنة؛ كان أعلى من 61 متر وأغلب المعبد أطلال؛ سبب التدمير محل خلاف؛ طراز كالينگا."
+      }
+    ]
+  },
+  {
+    "id": "96f9a749-f1ae-4074-889a-8f9cf93e8e92",
+    "slug": "golestan-palace-qajar-tehran",
+    "date": "2026-12-29T05:34:26.939447+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/golestan-palace-qajar-tehran/golestan-palace-qajar-tehran-cover.jpg",
+    "coverCaption": "سلم القصر من جوه.",
+    "coverCredit": "الصورة: Aminfadakarr، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قصر گلستان»: تمن مبانٍ قاجارية في طهران، وأول ذكر للمكان 1404",
+    "deck": "مجمع القصر الملكي الرسمي في طهران، وأغلب مبانيه من القرن الـ19. واليونسكو سجّلته تراثًا عالميًا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Golestan_Palace",
+        "name": "Wikipedia — Golestan Palace",
+        "what": "القصر الملكي القاجاري الرسمي السابق في طهران؛ من أقدم آثار العاصمة وتراث عالمي؛ تمن مبانٍ ملكية حواليها سور، النهارده متاحف؛ أغلب المباني من القرن 19 وهدايا إيرانية وأوروبية من القرن 18 للـ20؛ أول ذكر للموقع 6 يوليو 1404 مع رحلة كلاڤيخو لسمرقند."
+      }
+    ]
+  },
+  {
+    "id": "b6a88a77-a71e-46df-ae35-7e35fc616294",
+    "slug": "speyer-cathedral-roman-esque-vault",
+    "date": "2026-12-29T05:33:59.580626+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/speyer-cathedral-roman-esque-vault/speyer-cathedral-roman-esque-vault-cover.jpg",
+    "coverCaption": "الكاتدرائية من الشارع.",
+    "coverCredit": "الصورة: Shesmax، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كاتدرائية شپاير»: أول قبو حجري كبير في أوروبا، ومقبرة أباطرة",
+    "deck": "بدأت 1030 في عهد كونراد التاني، والطرف الشرقي والقبو 1090-1103. حجر رملي أحمر، وأكبر الباقي من الرومانسكي.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Speyer_Cathedral",
+        "name": "Wikipedia — Speyer Cathedral",
+        "what": "كاتدرائية في شپاير في ألمانيا، مقر أسقف شپاير؛ بازيليكا صغرى 1925؛ بدأت 1030 في عهد كونراد التاني والطرف الشرقي والقبو 1090-1103؛ بازيليكا بثلاث بلاطات من الحجر الرملي الأحمر؛ ذروة تصميم أثّر في الرومانسكي في القرنين 11-12؛ مكان دفن أباطرة ساليان وشتاوفر وهابسبورگ."
+      }
+    ]
+  },
+  {
+    "id": "fe2eb691-fe72-45cc-b836-46bc9acf90f9",
+    "slug": "knossos-europes-oldest-city",
+    "date": "2026-12-29T05:32:42.085354+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/knossos-europes-oldest-city/knossos-europes-oldest-city-cover.jpg",
+    "coverCaption": "الرواق المُعاد بناؤه.",
+    "coverCredit": "الصورة: stelios84، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كنوسوس»: أقدم مدينة في أوروبا، وسكنها الناس من 7000 قبل الميلاد",
+    "deck": "على تلة كيفالا في كريت، على 5 كيلومتر من هيراكليون. وأكبر مركز للحضارة المينوية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Knossos",
+        "name": "Wikipedia — Knossos",
+        "what": "موقع أثري ومركز حضري في كريت، 5 كم جنوب هيراكليون؛ مسكون من النيوليثي (تلة كيفالا من 7000 ق.م) لأول ألفية ميلادية؛ أكبر مركز للحضارة المينوية؛ التوسع الحضري من بداية الألفية التانية ق.م؛ قصر مينوس وتفسيره كمركز إداري واقتصادي وديني؛ استمرار السكن في العصور اليونانية والرومانية والبيزنطية."
+      }
+    ]
+  },
+  {
+    "id": "3176ed94-07c9-4730-a819-894c8a5dd76a",
+    "slug": "ronchamp-notre-dame-du-haut-late-corbusier",
+    "date": "2026-12-29T05:32:19.203519+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/ronchamp-notre-dame-du-haut-late-corbusier/ronchamp-notre-dame-du-haut-late-corbusier-cover.jpg",
+    "coverCaption": "الصحن والنوافذ.",
+    "coverCredit": "الصورة: Thomas Bresson، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«رونشان»: كنيسة لوكوربوزييه اللي خرجت عن قواعده، وخلصت 1954",
+    "deck": "كنيسة نوتردام دو أو في بلدة تعدين صغيرة شرق فرنسا. الكنيسة طلبتها حركة إصلاح ديني عايزة فن حديث.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ronchamp",
+        "name": "Wikipedia — Ronchamp",
+        "what": "بلدية في أوت-سون في شرق فرنسا بين ڤوج وجورا؛ كنيسة نوتردام دو أو من تصميم لوكوربوزييه، مزار كاتوليكي لكنيسة إصلاحية؛ ماري-ألان كوتورييه وصّل المشروع لآخره 1954؛ العمل بيخرج عن مبادئ لوكوربوزييه؛ تعدين من نص القرن 18 و1500 عامل في آخر القرن 19."
+      }
+    ]
+  },
+  {
+    "id": "0993202c-c62c-4fdf-b1bd-661ac19de3de",
+    "slug": "alcobaca-monastery-first-gothic-portugal",
+    "date": "2026-12-29T05:30:48.525708+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/alcobaca-monastery-first-gothic-portugal/alcobaca-monastery-first-gothic-portugal-cover.jpg",
+    "coverCaption": "واجهة الدير.",
+    "coverCredit": "الصورة: Sergei Gussev، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دير ألكوباسا»: أول مبنى قوطي في الپرتغال، وكان أغنى دير في البلد",
+    "deck": "أسّسه ألفونسو هنريكيش 1153، وبقى أغنى دير في الپرتغال بحلول 1300 بحوالي ألف راهب. وقفل 1834.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Alcoba%C3%A7a_Monastery",
+        "name": "Wikipedia — Alcobaça Monastery",
+        "what": "مجمّع رهباني كاتوليكي في ألكوباسا في الپرتغال، 120 كم شمال ليسابون؛ أسّسه ألفونسو هنريكيش 1153؛ أغنى وأقوى دير في الپرتغال بحلول 1300 بحوالي ألف راهب؛ أول مباني قوطية في الپرتغال؛ قفل 1834 في حلّ الأديرة؛ تراث عالمي 1989."
+      }
+    ]
+  },
+  {
+    "id": "539a1d5d-c487-4bbd-abb1-18ecfd32ac12",
+    "slug": "ouro-preto-black-gold-baroque",
+    "date": "2026-12-29T05:30:25.86171+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/ouro-preto-black-gold-baroque/ouro-preto-black-gold-baroque-cover.jpg",
+    "coverCaption": "كنيسة وساحة المدينة.",
+    "coverCredit": "الصورة: Guilherme Iannotti، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أورو پريتو»: مدينة الدهب الأسود، و800 طن دهب راح لليسابون",
+    "deck": "مدينة تعدين استعمارية في جبال ميناس جيرايس في البرازيل، وعاصمة الولاية من 1720 لـ1897. واليونسكو سجّلتها للباروك.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ouro_Preto",
+        "name": "Wikipedia — Ouro Preto",
+        "what": "بلدية في ميناس جيرايس في البرازيل؛ اسم سابق ڤيلا ريكا؛ مدينة تعدين استعمارية في سيرا دو إسپينياسو؛ تراث عالمي للعمارة الباروكية؛ عاصمة الولاية 1720-1897؛ 40 ألف ساكن 1730 و80 ألف 1750؛ 800 طن دهب رسميًا لليسابون في القرن 18."
+      }
+    ]
+  },
+  {
+    "id": "dd81a9be-e1bd-4aba-81b0-2e97aa0581da",
+    "slug": "tiwanaku-stone-in-the-center",
+    "date": "2026-12-29T05:29:31.490586+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/tiwanaku-stone-in-the-center/tiwanaku-stone-in-the-center-cover.jpg",
+    "coverCaption": "تمثال حجري في الموقع.",
+    "coverCredit": "الصورة: Sasha India، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تيواناكو»: اسمها معناه «حجر في النص»، وأهلها ما سابوش اسمها الحقيقي",
+    "deck": "في غرب بوليفيا قريب من بحيرة تيتيكاكا، على 70 كيلومتر من لا پاز. وحوالي 20 ألف ساكن سنة 800.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tiwanaku",
+        "name": "Wikipedia — Tiwanaku",
+        "what": "موقع قبل كولومبي في غرب بوليفيا قرب تيتيكاكا، 70 كم من لا پاز؛ من أكبر مواقع أمريكا الجنوبية؛ 4 كم² بقايا؛ 10-20 ألف ساكن سنة 800؛ أول تسجيل 1549 على إيد ثييسا دي ليون؛ «تايپيقالا» = حجر في النص بالأيمارا؛ الپوكوينا اللغة الأرجح."
+      }
+    ]
+  },
+  {
+    "id": "7a47ef5a-7a85-4118-8ea9-3bbe4eddefea",
+    "slug": "copan-hieroglyphic-stairway-maya",
+    "date": "2026-12-29T05:29:10.166943+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/copan-hieroglyphic-stairway-maya/copan-hieroglyphic-stairway-maya-cover.jpg",
+    "coverCaption": "الساحات العامة.",
+    "coverCredit": "الصورة: Charles J. Sharp، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كوپان»: سلم منحوت بالهيروغليفية، ومدينة كانت جسر بين عالمين",
+    "deck": "في غرب هندوراس على حدود جواتيمالا، عاصمة مملكة مايا من القرن الـ5 للـ9. وما اتنقّبتش غير في القرن الـ19.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+        "name": "Wikipedia — Copán",
+        "what": "موقع مايا في إدارة كوپان في غرب هندوراس؛ عاصمة مملكة كلاسيكية من القرن 5 للـ9؛ جسر بين ممالك المايا والشعوب غير المايا؛ حوض نهر كوپان على 600 م؛ تلات مراحل تطور وتهجير في أول القرن 10؛ حفريات من القرن 19؛ احتلال أكتر من ألفي سنة."
+      }
+    ]
+  },
+  {
+    "id": "c48ef709-6b98-44fe-874d-96fad5980ae3",
+    "slug": "uxmal-puuc-friezes-maya",
+    "date": "2026-12-29T05:28:46.942735+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/uxmal-puuc-friezes-maya/uxmal-puuc-friezes-maya-cover.jpg",
+    "coverCaption": "هرم العرّاف.",
+    "coverCredit": "الصورة: Rob Young from United Kingdom، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«أوكسمال»: مدينة مايا بيوتها متشاله في الحجر، والواجهات هي اللي بتحكي",
+    "deck": "في إقليم پوك في يوكاتان، وسجّلتها اليونسكو مع كاباه وسايل ولابنا. مسافة 62 كيلومتر من ميريدا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Uxmal",
+        "name": "Wikipedia — Uxmal",
+        "what": "مدينة مايا كلاسيكية في إقليم پوك في يوكاتان في المكسيك، 62 كم جنوب ميريدا؛ من أهم مواقع المايا؛ تراث عالمي مع كاباه وسايل ولابنا؛ طرق «ساكبيس» تربط المباني والمدن؛ الطراز السايد بأفاريز على شكل بيوت المايا وأعمدة تمثّل القصب."
+      }
+    ]
+  },
+  {
     "id": "2eaaae92-35be-4dc6-a008-dba8bcc8fb71",
     "slug": "nidaros-cathedral-northernmost-medieval",
     "date": "2026-12-28T05:32:46.197923+00:00",
