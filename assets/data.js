@@ -10,6 +10,226 @@
 window.RZ_DATA = {
   posts: [
   {
+    "id": "95208854-d7f5-4626-a5f4-3964a7eb5674",
+    "slug": "medina-azahara-caliphs-new-city",
+    "date": "2026-12-30T05:17:26.363701+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/medina-azahara-caliphs-new-city/medina-azahara-caliphs-new-city-cover.jpg",
+    "coverCaption": "قاعة بأقواس.",
+    "coverCredit": "الصورة: Instant2010، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مدينة الزهراء»: مدينة كاملة بناها خليفة عشان يعلن نفسه خليفة",
+    "deck": "على غرب قرطبة في إسبانيا، بناها عبد الرحمن التالت في القرن الـ10. والسبب سياسي بالكامل.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Madinat_al-Zahra",
+        "name": "Wikipedia — Madinat al-Zahra",
+        "what": "مدينة قصر محصّنة على غرب قرطبة؛ بناها عبد الرحمن التالت (912-961) في القرن 10 كعاصمة للخلافة؛ السبب سياسي-أيديولوجي بعد إعلان الخلافة 929 ومنافسة الفاطميين والعباسيين؛ اتهدّت في القرن 11؛ آثارها موقع أثري بمتحف."
+      }
+    ]
+  },
+  {
+    "id": "8f33504e-f064-4c0b-be7d-ab14ea66cd76",
+    "slug": "nemrut-dagi-commagene-statues",
+    "date": "2026-12-30T05:17:05.160801+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/nemrut-dagi-commagene-statues/nemrut-dagi-commagene-statues-cover.jpg",
+    "coverCaption": "التل والتماثيل.",
+    "coverCredit": "الصورة: W. Bulach، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«جبل نمرود»: تماثيل 9 متر على قمة جبل، ومقبرة ملك ما اتلاقتش",
+    "deck": "على ارتفاع 2150 متر في جنوب شرق تركيا. الملك أنطيوخوس الأول بنى المزار سنة 62 قبل الميلاد.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mount_Nemrut",
+        "name": "Wikipedia — Mount Nemrut",
+        "what": "جبل 2150 م في جنوب شرق تركيا في الأنتي-طوروس في أديامان؛ تماثيل كبيرة حوالين مقبرة ملكية من القرن الأول ق.م؛ تراث عالمي 1987؛ سنة 62 ق.م أنطيوخوس الأول بنى مزارًا بتماثيل 8-9 م لنفسه وأسدين ونسرين وآلهة مركّبة يونانية وإيرانية."
+      }
+    ]
+  },
+  {
+    "id": "68287b27-e958-4506-a597-4b3de7032b7e",
+    "slug": "ait-benhaddou-ksar-ounila",
+    "date": "2026-12-30T05:16:42.771922+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/ait-benhaddou-ksar-ounila/ait-benhaddou-ksar-ounila-cover.jpg",
+    "coverCaption": "القصر من ناحية الوادي.",
+    "coverCredit": "الصورة: Heribert Bechen  .. thanks for 2.6 mio. visits from Bergisch Gladbach, Germany، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«آيت بن حدّو»: قرية محصّنة من الطين، على طريق القوافل القديم",
+    "deck": "قصر (قصر) في وادي أونيلا في المغرب، على طريق القوافل بين الصحراء ومراكش. واليونسكو سجّلته 1987.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/A%C3%AFt_Benhaddou",
+        "name": "Wikipedia — Aït Benhaddou",
+        "what": "قصر/قرية محصّنة على طريق القوافل بين الصحراء ومراكش؛ مثال على عمارة الطين المغربية؛ تراث عالمي 1987؛ محصّن من القرن 11 في العهد المرابطي؛ المباني الحالية من القرن 17 بنفس التقنيات القديمة؛ موقعه في وادي أونيلا وممر تيزي نتيشكا."
+      }
+    ]
+  },
+  {
+    "id": "9cd81049-4db7-4877-b1c1-09bc350bd915",
+    "slug": "coricancha-golden-temple-under-church",
+    "date": "2026-12-30T05:16:22.967556+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/coricancha-golden-temple-under-church/coricancha-golden-temple-under-church-cover.jpg",
+    "coverCaption": "حيطان المعبد في الفناء.",
+    "coverCredit": "الصورة: Heiner Amado Cadillo، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كوريكانتشا»: معبد الشمس اللي بنوا فوقه كنيسة، وحجره لسه في الأساس",
+    "deck": "أهم معبد في إمبراطورية الإنكا، في كوسكو في الپيرو. حجره اتستخدم كأساس لكنيسة سانتو دومينگو.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Coricancha",
+        "name": "Wikipedia — Coricancha",
+        "what": "أهم معبد في إمبراطورية الإنكا، في كوسكو في الپيرو؛ اسمها الأصلي إنتيكانتشا/إنتيواسي ومكرّس لإنتي إله الشمس؛ الكاهن الأعظم كان يقيم فيه؛ معظمه اتهدّ بعد حرب القرن 16؛ حجره أساس لكنيسة ودير سانتو دومينگو من القرن 17 بعد زلزال 1650."
+      }
+    ]
+  },
+  {
+    "id": "9d5e2c0f-7d49-4662-aa49-ff8582937c55",
+    "slug": "melk-abbey-baroque-danube",
+    "date": "2026-12-30T05:15:53.898356+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/melk-abbey-baroque-danube/melk-abbey-baroque-danube-cover.jpg",
+    "coverCaption": "واجهة الدير.",
+    "coverCredit": "الصورة: Aconcagua، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دير ميلك»: دير باروكي فوق الدانوب، ومكتبة كانت مركز إصلاح رهباني",
+    "deck": "دير بنيديكتي في النمسا السفلى على صخرة بتطل على الدانوب. اتأسس 1089، وبقى مركز حركة إصلاح في القرن الـ15.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Melk_Abbey",
+        "name": "Wikipedia — Melk Abbey",
+        "what": "دير بنيديكتي فوق بلدة ميلك في النمسا السفلى على صخرة تطل على الدانوب؛ فيه مقبرة القديس كولومان ورفات من عيلة بابنبيرگ؛ اتأسس 1089 لما ليوبولد التاني إدّى قلعة لرهبان من لامباخ؛ مدرسة من القرن 12 ومكتبة بمخطوطات وموسيقى؛ مركز إصلاح ميلك في القرن 15."
+      }
+    ]
+  },
+  {
+    "id": "4f31d35b-077b-4f22-85c2-31e5f1a3ae41",
+    "slug": "fasil-ghebbi-gondar-castles",
+    "date": "2026-12-30T05:15:20.628994+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/fasil-ghebbi-gondar-castles/fasil-ghebbi-gondar-castles-cover.jpg",
+    "coverCaption": "قلعة فاسيليدس.",
+    "coverCredit": "الصورة: A.Savin، رخصة FAL، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«فاسيل گبي» في گوندار: قلعة إثيوبية بطابع پرتغالي وهندي",
+    "deck": "أسّسها الإمبراطور فاسيليدس في القرن الـ17، وكانت بيت أباطرة إثيوبيا. واليونسكو سجّلتها 1979.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Fasil_Ghebbi",
+        "name": "Wikipedia — Fasil Ghebbi",
+        "what": "قلعة في گوندار في أمهارا في إثيوبيا؛ أسّسها فاسيليدس في القرن 17 وكانت بيت الأباطرة؛ تأثيرات پرتغالية وهندية وعربية؛ تراث عالمي 1979؛ تضم قلعة فاسيليدس وقصر إياسو الأول وقاعة داويت التالت وقلعة منتواب ومكتبة يوهانس الأول وقاعة باكافا وتلات كنائس؛ جهود حفاظ 2025."
+      }
+    ]
+  },
+  {
+    "id": "996cf777-65b2-42f8-af6c-8a83878e1e49",
+    "slug": "stone-town-zanzibar-carved-doors",
+    "date": "2026-12-30T05:14:59.951838+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/stone-town-zanzibar-carved-doors/stone-town-zanzibar-carved-doors-cover.jpg",
+    "coverCaption": "باب منحوت.",
+    "coverCredit": "الصورة: Nassima Chahboun، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ستون تاون» في زنجبار: مدينة الأبواب المنحوتة، وعاصمة سلطنة سابقة",
+    "deck": "الجزء القديم من مدينة زنجبار في تنزانيا، على الساحل الغربي لأونگوجا. مركز تجارة التوابل والقرنفل.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Stone_Town",
+        "name": "Wikipedia — Stone Town",
+        "what": "الجزء القديم من مدينة زنجبار في تنزانيا على الساحل الغربي لأونگوجا؛ عاصمة سلطنة زنجبار ومركز تجارة التوابل والرقيق في المحيط الهندي في القرن 19؛ فضلت مهمة في الحماية البريطانية ومقر حكومة محلية بعد الاتحاد؛ «نگامبو» = الناحية التانية."
+      }
+    ]
+  },
+  {
+    "id": "9171bd1e-bdeb-4d95-b3c3-bdd52f2313f3",
+    "slug": "golden-temple-amritsar-langar",
+    "date": "2026-12-30T05:14:34.950015+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/golden-temple-amritsar-langar/golden-temple-amritsar-langar-cover.jpg",
+    "coverCaption": "المعبد والبركة.",
+    "coverCredit": "الصورة: himalay، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«المعبد الدهبي»: 150 ألف زاير في اليوم، ومطبخ بياكل الناس ببلاش",
+    "deck": "جوردوارا في أمريتسار في الپنجاب في الهند، وأقدس مكان عند السيخ. واللانگار بيدّي أكل نباتي لكل زاير.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+        "name": "Wikipedia — Golden Temple",
+        "what": "جوردوارا في أمريتسار في الپنجاب؛ أقدس موقع عند السيخ؛ مجمع حوالين القدس وبركة أمريت ساروڤار؛ أكال تخت من الپانج تخت؛ برج ساعة ومكاتب ومتحف ولانگار؛ أكتر من 150 ألف زاير يوميًا؛ مرشح لقايمة اليونسكو المؤقتة."
+      }
+    ]
+  },
+  {
+    "id": "78db8d9d-3cbf-4984-bc9f-c9a91d3a1733",
+    "slug": "wat-phra-kaew-emerald-buddha",
+    "date": "2026-12-30T05:14:12.714945+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/wat-phra-kaew-emerald-buddha/wat-phra-kaew-emerald-buddha-cover.jpg",
+    "coverCaption": "الچيدي الدهبي.",
+    "coverCredit": "الصورة: song songroov، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«وات فرا كيو»: أقدس معبد بوذي في تايلاند، وبناؤه بدأ 1783",
+    "deck": "جوه أسوار القصر الكبير في بانكوك، وفيه تمثال بوذا الزمردي اللي بيعتبره التايلانديين حامي البلد.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Wat_Phra_Kaew",
+        "name": "Wikipedia — Wat Phra Kaew",
+        "what": "أقدس معبد بوذي في تايلاند؛ جوه أسوار القصر الكبير في بانكوك؛ فيه تمثال بوذا الزمردي حامي البلد؛ بدأ 1783 بأمر راما الأول؛ كل ملك بيتدخّل في الترميم والتزيين؛ مراسم رسمية وملكية سنوية بيرأسها الملك."
+      }
+    ]
+  },
+  {
+    "id": "a9e9774a-f76f-472f-a704-ad393012e4cf",
+    "slug": "mogao-caves-thousand-buddhas",
+    "date": "2026-12-30T05:13:46.915306+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/mogao-caves-thousand-buddhas/mogao-caves-thousand-buddhas-cover.jpg",
+    "coverCaption": "مبنى الكهوف التسعة.",
+    "coverCredit": "الصورة: N509FZ، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كهوف موگاو»: 500 معبد محفور في الجبل، وأول كهف 366 ميلادي",
+    "deck": "على 25 كيلومتر من دونخوانگ في گانسو في الصين، على طريق الحرير. وفيها فن بوذي بيغطي ألف سنة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mogao_Caves",
+        "name": "Wikipedia — Mogao Caves",
+        "what": "500 معبد محفور على 25 كم من دونخوانگ في گانسو في الصين؛ واحة على طريق الحرير؛ أول الكهوف 366 ميلادي للتأمل والعبادة؛ بناء مستمر لحد القرن 14؛ فن بوذي على مدى ألف سنة؛ من أشهر مواقع الكهوف الصينية."
+      }
+    ]
+  },
+  {
     "id": "7154d6f8-aa13-4b64-9a5f-6e04577b655d",
     "slug": "konark-sun-temple-chariot-wheel",
     "date": "2026-12-29T05:34:50.041302+00:00",
