@@ -10,6 +10,226 @@
 window.RZ_DATA = {
   posts: [
   {
+    "id": "8bda1b02-70a2-4ecd-a13c-15c14603789b",
+    "slug": "hwaseong-fortress-suwon-jeongjo",
+    "date": "2026-12-31T05:27:45.850565+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/hwaseong-fortress-suwon-jeongjo/hwaseong-fortress-suwon-jeongjo-cover.jpg",
+    "coverCaption": "بوابة القلعة والحراس.",
+    "coverCredit": "الصورة: Lance Vanlewen، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة هواсонگ»: بناها ملك عشان يكرّم أبوه، وفيها بوابتين للميه",
+    "deck": "حوالي وسط سوون في كوريا الجنوبية، اتبنت بين 1794 و1796. واليونسكو سجّلتها 1997.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hwaseong_Fortress",
+        "name": "Wikipedia — Hwaseong Fortress",
+        "what": "قلعة بتحيط بوسط سوون في گيونگگي في كوريا الجنوبية؛ اتبنت 1794-1796 على إيد الملك جونگجو لتكريم رفات أبوه ولي العهد سادو اللي اتعدم في صندوق رز؛ 30 كم جنوب سيول؛ فيها قصر مؤقت؛ تراث عالمي 1997؛ سور وأربع بوابات و بوابتين ميه على سوونچون."
+      }
+    ]
+  },
+  {
+    "id": "6118d0d6-0d59-4607-90d7-ae153dcf388c",
+    "slug": "aachen-cathedral-charlemagne-chapel",
+    "date": "2026-12-31T05:27:25.172442+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/aachen-cathedral-charlemagne-chapel/aachen-cathedral-charlemagne-chapel-cover.jpg",
+    "coverCaption": "الكاتدرائية من بره.",
+    "coverCredit": "الصورة: José Luiz، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«كاتدرائية آخن»: كنيسة كارل الكبير، وفيها اتتوّج 31 ملك ألماني",
+    "deck": "من أقدم الكاتدرائيات في أوروبا، واتسجلت في أول 12 موقع تراث عالمي سنة 1978. ودفن فيها شارلمان 814.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Aachen_Cathedral",
+        "name": "Wikipedia — Aachen Cathedral",
+        "what": "كاتدرائية كاتوليكية في آخن في ألمانيا؛ من أقدم مباني الكاتدرائيات في أوروبا؛ اتبنت ككنيسة بلاط شارلمان اللي اتدفن فيها 814؛ تتويج 31 ملك ألماني 936-1531؛ كاتدرائية 1803-1825 ومرة تانية 1930؛ من أول 12 موقع تراث عالمي 1978؛ طرازين معماريين."
+      }
+    ]
+  },
+  {
+    "id": "ca847b0c-c70c-4101-9d47-40ace4743f85",
+    "slug": "karlstejn-castle-crown-jewels",
+    "date": "2026-12-31T05:26:58.678951+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/karlstejn-castle-crown-jewels/karlstejn-castle-crown-jewels-cover.jpg",
+    "coverCaption": "القلعة على التل.",
+    "coverCredit": "الصورة: Draceane، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة كارلشتاين»: بناها كارل الرابع 1348 عشان تحفظ تاج الإمبراطورية",
+    "deck": "على تل بيطل على نهر بيرونكا، على 30 كيلومتر من پراگ. وخامس أكتر قلعة زيارة في التشيك.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Karl%C5%A1tejn",
+        "name": "Wikipedia — Karlštejn",
+        "what": "قلعة قوطية كبيرة في التشيك أسّسها كارل الرابع 1348؛ حفظ أدوات الإمبراطورية وجواهر تاج بوهيميا والآثار والكنوز؛ في بلدة كارلشتاين في بوهيميا الوسطى على تل بيطل على بيرونكا و30 كم جنوب غرب پراگ؛ خامس أكتر قلعة زيارة 2019 بأكتر من 200 ألف زاير."
+      }
+    ]
+  },
+  {
+    "id": "585aa0fe-75db-4e6b-ae77-9fa9b62ec82d",
+    "slug": "voronet-monastery-blue-1488",
+    "date": "2026-12-31T05:26:40.213418+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/voronet-monastery-blue-1488/voronet-monastery-blue-1488-cover.jpg",
+    "coverCaption": "كنيسة الدير.",
+    "coverCredit": "الصورة: Rolly00، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دير ڤورونيت»: تلات شهور وثلاث أسابيع، وأزرق مفيش زيه",
+    "deck": "في بوكوڤينا في رومانيا، بناه ستيفن الكبير سنة 1488 بعد انتصار ڤاسلوي. وحيطانه كلها مصوّرة من بره.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Vorone%C8%9B_Monastery",
+        "name": "Wikipedia — Voroneț Monastery",
+        "what": "دير قروسطي في قرية ڤورونيت في سوچاڤا في رومانيا؛ من الأديرة المصوّرة في جنوب بوكوڤينا؛ بناه ستيفن الكبير 1488 في تلات شهور وثلاث أسابيع لتخليد انتصار ڤاسلوي؛ «كنيسة سيستينا الشرق» و«أزرق ڤورونيت»؛ أسطورة التأسيس بستيفن والقديس دانييل وقبره في الدير."
+      }
+    ]
+  },
+  {
+    "id": "54bfdfb6-7c35-4abc-9904-f9e4baae334d",
+    "slug": "edinburgh-castle-rock-garrison",
+    "date": "2026-12-31T05:26:21.731244+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/edinburgh-castle-rock-garrison/edinburgh-castle-rock-garrison-cover.jpg",
+    "coverCaption": "القلعة على الصخرة.",
+    "coverCredit": "الصورة: amateur photography by michel، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة إدنبرة»: صخرة مسكونة من العصر الحديدي، وقلعة بقت ثكنة",
+    "deck": "في إسكتلندا، على صخرة كاسل روك. قصر ملكي لحد 1633، وبعدها ثكنة عسكرية، وبعدها تراث وطني.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Edinburgh_Castle",
+        "name": "Wikipedia — Edinburgh Castle",
+        "what": "قلعة على صخرة كاسل روك في إدنبرة في إسكتلندا؛ مسكونة من العصر الحديدي؛ قلعة ملكية من عهد مالكولم التالت في القرن 11 ومقر ملكي لحد 1633؛ بقت ثكنة عسكرية في القرن 17؛ أهمية وطنية من أول القرن 19 وترميمات من نص القرن 19؛ اشتغلت كمقر ملكي ومخزن سلاح وخزانة وأرشيف."
+      }
+    ]
+  },
+  {
+    "id": "93a42c97-aea7-4283-856b-338411b91a72",
+    "slug": "shah-i-zinda-samarkand-necropolis",
+    "date": "2026-12-31T05:25:49.983226+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/shah-i-zinda-samarkand-necropolis/shah-i-zinda-samarkand-necropolis-cover.jpg",
+    "coverCaption": "مجموعة شاه زنده.",
+    "coverCredit": "الصورة: Bgag، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«شاه زنده»: مقبرة في سمرقند، واسمها من أسطورة رأس مقطوع",
+    "deck": "في شمال شرق سمرقند في أوزبكستان، ومبانيها من القرن الـ11 للـ15 والـ19. وأكتر من عشرين مبنى.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Shah-i-Zinda",
+        "name": "Wikipedia — Shah-i-Zinda",
+        "what": "مقبرة في شمال شرق سمرقند في أوزبكستان؛ أضرحة ومبانٍ طقسية من القرون 11-15 والـ19؛ الاسم «الملك الحي» مرتبط بأسطورة قثم بن العباس؛ المجموعة اتكوّنت على تمانية قرون وفيها أكتر من عشرين مبنى."
+      }
+    ]
+  },
+  {
+    "id": "2f0396be-07ed-467c-9e52-411f80411518",
+    "slug": "bryggen-bergen-hanseatic-warehouses",
+    "date": "2026-12-31T05:25:32.107268+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bryggen-bergen-hanseatic-warehouses/bryggen-bergen-hanseatic-warehouses-cover.jpg",
+    "coverCaption": "بيوت بريگن على الميناء.",
+    "coverCredit": "الصورة: Bene Riobó، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بريگن» في برگن: صف بيوت خشب على الميناء، ومقر تجار هانزا",
+    "deck": "على الجانب الشرقي من ميناء ڤاگن في النرويج. تراث عالمي من 1979، وكانت مركز تجارة هانزا في النرويج.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bryggen",
+        "name": "Wikipedia — Bryggen",
+        "what": "سلسلة مباني تجارية من تراث هانزا على الجانب الشرقي من ميناء ڤاگن في برگن في النرويج؛ تراث عالمي 1979؛ برگن اتأسست حوالي 1070 جوه حدود توسكه بريگن؛ كونتور هانزا حوالي 1350 ومركز التجارة في النرويج؛ النهارده متاحف ومحلات ومطاعم."
+      }
+    ]
+  },
+  {
+    "id": "702e073f-e24b-4321-869c-77dedea03cf8",
+    "slug": "khajuraho-85-temples-25-left",
+    "date": "2026-12-31T05:25:09.965038+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/khajuraho-85-temples-25-left/khajuraho-85-temples-25-left-cover.jpg",
+    "coverCaption": "معبد من مجموعة خاجوراهو.",
+    "coverCredit": "الصورة: juggadery، رخصة CC BY-SA 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«خاجوراهو»: 85 معبد في القرن الـ12، وفضل منهم 25",
+    "deck": "في ماديا پراديش في الهند، اتبنت بين 885 و1000 على إيد سلالة شانديلا. والنحت هو الحكاية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+        "name": "Wikipedia — Khajuraho Group of Monuments",
+        "what": "معابد هندوسية وجاينية في تشاتارپور في ماديا پراديش؛ 46 كم من تشاتارپور و283 من گواليور و175 جنوب شرق جهانسي؛ معظمها 885-1000 على إيد شانديلا؛ 85 معبد بحلول القرن 12 على 20 كم² وفضل 25 على 6 كم²؛ الكنداريا مهاديڤا من أشهرها؛ طراز ناگارا."
+      }
+    ]
+  },
+  {
+    "id": "57f5cfa4-11a9-4ed5-9897-483a2ad8fc0d",
+    "slug": "naqsh-e-jahan-square-isfahan",
+    "date": "2026-12-31T05:24:51.536781+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/naqsh-e-jahan-square-isfahan/naqsh-e-jahan-square-isfahan-cover.jpg",
+    "coverCaption": "قصر عالي قاپو والنافورة.",
+    "coverCredit": "الصورة: SOHEIL92، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«ميدان نقش جهان»: 160 في 560 متر، وأربع واجهات لكل واحدة وظيفة",
+    "deck": "قلب أصفهان في إيران، واتبنى بين 1598 و1629. واليونسكو سجّله، ومساحته 89,600 متر مربع.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Naqsh-e_Jahan_Square",
+        "name": "Wikipedia — Naqsh-e Jahan Square",
+        "what": "ميدان في وسط أصفهان في إيران؛ اتبنى 1598-1629؛ تراث عالمي؛ 160×560 متر و89,600 م²؛ جامع الشاه جنوبًا وعالي قاپو غربًا وجامع شيخ لطف الله شرقًا وبوابة قيصريه شمالًا على البازار؛ مباني من العهد الصفوي."
+      }
+    ]
+  },
+  {
+    "id": "d36413e4-41de-4465-927e-c434d9df5049",
+    "slug": "palenque-jungle-temple-architecture",
+    "date": "2026-12-31T05:24:32.0485+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/palenque-jungle-temple-architecture/palenque-jungle-temple-architecture-cover.jpg",
+    "coverCaption": "معبد في پالينكي.",
+    "coverCredit": "الصورة: Ovedc، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«پالينكي»: مدينة مايا صغيرة، وأدق عمارة في عالم المايا",
+    "deck": "في تشياپاس في جنوب المكسيك، على 130 كيلومتر من ثيوداد دل كارمن. وأطلالها من 226 قبل الميلاد لـ799 ميلادي.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Palenque",
+        "name": "Wikipedia — Palenque",
+        "what": "دولة مدينة مايا في جنوب المكسيك ماتت في القرن 8؛ أطلال من 226 ق.م لـ799 م؛ في تشياپاس على 130 كم من ثيوداد دل كارمن و150 م فوق البحر؛ غطّتها الغابة ثم اتنقّبت واترمّمت؛ موقع متوسط الحجم لكنه فيه من أدق عمارة المايا؛ 26° و2160 مم مطر سنويًا."
+      }
+    ]
+  },
+  {
     "id": "95208854-d7f5-4626-a5f4-3964a7eb5674",
     "slug": "medina-azahara-caliphs-new-city",
     "date": "2026-12-30T05:17:26.363701+00:00",
