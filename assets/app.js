@@ -786,11 +786,28 @@
     });
   }
 
+  /* boot() waits for this before it renders anything, so a probe that hangs
+     would leave the whole page blank. It gets the same deadline as every other
+     database call: on timeout the answer is "no database", and the bundled
+     stories render. */
   function probeDb() {
     if (!CFG.supabaseUrl || !CFG.supabaseAnonKey) return Promise.resolve(false);
-    return fetch((CFG.supabaseUrl || '').replace(/\/$/, '') + '/rest/v1/posts?select=id&limit=1', {
-      headers: sbHeaders()
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = null;
+    var deadline = new Promise(function (resolve) {
+      timer = setTimeout(function () {
+        if (ctrl) { try { ctrl.abort(); } catch (e) {} }
+        resolve(false);
+      }, FETCH_TIMEOUT_MS);
+    });
+    var probe = fetch((CFG.supabaseUrl || '').replace(/\/$/, '') + '/rest/v1/posts?select=id&limit=1', {
+      headers: sbHeaders(),
+      signal: ctrl ? ctrl.signal : undefined
     }).then(function (r) { return r.ok; }).catch(function () { return false; });
+    return Promise.race([probe, deadline]).then(function (ok) {
+      clearTimeout(timer);
+      return ok;
+    });
   }
 
   /* the publishing page is linked only for a signed-in editor; the database
