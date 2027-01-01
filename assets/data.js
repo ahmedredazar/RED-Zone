@@ -10,6 +10,226 @@
 window.RZ_DATA = {
   posts: [
   {
+    "id": "f053fa0e-4335-4a71-9f1d-d9b0ec87d71c",
+    "slug": "nijo-castle-nightingale-floors",
+    "date": "2027-01-01T05:33:46.263246+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/nijo-castle-nightingale-floors/nijo-castle-nightingale-floors-cover.jpg",
+    "coverCaption": "بوابة القلعة.",
+    "coverCredit": "الصورة: Photograph by Mike Peel (www.mikepeel.net).، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة نيچو» في كيوتو: أرضيات بتصفرّ، وقصرين في حلقتين",
+    "deck": "قلعة على أرض مستوية، مساحتها 275 ألف متر مربع. ابتداها إياسو 1601 وخلصت 1626.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nij%C5%8D_Castle",
+        "name": "Wikipedia — Nijō Castle",
+        "what": "قلعة على أرض مستوية في كيوتو؛ حلقتين من التحصينات وقصر نينومارو وأطلال هونمارو وحدائق؛ 275,000 م² منها 8,000 مبانٍ؛ من 17 نصب تاريخي في كيوتو القديمة المسجّلة؛ 1601 أمر إياسو الأسياد بالمشاركة والبناء خلص 1626 في عهد إيميتسو."
+      }
+    ]
+  },
+  {
+    "id": "f7b2f22b-c252-4495-a4db-4126bd99e5d3",
+    "slug": "fujian-tulou-hakka-earth-circles",
+    "date": "2027-01-01T05:33:23.649145+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/fujian-tulou-hakka-earth-circles/fujian-tulou-hakka-earth-circles-cover.jpg",
+    "coverCaption": "مجموعة تولو من فوق.",
+    "coverCredit": "الصورة: Gisling، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«تولو فوجيان»: بيوت طين دايرة، وسعتها 800 واحد",
+    "deck": "بيوت ريفية للهاكا في جبال جنوب شرق فوجيان في الصين. أغلبها اتبنى بين القرنين 12 و20.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Fujian_tulou",
+        "name": "Wikipedia — Fujian tulou",
+        "what": "بيوت ريفية للهاكا في جبال جنوب شرق فوجيان في الصين؛ أغلبها بين القرنين 12 و20؛ مبنى طيني مسوّر ومحصّن، مستطيل أو دائري، حيطان طين مدكوك حاملة من 3 لـ5 أدوار، بيتسع لـ800 واحد؛ مباني داخلية أصغر وقاعات ومخازن وآبار."
+      }
+    ]
+  },
+  {
+    "id": "76ad397d-a495-4a1e-b896-73d89a511320",
+    "slug": "lahore-fort-mughal-citadel",
+    "date": "2027-01-01T05:32:43.307196+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/lahore-fort-mughal-citadel/lahore-fort-mughal-citadel-cover.jpg",
+    "coverCaption": "القلعة من ناحية الحدائق.",
+    "coverCredit": "الصورة: SamrahShahid، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة لاهور»: 20 هكتار و21 نصب، واتبنيت تاني في قمة الحكم المغولي",
+    "deck": "في مدينة لاهور المسوّرة في الپنجاب في پاكستان. أساساتها الحالية اتحطت 1566 في عهد أكبر.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lahore_Fort",
+        "name": "Wikipedia — Lahore Fort",
+        "what": "قلعة في مدينة لاهور المسوّرة في الپنجاب في پاكستان؛ أكتر من 20 هكتار و21 نصب مهم؛ اتبنت من جديد تقريبًا في القرن 17؛ أول تسجيل لتحصين حصن طوب لبن من القرن 11؛ الأساسات 1566 في عهد أكبر بأسلوب توفيقي إسلامي وهندوسي."
+      }
+    ]
+  },
+  {
+    "id": "be7f4b6d-9a2b-4137-8c26-5c6661cca06c",
+    "slug": "svetitskhoveli-mtskheta-georgia",
+    "date": "2027-01-01T05:32:13.273701+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/svetitskhoveli-mtskheta-georgia/svetitskhoveli-mtskheta-georgia-cover.jpg",
+    "coverCaption": "الكاتدرائية من بره.",
+    "coverCredit": "الصورة: Marcin Konsek، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سڤيتيتسخوڤيلي»: كاتدرائية في متسخيتا، ودفن فيها ملوك جورجيا",
+    "deck": "شمال غرب تبليسي، وتاني أكبر كنيسة في جورجيا. والهيكل الحالي خلص بين 1010 و1029.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Svetitskhoveli_Cathedral",
+        "name": "Wikipedia — Svetitskhoveli Cathedral",
+        "what": "كاتدرائية أرثوذكسية في متسخيتا شمال غرب تبليسي في جورجيا؛ تحفة من العصور الوسطى المبكرة والعليا؛ تراث عالمي؛ تاني أكبر مبنى كنيسة في جورجيا؛ مكان دفن «رداء المسيح» المدّعى ومدفن ملوك؛ الهيكل الحالي بتخطيط الصليب المربع خلص 1010-1029 على إيد أرسوكيسدزه."
+      }
+    ]
+  },
+  {
+    "id": "2784966c-d041-4079-b0c6-a9b5df31c7e6",
+    "slug": "lviv-old-town-galicia-capital",
+    "date": "2027-01-01T05:31:13.417018+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/lviv-old-town-galicia-capital/lviv-old-town-galicia-capital-cover.jpg",
+    "coverCaption": "ساحة في البلدة القديمة.",
+    "coverCredit": "الصورة: quantizer، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«لفيف»: عاصمة مملكة قديمة، ومركز ثقافي في غرب أوكرانيا",
+    "deck": "سادس أكبر مدينة في أوكرانيا، وسكانها 723 ألف. واسمها من ليو الأول أمير گاليسيا.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lviv",
+        "name": "Wikipedia — Lviv",
+        "what": "سادس أكبر مدينة في أوكرانيا وأكبرها في الغرب، 723,403 ساكن (تقدير 2025)؛ مركز إقليم لفيف ورايون لفيف؛ من المراكز الثقافية الأساسية؛ اتسمّت على اسم ليو الأول من گاليسيا؛ قلب روتينيا الحمراء وگاليسيا في القرن 14؛ عاصمة گاليسيا-ڤولهينيا 1272-1340."
+      }
+    ]
+  },
+  {
+    "id": "72fb4812-2670-491e-ab47-190664843743",
+    "slug": "warsaw-old-town-rebuilt-from-rubble",
+    "date": "2027-01-01T05:30:47.149239+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/warsaw-old-town-rebuilt-from-rubble/warsaw-old-town-rebuilt-from-rubble-cover.jpg",
+    "coverCaption": "ساحة السوق القديمة.",
+    "coverCredit": "الصورة: Jorge Láscar from Australia، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بلدة وارسو القديمة»: اتهدّت بالكامل، واترجعت حجر حجر",
+    "deck": "أقدم جزء من وارسو، ومبانيه من القرنين 17 و18. والجيش الألماني هدّها في الحرب العالمية التانية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Old_Town,_Warsaw",
+        "name": "Wikipedia — Old Town, Warsaw",
+        "what": "حي في وارسو وأقدم جزء من المدينة؛ مبانٍ من القرنين 17-18: القصر الملكي والأسوار وكاتدرائية القديس يوحنا والباربيكان وساحة السوق وتمثال حورية البحر؛ المستوطنة من القرنين 13-14 وحقوق بلدة حوالي 1300؛ اتهدّ في الحرب العالمية التانية واتعمّر على عقود؛ أول محاولة في العالم لإحياء مدينة تاريخية كاملة."
+      }
+    ]
+  },
+  {
+    "id": "c62a5afb-fd0d-483c-9693-a499d7cc5158",
+    "slug": "ghent-belfry-tallest-belgium",
+    "date": "2027-01-01T05:29:46.3271+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/ghent-belfry-tallest-belgium/ghent-belfry-tallest-belgium-cover.jpg",
+    "coverCaption": "برج الأجراس.",
+    "coverCredit": "الصورة: Sergey Ashmarin، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«برج أجراس گنت»: 91 متر، وأطول برج أجراس في بلجيكا",
+    "deck": "بدأ 1313 على تصميم جان ڤان هالست، وخلص 1380. ومن مجموعة أبراج بلجيكا وفرنسا المسجّلة في اليونسكو.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Belfry_of_Ghent",
+        "name": "Wikipedia — Belfry of Ghent",
+        "what": "أحد تلات أبراج قروسطية في وسط گنت في بلجيكا وارتفاعه 91 م وأطول برج أجراس في بلجيكا؛ جزء من مجموعة أبراج بلجيكا وفرنسا المسجّلة؛ البناء بدأ 1313 على تصميم جان ڤان هالست ومخططاته في متحف المدينة؛ خلص 1380؛ التنين المدهّب جه من بروج."
+      }
+    ]
+  },
+  {
+    "id": "16627120-e68f-4ed1-a4e9-acf1760697ec",
+    "slug": "pompeii-city-frozen-in-ash",
+    "date": "2027-01-01T05:28:56.740742+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/pompeii-city-frozen-in-ash/pompeii-city-frozen-in-ash-cover.jpg",
+    "coverCaption": "شارع مرصوف في پومپيي.",
+    "coverCredit": "الصورة: Tanya Dedyukhina، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«پومپيي»: مدينة رومانية اتغطّت بـ6 متر رماد، وفضلت زي ما هي",
+    "deck": "جنب ناپولي في إيطاليا، واندفنت في ثوران ڤيزوڤيوس سنة 79 ميلادي. وكان فيها من 10 لـ20 ألف ساكن.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pompeii",
+        "name": "Wikipedia — Pompeii",
+        "what": "مدينة رومانية جنب ناپولي في كامپانيا؛ اندفنت تحت 4-6 م رماد وخفاف في ثوران ڤيزوڤيوس 79 م مع هيركولانيوم وستابياي؛ كانت مدينة غنية بـ10-20 ألف ساكن؛ مباني عامة وبيوت فخمة؛ الحفريات اللاحقة لقيت مئات البيوت والمحلات."
+      }
+    ]
+  },
+  {
+    "id": "b859e4e4-c908-4523-88b6-87cdccc022c9",
+    "slug": "wartburg-castle-luther-translation",
+    "date": "2027-01-01T05:28:32.463655+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/wartburg-castle-luther-translation/wartburg-castle-luther-translation-cover.jpg",
+    "coverCaption": "القلعة من الوادي.",
+    "coverCredit": "الصورة: CEphoto, Uwe Aranas، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة فارتبورگ»: فيها لوثر ترجم الإنجيل، وفيها اتولدت فكرة نويشفان‌شتاين",
+    "deck": "في تورينگن في ألمانيا، على ارتفاع 410 متر. والقلعة من أكتر المواقع زيارة في الإقليم بعد فايمار.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Wartburg",
+        "name": "Wikipedia — Wartburg",
+        "what": "قلعة من العصور الوسطى على 410 م في تورينگن في ألمانيا على جرف بيطل على آيزناخ؛ بيت القديسة إليزابيث؛ مكان ترجمة لوثر للعهد الجديد؛ موقع مهرجان 1817 و«سنگركريگ»؛ إلهام لودڤيگ التاني في نويشفان‌شتاين؛ هياكل أصلية من القرنين 12-15."
+      }
+    ]
+  },
+  {
+    "id": "677ef645-16c4-4ccc-a61f-e914a41f1c60",
+    "slug": "chambord-hunting-lodge-renaissance",
+    "date": "2027-01-01T05:28:08.059324+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/chambord-hunting-lodge-renaissance/chambord-hunting-lodge-renaissance-cover.jpg",
+    "coverCaption": "القلعة من ناحية الحقول.",
+    "coverCredit": "الصورة: Angshuman Chatterjee، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«شاتو دو شامبور»: أكبر قلعة في وادي اللوار، واتبنيت كبيت صيد",
+    "deck": "فرانسوا الأول أمر بيها، والبناء من 1519 لـ1547. والتصميم منسوب لدومينيكو دا كورتونا، ويمكن ليوناردو دا ڤينشي كان له دور.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord",
+        "name": "Wikipedia — Château de Chambord",
+        "what": "قلعة في شامبور في سنتر-ڤال دو لوار في فرنسا؛ من أشهر القلاع بسبب النهضة الفرنسية المميزة؛ أمر بها فرانسوا الأول وبنيت 1519-1547؛ أكبر قلعة في وادي اللوار وبيت صيد؛ التصميم منسوب لدومينيكو دا كورتونا ويمكن تأثر بليوناردو؛ اتغيّرت خلال 28 سنة بناء."
+      }
+    ]
+  },
+  {
     "id": "8bda1b02-70a2-4ecd-a13c-15c14603789b",
     "slug": "hwaseong-fortress-suwon-jeongjo",
     "date": "2026-12-31T05:27:45.850565+00:00",
