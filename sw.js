@@ -5,17 +5,17 @@
    leaves this origin, and nothing at all to supabase.co, is touched: the
    database calls go straight to the network as they always did.
    ========================================================================== */
-var CACHE = 'rz-studio-5880ee87f2';
+var CACHE = 'rz-studio-6de8897c15';
 /* the folder this file was served from: '/' at a domain root, '/RED-Zone/' in a
    repository. Everything below is built from it, so the same file works in both. */
 var BASE = self.location.pathname.replace(/sw\.js$/, '');
 var SHELL = [
   BASE + 'studio-9k2x7q.html',
-  BASE + 'manifest.webmanifest?v=5880ee87f2',
-  BASE + 'assets/icons/icon-192.png?v=5880ee87f2',
-  BASE + 'assets/icons/icon-512.png?v=5880ee87f2',
-  BASE + 'assets/icons/icon-maskable-512.png?v=5880ee87f2',
-  BASE + 'assets/icons/apple-touch-icon-180.png?v=5880ee87f2'
+  BASE + 'manifest.webmanifest?v=6de8897c15',
+  BASE + 'assets/icons/icon-192.png?v=6de8897c15',
+  BASE + 'assets/icons/icon-512.png?v=6de8897c15',
+  BASE + 'assets/icons/icon-maskable-512.png?v=6de8897c15',
+  BASE + 'assets/icons/apple-touch-icon-180.png?v=6de8897c15'
 ];
 
 self.addEventListener('install', function (e) {

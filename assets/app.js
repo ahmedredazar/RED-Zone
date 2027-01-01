@@ -242,24 +242,38 @@
   /* A request that never settles leaves the page with no posts at all, so every
      database call gets a deadline. When it expires the call rejects, loadPosts()
      falls back to the bundled stories, and a visitor on a network that cannot
-     reach the database still sees the site instead of an empty page. */
+     reach the database still sees the site instead of an empty page. The race is
+     on the promise, not only on AbortController, so a request that hangs before
+     it can be aborted is covered too. */
   var FETCH_TIMEOUT_MS = (CFG && CFG.fetchTimeoutMs) || 12000;
 
   function sb(path, opts) {
     opts = opts || {};
+    var ms = opts.timeout || FETCH_TIMEOUT_MS;
     var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, opts.timeout || FETCH_TIMEOUT_MS) : null;
-    function done() { if (timer) { clearTimeout(timer); timer = null; } }
-    return fetch((CFG.supabaseUrl || '').replace(/\/$/, '') + '/rest/v1/' + path, {
+    var timer = null;
+    var deadline = new Promise(function (_, reject) {
+      timer = setTimeout(function () {
+        if (ctrl) { try { ctrl.abort(); } catch (e) {} }
+        reject(new Error('timeout after ' + ms + 'ms'));
+      }, ms);
+    });
+    var call = fetch((CFG.supabaseUrl || '').replace(/\/$/, '') + '/rest/v1/' + path, {
       method: opts.method || 'GET',
       headers: sbHeaders(opts.headers),
       body: opts.body ? JSON.stringify(opts.body) : undefined,
       signal: ctrl ? ctrl.signal : undefined
     }).then(function (r) {
-      if (!r.ok) return r.text().then(function (x) { done(); throw new Error(r.status + ' ' + x); });
-      return (r.status === 204 ? Promise.resolve(null) : r.json()).then(function (v) { done(); return v; });
-    }, function (err) { done(); throw err; })
-      .catch(function (err) { done(); throw err; });
+      if (!r.ok) return r.text().then(function (x) { throw new Error(r.status + ' ' + x); });
+      return r.status === 204 ? null : r.json();
+    });
+    return Promise.race([call, deadline]).then(function (v) {
+      clearTimeout(timer);
+      return v;
+    }, function (err) {
+      clearTimeout(timer);
+      throw err;
+    });
   }
 
   function rowToPost(r) {
