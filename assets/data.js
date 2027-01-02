@@ -10,6 +10,182 @@
 window.RZ_DATA = {
   posts: [
   {
+    "id": "b8ad7460-1829-4960-a179-f131ebdd1743",
+    "slug": "galle-fort-dutch-streets",
+    "date": "2027-01-02T05:10:44.256359+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/galle-fort-dutch-streets/galle-fort-dutch-streets-cover.jpg",
+    "coverCaption": "شارع في القلعة.",
+    "coverCredit": "الصورة: Daibo Taku، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة گالي»: پرتغالية من 1588، وهولندية من 1649، ولسه مسكونة",
+    "deck": "في خليج گالي على الساحل الجنوبي الغربي لسريلانكا. واليونسكو سجّلتها، وفيها سكان من أديان وأعراق مختلفة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Galle_Fort",
+        "name": "Wikipedia — Galle Fort",
+        "what": "قلعة في خليج گالي على الساحل الجنوبي الغربي لسريلانكا؛ بناها الپرتغاليون 1588 وحصّنها الهولنديون من 1649؛ نصب أثري ومعماري بمظهر مصقول بعد إعادة بناء من إدارة الآثار؛ سكان من أعراق وأديان مختلفة؛ تراث عالمي."
+      }
+    ]
+  },
+  {
+    "id": "488aafbf-3818-4891-97fb-f79407f98886",
+    "slug": "masada-desert-fortress-herod",
+    "date": "2027-01-02T05:10:13.421623+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/masada-desert-fortress-herod/masada-desert-fortress-herod-cover.jpg",
+    "coverCaption": "هضبة مصعدة.",
+    "coverCredit": "الصورة: Godot13، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«مصعدة»: حصن على هضبة 400 متر، والميه كانت أصعب من البناء",
+    "deck": "على الشاطئ الغربي للبحر الميت في إسرائيل. أهم آثاره من عهد هيرودس الكبير، من القرن الأول قبل الميلاد.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Masada",
+        "name": "Wikipedia — Masada",
+        "what": "حصن على قمة هضبة في صحراء يهودا على الشاطئ الغربي للبحر الميت في جنوب شرق إسرائيل؛ على 400 م فوق المحيط وعلى 20 كم شرق أراد؛ اتبنى في القرن الأول ق.م؛ أهم آثاره من عهد هيرودس (37-4 ق.م) اللي حاط سور غرفتين وأبراج ومخازن ونظام ميه وحمّامات."
+      }
+    ]
+  },
+  {
+    "id": "9301d285-e9d6-4c35-a295-2fbf6d4b0c7e",
+    "slug": "bardejov-medieval-town-centre",
+    "date": "2027-01-02T05:09:27.788717+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bardejov-medieval-town-centre/bardejov-medieval-town-centre-cover.jpg",
+    "coverCaption": "ساحة البلدة.",
+    "coverCredit": "الصورة: Pedro، رخصة CC BY 2.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بارديوڤ»: بلدة سلوفاكية بمركز قروسطي كامل، ومن غير أي تغيير",
+    "deck": "في شمال شرق سلوفاكيا على نهر توپلا. اليونسكو سجّلتها، وسكانها حوالي 32 ألف.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bardejov",
+        "name": "Wikipedia — Bardejov",
+        "what": "بلدة في شمال شرق سلوفاكيا في إقليم شاريش على نهر توپلا في تلال بيسكيد؛ مركز قروسطي محفوظ بالكامل وآثار ثقافية كتيرة؛ تراث عالمي؛ سكان حوالي 32 ألف."
+      }
+    ]
+  },
+  {
+    "id": "d8ad5554-c58b-4166-a33d-e9be1fbfa307",
+    "slug": "suomenlinna-sea-fortress-eight-islands",
+    "date": "2027-01-02T05:08:27.945181+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/suomenlinna-sea-fortress-eight-islands/suomenlinna-sea-fortress-eight-islands-cover.jpg",
+    "coverCaption": "أسوار القلعة.",
+    "coverCredit": "الصورة: Jorge Saturno، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«سوومنلينا»: قلعة بحرية على تمانية جزر، وبدأت 1748 ضد روسيا",
+    "deck": "على 4 كيلومتر من وسط هلسنكي في فنلندا. القلعة بنتها السويد، والأميرال إهرنسڤيرد أشرف على التحصين.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Suomenlinna",
+        "name": "Wikipedia — Suomenlinna",
+        "what": "قلعة بحرية من تمانية جزر ستة منها محصّنة، 4 كم جنوب شرق وسط هلسنكي؛ البناء بدأ 1748 تحت التاج السويدي دفاعًا ضد روسيا؛ الأميرال إهرنسڤيرد مسؤول عن التحصين؛ المخطط متأثر بڤوبان وطراز النجمة؛ النهارده مقصد سياحي وفيه سكان."
+      }
+    ]
+  },
+  {
+    "id": "f02557c8-8c58-4158-b7a0-5fcd8b9c3ea0",
+    "slug": "vezelay-abbey-romanesque-capitals",
+    "date": "2027-01-02T05:08:02.971806+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/vezelay-abbey-romanesque-capitals/vezelay-abbey-romanesque-capitals-cover.jpg",
+    "coverCaption": "تيجان أعمدة منحوتة.",
+    "coverCredit": "الصورة: Ibex73، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دير ڤيزليه»: تيجان أعمدة منحوتة، وحج في العصور الوسطى",
+    "deck": "دير بنيديكتي وكلوني في بورگونيا في فرنسا، اتبنى بين 1120 و1150. واليونسكو سجّله 1979.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/V%C3%A9zelay_Abbey",
+        "name": "Wikipedia — Vézelay Abbey",
+        "what": "دير بنيديكتي وكلوني في ڤيزليه في يون في فرنسا؛ اتبنى 1120-1150؛ الكنيسة بقت بازيليكا سانت ماري مادلين؛ برنامج صور في تيجان الأعمدة والبوابات ومن أعظم تحف الرومانسكي البورگوندي؛ نهب الهوگنوت 1569 وإهمال في القرنين 17-18 وأضرار في الثورة؛ تراث عالمي 1979."
+      }
+    ]
+  },
+  {
+    "id": "9aa124d1-d60a-4d31-a725-21c0e3145ba7",
+    "slug": "bhaktapur-durbar-square-restoration",
+    "date": "2027-01-02T05:06:50.394671+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bhaktapur-durbar-square-restoration/bhaktapur-durbar-square-restoration-cover.jpg",
+    "coverCaption": "الساحة بالليل.",
+    "coverCredit": "الصورة: Nabina Khadka، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«دربار سكوير» في بهاكتاپور: أكبر ساحات مالا، وبتترمّم من زلزال 2015",
+    "deck": "مجمّع قصر ملكي سابق في نيبال، حكم فيه ملوك مالا لحد 1769. واليونسكو سجّلته، والترميم لسه شغال.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bhaktapur_Durbar_Square",
+        "name": "Wikipedia — Bhaktapur Durbar Square",
+        "what": "مجمّع قصر ملكي سابق في بهاكتاپور في نيبال؛ حكم فيه ملوك مالا من القرن 14-15 وملوك بهاكتاپور لحد 1769؛ معترف بيه من اليونسكو وبيتدير مشترك بين إدارة الآثار والبلدية؛ ترميم واسع بعد زلزال 1934 و2015؛ أكبر وأفخم ساحات مالا."
+      }
+    ]
+  },
+  {
+    "id": "e2ca95a8-1ccb-4d2a-b1da-e294b4af8c38",
+    "slug": "bulguksa-silla-golden-age",
+    "date": "2027-01-02T05:06:29.292615+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bulguksa-silla-golden-age/bulguksa-silla-golden-age-cover.jpg",
+    "coverCaption": "قاعة المعبد.",
+    "coverCredit": "الصورة: Bernard Gagnon، رخصة CC0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بولگوکسا»: معبد على جبل في گيونگجو، وفيه ست كنوز وطنية",
+    "deck": "معبد بوذي في كوريا الجنوبية، ومقر رئيسي لطايفة جوگيه. واليونسكو سجّله 1995 مع كهف سوگورام.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bulguksa",
+        "name": "Wikipedia — Bulguksa",
+        "what": "معبد بوذي على جبل توهامسان في گيونگجو في كوريا الجنوبية؛ مقر رئيسي لطايفة جوگيه وفيه ست كنوز وطنية منها دابوتاپ وسوكگاتاپ وجسر چونگون-گيو وتمثالين برونز مطلي؛ موقع تاريخي؛ تراث عالمي 1995 مع كهف سوگورام؛ تحفة من العصر الدهبي لفن شيلا."
+      }
+    ]
+  },
+  {
+    "id": "ad9cfb6c-972b-4084-ae5f-f8dadb8817e7",
+    "slug": "banteay-srei-jewel-khmer-art",
+    "date": "2027-01-02T05:05:41.839737+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/banteay-srei-jewel-khmer-art/banteay-srei-jewel-khmer-art-cover.jpg",
+    "coverCaption": "نحت على الحجر الرملي.",
+    "coverCredit": "الصورة: Christophe95، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«بانتي سري»: معبد صغير من الحجر الرملي الأحمر، ونحت مفيش زيه",
+    "deck": "معبد من القرن الـ10 في منطقة أنگكور في كمبوديا، مكرّس لشيڤا وپارڤاتي. وعلى 25 كيلومتر من مجموعة المعابد الرئيسية.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Banteay_Srei",
+        "name": "Wikipedia — Banteay Srei",
+        "what": "معبد كمبودي من القرن 10 مكرّس لشيڤا وپارڤاتي؛ في منطقة أنگكور على 25 كم شمال شرق المجموعة الرئيسية؛ مبني في الأساس من الحجر الرملي الأحمر اللي بيسمح بالنحت الزخرفي؛ مبانيه صغيرة الحجم بمقاييس أنگكور؛ مشهور كجوهرة الفن الخميري."
+      }
+    ]
+  },
+  {
     "id": "f053fa0e-4335-4a71-9f1d-d9b0ec87d71c",
     "slug": "nijo-castle-nightingale-floors",
     "date": "2027-01-01T05:33:46.263246+00:00",
