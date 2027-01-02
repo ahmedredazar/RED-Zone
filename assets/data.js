@@ -10,6 +10,50 @@
 window.RZ_DATA = {
   posts: [
   {
+    "id": "d4a7d93d-bc5d-4bc7-af13-46188c1c2022",
+    "slug": "hallstatt-salt-and-ossuary",
+    "date": "2027-01-02T05:41:53.42967+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/hallstatt-salt-and-ossuary/hallstatt-salt-and-ossuary-cover.jpg",
+    "coverCaption": "بيوت البلدة والبرج.",
+    "coverCredit": "الصورة: Andrew Bossi، رخصة CC BY-SA 2.5، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«هالشتات»: بلدة بين الجبل والبحيرة، والملح هو اللي بناها",
+    "deck": "في النمسا العليا على بحيرة هالشتات. ومنها خدت حضارة العصر الحديدي اسمها، واليونسكو سجّلت المنطقة 1997.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hallstatt",
+        "name": "Wikipedia — Hallstatt",
+        "what": "بلدة في إقليم گموندن في النمسا العليا بين بحيرة هالشتات ومنحدرات داخشتاين في زالزكامرگوت؛ معروفة بالملح من عصور ما قبل التاريخ وأدّت اسمها لحضارة العصر الحديدي المبكر (800-450 ق.م)؛ قلب منظر هالشتات-داخشتاين/زالزكامرگوت المسجّل 1997؛ منطقة سياحة مفرطة؛ إنتاج ملح منظّم في العصر البرونزي وثروة ظاهرة في المقابر."
+      }
+    ]
+  },
+  {
+    "id": "f5677e0e-18df-4d52-bda5-9ee4a4141bd7",
+    "slug": "bodrum-castle-knights-four-towers",
+    "date": "2027-01-02T05:41:32.20353+00:00",
+    "category": "heritage",
+    "verified": "checked",
+    "featured": false,
+    "cover": "https://cezxlxajztkqvpsagsax.supabase.co/storage/v1/object/public/covers/bodrum-castle-knights-four-towers/bodrum-castle-knights-four-towers-cover.jpg",
+    "coverCaption": "أسوار القلعة.",
+    "coverCredit": "الصورة: karel291، رخصة CC BY 3.0، عبر ويكيميديا كومنز",
+    "author": "أحمد رضا",
+    "title": "«قلعة بودروم»: أربع أبراج بأربع جنسيات، وكنيسة بقت جامع",
+    "deck": "في جنوب غرب تركيا على الميناء، بنتها فرسان القديس يوحنا من 1402. ومن الستينات فيها متحف الآثار الغارقة.",
+    "body": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bodrum_Castle",
+        "name": "Wikipedia — Bodrum Castle",
+        "what": "قلعة في بودروم في جنوب غرب تركيا؛ بناها فرسان القديس يوحنا من 1402 باسم قلعة القديس پيتر؛ أربع أبراج إنجليزية وفرنسية وألمانية وإيطالية؛ الكنيسة حوالي 1407 وأول الأسوار 1437؛ استولى عليها العثمانيون 1523 وحوّلوا الكنيسة لجامع بمأذنة؛ متحف الآثار الغارقة من الستينات؛ قايمة اليونسكو المؤقتة 2016."
+      }
+    ]
+  },
+  {
     "id": "b8ad7460-1829-4960-a179-f131ebdd1743",
     "slug": "galle-fort-dutch-streets",
     "date": "2027-01-02T05:10:44.256359+00:00",
